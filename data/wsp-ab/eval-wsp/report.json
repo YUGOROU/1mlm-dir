@@ -1,0 +1,2807 @@
+{
+  "eval_version": "0.1",
+  "checkpoint": "data/wsp-ab/wsp/checkpoint.pt",
+  "checkpoint_step": 2000,
+  "config": {
+    "vocab_size": 279,
+    "hidden_size": 128,
+    "intermediate_size": 256,
+    "num_heads": 4,
+    "num_prelude_layers": 1,
+    "num_recurrent_layers": 2,
+    "num_coda_layers": 1,
+    "iterations": 8,
+    "rope_theta": 10000.0,
+    "iteration_conditioning": true,
+    "wsp_markers": true,
+    "wsp_iteration_schedule": true,
+    "dropout": 0.0,
+    "rms_norm_eps": 1e-06
+  },
+  "seed": 0,
+  "device": "mps",
+  "generation": {
+    "temperature": 1.0,
+    "max_new_tokens": 40
+  },
+  "unconditional": {
+    "num_samples": 64,
+    "valid_rate": 0.15625,
+    "realizable_rate": 0.15625,
+    "clean_rate": 0.15625,
+    "constraint_violations": {
+      "total": 0,
+      "by_constraint": {},
+      "per_valid_sample": 0.0
+    },
+    "distinct": [
+      {
+        "n": 1,
+        "unique": 140,
+        "total": 845,
+        "ratio": 0.16568047337278108
+      },
+      {
+        "n": 2,
+        "unique": 420,
+        "total": 781,
+        "ratio": 0.5377720870678617
+      }
+    ],
+    "samples": [
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@loc",
+          "n:restaurant",
+          "@obj",
+          "n:salad",
+          "@v",
+          "v:eat",
+          "@topic",
+          "n:park",
+          "@pred",
+          "a:cool",
+          "@topic",
+          "n:garden",
+          "@pred",
+          "a:famous",
+          "@adv",
+          "adv:definitely",
+          "@v",
+          "v:go",
+          "@pred",
+          "a:cool",
+          "@topic",
+          "n:meat",
+          "@x_beg",
+          "a:cheap",
+          "@end"
+        ],
+        "error": "expected one of ['@nonpast', '@past'], got '@loc'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:yesterday",
+          "@adv",
+          "adv:sometimes",
+          "@x_beg",
+          "adv:sometimes",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_beg'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:sing",
+          "@end"
+        ],
+        "japanese": "歌った。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:every_morning",
+          "@pred",
+          "a:old",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@x_beg",
+          "n:guitar",
+          "@v",
+          "v:play_instrument",
+          "@obj",
+          "a:old",
+          "n:book",
+          "@time",
+          "v:write",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_beg'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:climb",
+          "@loc",
+          "n:airplane",
+          "@loc",
+          "n:station",
+          "@obj",
+          "n:song",
+          "@with",
+          "n:colleague",
+          "@pred",
+          "v:eat",
+          "@time",
+          "time:dawn",
+          "@loc",
+          "n:hospital",
+          "@obj",
+          "n:movie",
+          "@x_end",
+          "v:see",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@nonpast'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@topic",
+          "n:station",
+          "@pred",
+          "a:slow",
+          "@x_end",
+          "a:warm",
+          "@end"
+        ],
+        "error": "expected '@end', got '@x_end'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "japanese": "勉強する。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:tonight",
+          "@loc",
+          "n:hospital",
+          "@with",
+          "a:famous",
+          "n:dog",
+          "@pos",
+          "@goal",
+          "n:department_store",
+          "@topic",
+          "n:friend",
+          "@neg",
+          "@pred",
+          "v:go",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pos'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:every_morning",
+          "@pred",
+          "a:cold",
+          "@v",
+          "v:return",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@x_beg",
+          "n:song",
+          "@v",
+          "v:sing",
+          "@adv",
+          "adv:straight",
+          "@v",
+          "v:sing",
+          "@x_end",
+          "v:hear",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_beg'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@pred",
+          "a:new",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@past",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@topic",
+          "n:curry",
+          "@polite",
+          "@past",
+          "@pos",
+          "@goal",
+          "a:interesting",
+          "n:airplane",
+          "@v",
+          "v:return",
+          "@end"
+        ],
+        "error": "expected '@pred', got '@polite'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:colleague",
+          "@v",
+          "v:meet",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@end"
+        ],
+        "error": "expected '@end', got '@pos'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "n:station",
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:next_month",
+          "@x_end",
+          "time:tonight",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_week",
+          "@v",
+          "v:come",
+          "@with",
+          "n:child",
+          "@x_beg",
+          "v:return",
+          "@v",
+          "v:ride",
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:weekend",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "error": "expected '@end', got '@with'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@loc",
+          "n:airport",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "空港で見ない。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_morning",
+          "@plain",
+          "@past",
+          "@pos",
+          "@x_beg",
+          "v:read",
+          "@end"
+        ],
+        "error": "expected one of ['@nonpast', '@past'], got '@plain'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:gym",
+          "@with",
+          "n:teacher",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "ジムで先生と遊んだ。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@time",
+          "time:this_morning",
+          "@loc",
+          "n:restaurant",
+          "@v",
+          "v:praise",
+          "@loc",
+          "n:library",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@end', got '@loc'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@adv",
+          "adv:clearly",
+          "@v",
+          "v:travel",
+          "@end"
+        ],
+        "error": "expected one of ['@nonpast', '@past'], got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:every_morning",
+          "@pred",
+          "a:old",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@topic",
+          "n:airplane",
+          "@pred",
+          "a:convenient",
+          "@end"
+        ],
+        "japanese": "飛行機は便利だった。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "time:tonight",
+          "@obj",
+          "n:tea",
+          "@with",
+          "a:healthy",
+          "n:cat",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "error": "expected '@v', got 'time:tonight'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@pred",
+          "a:interesting",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_morning",
+          "@adv",
+          "adv:slowly",
+          "@obj",
+          "n:fish",
+          "num:9",
+          "c:person",
+          "@v",
+          "v:fish",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@pos",
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pos'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@past",
+          "@neg",
+          "@obj",
+          "n:photo",
+          "@topic",
+          "n:milk",
+          "@pred",
+          "a:cheap",
+          "@end"
+        ],
+        "error": "expected '@v', got '@past'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "n:park",
+          "@adv",
+          "adv:firmly",
+          "@nonpast",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@topic",
+          "n:wine",
+          "@pred",
+          "a:tasty",
+          "@goal",
+          "n:cafe",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@topic'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@pred",
+          "a:fast",
+          "@x_end",
+          "a:convenient",
+          "@with",
+          "n:family",
+          "@v",
+          "v:go",
+          "@time",
+          "time:dawn",
+          "@x_beg",
+          "v:return",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@goal",
+          "n:station",
+          "@v",
+          "v:travel",
+          "@end"
+        ],
+        "japanese": "駅に旅行しない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@adv",
+          "adv:sometimes",
+          "@v",
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "ときどき話さない。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@topic",
+          "n:mountain",
+          "@x_end",
+          "@pred",
+          "a:interesting",
+          "@end"
+        ],
+        "error": "expected '@pred', got '@x_end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@topic",
+          "n:cafe",
+          "@pred",
+          "a:slow",
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@topic",
+          "n:child",
+          "@pred",
+          "a:busy",
+          "@with",
+          "n:father",
+          "num:8",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "error": "expected '@end', got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@topic",
+          "n:cheese",
+          "@adv",
+          "adv:sometimes",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "error": "expected one of ['@nonpast', '@past'], got '@topic'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "v:read",
+          "@obj",
+          "n:book",
+          "@loc",
+          "n:hospital",
+          "@obj",
+          "n:rice",
+          "@x_end",
+          "v:cook",
+          "@pred",
+          "a:bad_taste",
+          "@goal",
+          "n:shop",
+          "@loc",
+          "n:station",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got 'v:read'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@plain",
+          "@nonpast",
+          "adv:firmly",
+          "@v",
+          "v:stay",
+          "a:lively",
+          "n:home",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@adv",
+          "adv:straight",
+          "@polite",
+          "@past",
+          "@pos",
+          "@obj",
+          "n:dog",
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:keep_pet",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@plain'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@pred",
+          "a:new",
+          "a:lively",
+          "@x_beg",
+          "v:sleep",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@time",
+          "time:this_morning",
+          "@obj",
+          "n:fish",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@time'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "n:sushi",
+          "@v",
+          "v:cook",
+          "@pred",
+          "a:tasty",
+          "@with",
+          "n:friend",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "error": "expected '@end', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "a:lively",
+          "n:home",
+          "@int",
+          "@plain",
+          "@nonpast",
+          "@x_end",
+          "time:every_day",
+          "@x_end",
+          "time:weekend",
+          "@loc",
+          "n:mountain",
+          "@pred",
+          "v:play",
+          "@adv",
+          "adv:clearly",
+          "@obj",
+          "n:bread",
+          "num:6",
+          "a:cheap",
+          "n:rice",
+          "@obj",
+          "n:movie",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "error": "expected '@v', got '@int'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@x_beg",
+          "v:hear",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@x_beg'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:sea",
+          "@time",
+          "v:see",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@decl'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@v",
+          "v:stay",
+          "@end"
+        ],
+        "japanese": "泊まらなかった。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@past",
+          "@pos",
+          "@goal",
+          "n:garden",
+          "@v",
+          "v:travel",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@past'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@loc",
+          "n:department_store",
+          "@with",
+          "n:mother",
+          "@nonpast",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@v', got '@nonpast'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@obj",
+          "a:cheap",
+          "n:song",
+          "@v",
+          "v:sing",
+          "@x_beg",
+          "v:sing",
+          "@obj",
+          "n:cake",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "error": "expected '@end', got '@x_beg'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@goal",
+          "n:department_store",
+          "@v",
+          "v:go",
+          "@end"
+        ],
+        "japanese": "デパートに行きませんでした。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:tonight",
+          "@v",
+          "v:come",
+          "@x_beg",
+          "v:get_off",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:later",
+          "@adv",
+          "adv:soon",
+          "@past",
+          "@neg",
+          "@loc",
+          "n:library",
+          "@x_beg",
+          "v:praise",
+          "@x_beg",
+          "n:coffee",
+          "@obj",
+          "n:book",
+          "@nonpast",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@end', got '@x_beg'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@pred",
+          "a:cheap",
+          "@end"
+        ],
+        "error": "expected one of ['@neg', '@pos'], got '@decl'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "a:small",
+          "n:airport",
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:father",
+          "@v",
+          "v:swim",
+          "@neg",
+          "@time",
+          "time:tomorrow",
+          "@v",
+          "v:meet",
+          "@end"
+        ],
+        "error": "expected '@end', got '@neg'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:boss",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "部長と遊びます。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:swim",
+          "@obj",
+          "a:beautiful",
+          "n:child",
+          "@v",
+          "v:scold",
+          "@end"
+        ],
+        "error": "expected '@end', got '@obj'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@goal",
+          "n:hotel",
+          "@x_end",
+          "a:warm",
+          "n:mountain",
+          "@obj",
+          "a:bad_taste",
+          "n:vegetable",
+          "@v",
+          "v:order",
+          "@loc",
+          "n:park",
+          "@v",
+          "v:do",
+          "@obj",
+          "n:guitar",
+          "@adv",
+          "adv:definitely",
+          "@v",
+          "v:play_instrument",
+          "@end"
+        ],
+        "error": "expected one of ['@plain', '@polite'], got '@goal'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@x_beg",
+          "n:guitar",
+          "@v",
+          "v:play_instrument",
+          "@topic",
+          "n:cafe",
+          "@pred",
+          "a:small",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_beg'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:dawn",
+          "@obj",
+          "n:milk",
+          "@loc",
+          "n:hospital",
+          "@v",
+          "v:order",
+          "@goal",
+          "n:sea",
+          "@v",
+          "v:ride",
+          "@x_beg",
+          "v:go",
+          "@polite",
+          "@past",
+          "@pos",
+          "@topic",
+          "n:rice",
+          "@goal",
+          "n:mountain",
+          "@v",
+          "v:order",
+          "@end"
+        ],
+        "error": "expected '@v', got '@loc'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@goal",
+          "a:old",
+          "n:cafe",
+          "@v",
+          "v:stay",
+          "@pred",
+          "a:cool",
+          "@time",
+          "time:next_year",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "error": "expected '@end', got '@pred'"
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@with",
+          "n:older_sister",
+          "@time",
+          "a:healthy",
+          "n:boss",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:stay",
+          "@end"
+        ],
+        "error": "expected one of ['@nonpast', '@past'], got '@with'"
+      }
+    ]
+  },
+  "prefix_continuation": {
+    "num_samples": 32,
+    "clean_rate": 0.40625,
+    "status_counts": {
+      "clean": 13,
+      "invalid": 18,
+      "no_end": 1
+    },
+    "constraint_violations": {},
+    "samples": [
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:airplane",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:do",
+          "@end"
+        ],
+        "japanese": "飛行機でする。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:tomorrow",
+          "@loc",
+          "n:airport",
+          "@obj",
+          "n:bread"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@v",
+          "v:eat",
+          "@topic",
+          "n:cat",
+          "@pred",
+          "a:interesting",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:lunch_break",
+          "@end"
+        ],
+        "error": "expected '@end', got '@topic'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_month"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@v",
+          "v:ride",
+          "@time",
+          "time:this_week",
+          "@loc",
+          "n:restaurant",
+          "@adv",
+          "adv:often",
+          "@v",
+          "v:scold",
+          "@end"
+        ],
+        "error": "expected '@end', got '@time'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "a:cool",
+          "n:restaurant",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "涼しいレストランで話しました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:weekend",
+          "@v"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "v:study",
+          "@loc",
+          "n:library",
+          "@v",
+          "v:wait",
+          "@x_beg",
+          "v:keep_pet",
+          "@end"
+        ],
+        "error": "expected '@end', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@topic",
+          "n:egg"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@loc",
+          "n:mountain",
+          "@pred",
+          "a:old",
+          "@end"
+        ],
+        "error": "expected '@pred', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@adv",
+          "adv:often",
+          "@v"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "v:speak",
+          "@int",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "a:lively",
+          "n:shop",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@end', got '@int'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@adv"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "adv:definitely",
+          "@v",
+          "v:return",
+          "@loc",
+          "n:train",
+          "@v",
+          "v:cook",
+          "@loc",
+          "a:cool",
+          "n:park",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "error": "expected '@end', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:station",
+          "@v",
+          "v:swim",
+          "@obj",
+          "n:guitar",
+          "@pred",
+          "a:expensive",
+          "@pred",
+          "a:expensive",
+          "@with",
+          "n:child",
+          "@loc",
+          "n:airport",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "error": "expected '@end', got '@obj'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@with"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "a:healthy",
+          "n:father",
+          "@topic",
+          "n:vegetable",
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "a:old",
+          "n:letter",
+          "@v",
+          "v:write",
+          "@end"
+        ],
+        "error": "expected '@v', got '@topic'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "time:midnight",
+          "@x_end",
+          "time:next_year",
+          "@goal",
+          "n:hospital",
+          "@topic",
+          "n:office",
+          "@past",
+          "@pos",
+          "@obj",
+          "n:fish",
+          "@loc",
+          "n:office",
+          "@obj",
+          "a:expensive",
+          "n:photo",
+          "@topic",
+          "n:father",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_end'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:later"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@with",
+          "n:teacher",
+          "@v",
+          "v:travel",
+          "@end"
+        ],
+        "japanese": "あとで先生と旅行する。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:next_month",
+          "@adv",
+          "adv:maybe"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "japanese": "来月たぶん起きない。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@adv"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "adv:firmly",
+          "@v",
+          "v:speak",
+          "@v",
+          "v:return",
+          "@x_end",
+          "v:wake_up",
+          "@end"
+        ],
+        "error": "expected '@end', got '@v'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:praise",
+          "@end"
+        ],
+        "japanese": "褒めます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@plain",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:weekend",
+          "@v",
+          "v:ride",
+          "@end"
+        ],
+        "japanese": "週末乗らないか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@obj",
+          "a:old",
+          "n:book",
+          "@adv",
+          "adv:clearly",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:read",
+          "@end"
+        ],
+        "japanese": "古い本をはっきりと読まない。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_month"
+        ],
+        "status": "no_end",
+        "continuation": [
+          "@adv",
+          "adv:maybe",
+          "@topic",
+          "n:airplane",
+          "@with",
+          "n:colleague",
+          "@adv",
+          "adv:slowly",
+          "@v",
+          "v:go",
+          "@obj",
+          "a:expensive",
+          "n:fish",
+          "@polite",
+          "@past",
+          "@pos",
+          "@with",
+          "a:famous",
+          "n:friend",
+          "@v",
+          "v:play",
+          "@with",
+          "n:father",
+          "@v"
+        ]
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "a:new",
+          "n:photo",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:take_photo",
+          "@end"
+        ],
+        "japanese": "新しい写真を撮りますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:keep_pet",
+          "@end"
+        ],
+        "japanese": "来年飼います。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:lunch_break",
+          "@loc",
+          "a:famous",
+          "n:hotel"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@time",
+          "time:tonight",
+          "@v",
+          "v:study",
+          "@topic",
+          "n:sushi",
+          "@pred",
+          "a:expensive",
+          "@end"
+        ],
+        "error": "expected '@v', got '@time'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:this_week",
+          "@v",
+          "v:swim",
+          "@end"
+        ],
+        "japanese": "今週泳ぐ。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "a:old",
+          "n:train",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:ride",
+          "@end"
+        ],
+        "japanese": "古い電車に乗る。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@topic",
+          "n:older_sister",
+          "@pred"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "a:beautiful",
+          "@goal",
+          "n:hotel",
+          "@v",
+          "v:stay",
+          "@with",
+          "n:mother",
+          "@v",
+          "v:ride",
+          "@end"
+        ],
+        "error": "expected '@end', got '@goal'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:gym"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@with",
+          "n:boss",
+          "@pred",
+          "v:wait",
+          "@pred",
+          "v:speak",
+          "@with",
+          "n:older_sister",
+          "@adv",
+          "adv:firmly",
+          "@pred",
+          "uk:タ",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@x_beg",
+          "a:cheap",
+          "n:game",
+          "@adv",
+          "adv:definitely",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_beg'"
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@v"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "v:eat",
+          "@pred",
+          "a:new",
+          "@end"
+        ],
+        "error": "expected '@end', got '@pred'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@time",
+          "time:midnight",
+          "@with",
+          "a:healthy",
+          "n:child",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:stay",
+          "@end"
+        ],
+        "japanese": "夜中元気な子供と泊まらなかった。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:later",
+          "@with",
+          "n:older_brother",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "japanese": "あとで兄と登りません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_morning",
+          "@topic"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:office",
+          "@pred",
+          "a:big",
+          "@topic",
+          "n:fish",
+          "@end"
+        ],
+        "error": "expected '@end', got '@topic'"
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:tonight"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@obj",
+          "n:coffee",
+          "@v",
+          "v:drink",
+          "@x_beg",
+          "v:drink",
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@end"
+        ],
+        "error": "expected '@end', got '@x_beg'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:garden",
+          "@obj",
+          "n:book",
+          "num:3"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "c:cup",
+          "@v",
+          "v:write",
+          "@time",
+          "time:next_month",
+          "@pred",
+          "a:lively",
+          "@end"
+        ],
+        "error": "expected '@end', got '@time'"
+      }
+    ]
+  },
+  "prefix_continuation_holdout": {
+    "num_samples": 32,
+    "clean_rate": 0.40625,
+    "status_counts": {
+      "invalid": 17,
+      "clean": 13,
+      "no_end": 2
+    },
+    "constraint_violations": {},
+    "samples": [
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_year",
+          "@obj",
+          "a:tasty",
+          "n:beer",
+          "@v"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "v:order",
+          "@obj",
+          "n:beer",
+          "@v",
+          "v:order",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@end"
+        ],
+        "error": "expected '@end', got '@obj'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@v",
+          "v:see",
+          "@pred",
+          "a:new",
+          "@end"
+        ],
+        "error": "expected '@end', got '@pred'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:praise",
+          "@end"
+        ],
+        "japanese": "褒めた。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "a:quiet"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:shop",
+          "@loc",
+          "n:airport",
+          "@v",
+          "v:sing",
+          "@x_beg",
+          "v:hear",
+          "@adv",
+          "adv:slowly",
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "error": "expected '@v', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:every_morning"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "毎朝寝ました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "time:last_year",
+          "@v",
+          "v:go",
+          "@goal",
+          "a:big",
+          "n:airplane",
+          "@v",
+          "v:travel",
+          "@x_beg",
+          "v:return",
+          "@end"
+        ],
+        "error": "expected '@end', got '@goal'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@int",
+          "@plain",
+          "@nonpast",
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@v",
+          "v:buy",
+          "@x_end",
+          "time:this_year",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "error": "expected '@v', got '@int'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:every_day",
+          "@loc",
+          "a:old",
+          "n:airport",
+          "@obj",
+          "n:child",
+          "@v",
+          "v:scold",
+          "@end"
+        ],
+        "japanese": "毎日古い空港で子供を叱る。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_year",
+          "@with",
+          "n:colleague",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:travel",
+          "@end"
+        ],
+        "japanese": "今年同僚と旅行する。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:shop",
+          "@obj",
+          "n:homework",
+          "@adv"
+        ],
+        "status": "clean",
+        "continuation": [
+          "adv:slowly",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "店で宿題をゆっくりとする。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@loc",
+          "n:train",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "a:interesting",
+          "n:game",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "電車でおもしろいゲームをしませんでした。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:lunch_break"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@x_end",
+          "time:every_day",
+          "@goal",
+          "a:small",
+          "n:train",
+          "@neg",
+          "@obj",
+          "n:cat",
+          "@obj",
+          "n:homework",
+          "num:5",
+          "c:sheet",
+          "@adv",
+          "adv:often",
+          "@topic",
+          "n:airplane",
+          "@pred",
+          "a:famous",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_end'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@loc",
+          "n:gym",
+          "@adv",
+          "adv:soon",
+          "@loc",
+          "n:gym",
+          "@x_beg",
+          "v:study",
+          "@time",
+          "time:this_month",
+          "@end"
+        ],
+        "error": "expected '@v', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:sea",
+          "@obj",
+          "a:tasty",
+          "n:soup",
+          "@adv",
+          "adv:clearly"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@obj",
+          "n:ramen",
+          "@goal",
+          "n:park",
+          "@adv",
+          "adv:sometimes",
+          "@goal",
+          "a:small",
+          "n:cafe",
+          "@nonpast",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:friend",
+          "@v",
+          "v:swim",
+          "@end"
+        ],
+        "error": "expected '@v', got '@obj'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:midnight"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@loc",
+          "a:cool",
+          "n:sea",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "japanese": "夜中涼しい海で勉強する。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "a:expensive",
+          "n:photo"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "高い写真を見る。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:home"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@end"
+        ],
+        "error": "expected '@v', got '@end'"
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:airport",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "空港でしますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "time:this_year",
+          "@x_end",
+          "time:every_day",
+          "@time",
+          "time:later",
+          "@goal",
+          "n:cafe",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_end'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "time:every_day",
+          "@nonpast",
+          "@time",
+          "time:later",
+          "@x_beg",
+          "n:child",
+          "@topic",
+          "n:music",
+          "@pred",
+          "a:cheap",
+          "@end"
+        ],
+        "error": "expected '@v', got '@nonpast'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:park",
+          "@with",
+          "a:famous",
+          "n:mother",
+          "@adv",
+          "adv:soon",
+          "@past",
+          "@pos",
+          "@past",
+          "@past",
+          "@pos",
+          "@goal",
+          "n:airplane",
+          "@adv",
+          "adv:definitely",
+          "@end"
+        ],
+        "error": "expected '@v', got '@past'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:this_month"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@obj",
+          "n:dog",
+          "@v",
+          "v:keep_pet",
+          "@end"
+        ],
+        "japanese": "今月犬を飼った。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "a:warm",
+          "n:gym",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:swim",
+          "@end"
+        ],
+        "japanese": "暖かいジムで泳ぎますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@loc",
+          "n:garden",
+          "@with",
+          "a:healthy",
+          "n:dog"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@v",
+          "v:sing",
+          "@loc",
+          "a:cold",
+          "n:train",
+          "@x_end",
+          "v:meet",
+          "@loc",
+          "n:train",
+          "@pred",
+          "v:praise",
+          "@pred",
+          "a:warm",
+          "c:sheet",
+          "@time",
+          "time:next_year",
+          "@v",
+          "v:take_photo",
+          "@x_end",
+          "v:wake_up",
+          "@end"
+        ],
+        "error": "expected '@end', got '@loc'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:later",
+          "@loc",
+          "n:cafe",
+          "@obj",
+          "a:bad_taste"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:wine",
+          "@x_end",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:every_morning",
+          "@goal",
+          "n:hotel",
+          "@end"
+        ],
+        "error": "expected '@v', got '@x_end'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "n:fruit"
+        ],
+        "status": "no_end",
+        "continuation": [
+          "@v",
+          "v:cook",
+          "@topic",
+          "n:mountain",
+          "@adv",
+          "adv:often",
+          "@x_end",
+          "adv:clearly",
+          "@v",
+          "v:do",
+          "@time",
+          "time:every_morning",
+          "@obj",
+          "n:photo",
+          "num:8",
+          "c:round",
+          "@x_beg",
+          "v:take_photo",
+          "@time",
+          "time:this_morning",
+          "@adv",
+          "adv:a_little",
+          "@v",
+          "v:hear"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:tonight",
+          "@loc",
+          "n:home",
+          "@obj"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "n:song",
+          "@pred",
+          "v:sing",
+          "@end"
+        ],
+        "error": "expected '@v', got '@pred'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:every_day",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:wake_up",
+          "@end"
+        ],
+        "japanese": "毎日起きました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:every_day",
+          "@v"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "v:ride",
+          "@goal",
+          "n:station",
+          "@v",
+          "v:travel",
+          "@end"
+        ],
+        "error": "expected '@end', got '@goal'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@loc",
+          "n:park",
+          "@obj",
+          "n:letter",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:write",
+          "@end"
+        ],
+        "japanese": "来年公園で手紙を書きます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:tomorrow",
+          "@goal"
+        ],
+        "status": "no_end",
+        "continuation": [
+          "a:beautiful",
+          "n:school",
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:swim",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@x_beg",
+          "a:bad_taste",
+          "n:rice",
+          "@neg",
+          "@v",
+          "v:make",
+          "@time",
+          "time:next_year",
+          "@x_beg",
+          "n:restaurant",
+          "@with",
+          "a:beautiful",
+          "n:cat"
+        ]
+      }
+    ]
+  }
+}

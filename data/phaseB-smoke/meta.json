@@ -1,0 +1,26 @@
+{
+  "language_version": "artificial-language-v0.1",
+  "seed": 0,
+  "sampler_config": {
+    "p_interrogative": 0.1,
+    "p_polite": 0.5,
+    "p_past": 0.3,
+    "p_negative": 0.2,
+    "p_time": 0.4,
+    "p_location": 0.3,
+    "p_goal": 0.3,
+    "p_partner": 0.25,
+    "p_object": 0.5
+  },
+  "counts": {
+    "train": 3000,
+    "valid": 200,
+    "test": 200
+  },
+  "vocab_size": 193,
+  "lexicon": {
+    "verbs": 26,
+    "nouns": 49,
+    "time_words": 19
+  }
+}

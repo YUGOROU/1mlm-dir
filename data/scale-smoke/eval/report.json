@@ -1,0 +1,2325 @@
+{
+  "eval_version": "0.1",
+  "checkpoint": "data/scale-smoke/ckpt/checkpoint.pt",
+  "checkpoint_step": 652,
+  "config": {
+    "vocab_size": 193,
+    "hidden_size": 128,
+    "intermediate_size": 256,
+    "num_heads": 4,
+    "num_prelude_layers": 1,
+    "num_recurrent_layers": 2,
+    "num_coda_layers": 1,
+    "iterations": 8,
+    "rope_theta": 10000.0,
+    "iteration_conditioning": true,
+    "dropout": 0.0,
+    "rms_norm_eps": 1e-06
+  },
+  "seed": 0,
+  "device": "mps",
+  "generation": {
+    "temperature": 1.0,
+    "max_new_tokens": 40
+  },
+  "unconditional": {
+    "num_samples": 64,
+    "valid_rate": 0.9375,
+    "realizable_rate": 0.9375,
+    "clean_rate": 0.875,
+    "constraint_violations": {
+      "total": 4,
+      "by_constraint": {
+        "slot_allowed": 2,
+        "time_tense_coherence": 2
+      },
+      "per_valid_sample": 0.06666666666666667
+    },
+    "distinct": [
+      {
+        "n": 1,
+        "unique": 67,
+        "total": 555,
+        "ratio": 0.12072072072072072
+      },
+      {
+        "n": 2,
+        "unique": 134,
+        "total": 491,
+        "ratio": 0.2729124236252546
+      }
+    ],
+    "samples": [
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "uk:メ",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "error": "expected a partner filler (n:<key>), got 'uk:メ'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@loc",
+          "n:gym",
+          "@obj",
+          "n:music",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "来年ジムで音楽を聞きます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:today",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "今日遊びます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "n:music",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "音楽を聞きます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_month",
+          "@goal",
+          "n:restaurant",
+          "@v",
+          "v:return",
+          "@end"
+        ],
+        "japanese": "先月レストランに帰った。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@loc",
+          "n:library",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "図書館で飲みませんでした。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "働かない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@obj",
+          "n:photo",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "写真を見る。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "寝ない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "飲んだ。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:buy",
+          "@end"
+        ],
+        "japanese": "買う。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:tonight",
+          "@with",
+          "n:older_brother",
+          "@v",
+          "v:return",
+          "@end"
+        ],
+        "japanese": "今晩兄と帰りました。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:just_now",
+          "@v",
+          "v:rest",
+          "@end"
+        ],
+        "japanese": "さっき休みました。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "japanese": "今週待ちます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:eat",
+          "@end"
+        ],
+        "japanese": "食べます。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@goal",
+          "n:office",
+          "@obj",
+          "uk:シ",
+          "@v",
+          "v:meet",
+          "@end"
+        ],
+        "error": "expected a object filler (n:<key>), got 'uk:シ'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "n:home",
+          "@obj",
+          "n:book",
+          "@v",
+          "v:write",
+          "@end"
+        ],
+        "japanese": "家に本を書きます。",
+        "violations": [
+          "slot_allowed"
+        ]
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@obj",
+          "n:letter",
+          "@v",
+          "v:read",
+          "@end"
+        ],
+        "japanese": "今週手紙を読む。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:home",
+          "@obj",
+          "n:book",
+          "@v",
+          "v:read",
+          "@end"
+        ],
+        "japanese": "家で本を読みます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "見た。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:weekend",
+          "@loc",
+          "n:cafe",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "週末カフェで聞きます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "散歩した。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "聞く。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:just_now",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "さっききません。",
+        "violations": [
+          "time_tense_coherence"
+        ]
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:cafe",
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "カフェで寝る。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:station",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "駅で飲む。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:home",
+          "@v",
+          "v:shop",
+          "@end"
+        ],
+        "japanese": "家で買い物します。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@loc",
+          "n:gym",
+          "@obj",
+          "n:music",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "来年ジムで音楽を聞きます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_month",
+          "@v",
+          "v:rest",
+          "@end"
+        ],
+        "japanese": "先月休んだ。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:yesterday",
+          "@with",
+          "n:boss",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "昨日部長ときません。",
+        "violations": [
+          "time_tense_coherence"
+        ]
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "寝ない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:department_store",
+          "@with",
+          "n:boss",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "デパートで部長と遊ぶ。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "見ます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "きた。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@loc",
+          "n:station",
+          "@v",
+          "v:take_photo",
+          "@end"
+        ],
+        "japanese": "駅で撮らない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "話します。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "話しません。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:older_brother",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "兄とくる。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "遊ぶ。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "働いた。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:gym",
+          "@v",
+          "v:rest",
+          "@end"
+        ],
+        "japanese": "ジムで休む。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "飲みます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "japanese": "作る。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:yesterday",
+          "@v",
+          "v:shop",
+          "@end"
+        ],
+        "japanese": "昨日買い物した。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@time",
+          "time:yesterday",
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "昨日料理しなかった。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:every_day",
+          "@with",
+          "n:boss",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "毎日部長ときた。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:older_sister",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "姉ときます。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:restaurant",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "レストランで散歩しました。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "japanese": "勉強します。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_week",
+          "@loc",
+          "n:cafe",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "来週カフェできます。",
+        "violations": [
+          "slot_allowed"
+        ]
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:buy",
+          "@end"
+        ],
+        "japanese": "買う。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:write",
+          "@end"
+        ],
+        "japanese": "書いた。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "japanese": "作った。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "japanese": "勉強する。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_week",
+          "@loc",
+          "n:gym",
+          "@v",
+          "v:work",
+          "v:sleep",
+          "@end"
+        ],
+        "error": "expected '@end', got 'v:sleep'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:park",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "japanese": "公園で待ちました。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@obj",
+          "n:meat",
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "肉を料理した。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@v",
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "話しませんでした。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "散歩しました。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@obj",
+          "n:letter",
+          "@v",
+          "v:write",
+          "@end"
+        ],
+        "japanese": "手紙を書きません。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:buy",
+          "@end"
+        ],
+        "japanese": "買わない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@v",
+          "v:make",
+          "@end"
+        ],
+        "japanese": "作りました。",
+        "violations": []
+      },
+      {
+        "status": "invalid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "uk:ブ",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "error": "expected a time filler (time:<key>), got 'uk:ブ'"
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "料理しない。",
+        "violations": []
+      }
+    ]
+  },
+  "prefix_continuation": {
+    "num_samples": 32,
+    "clean_rate": 0.8125,
+    "status_counts": {
+      "constraint_violation": 4,
+      "clean": 26,
+      "invalid": 2
+    },
+    "constraint_violations": {
+      "slot_allowed": 2,
+      "time_tense_coherence": 2,
+      "filler_allowed": 1
+    },
+    "samples": [
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:home",
+          "@v"
+        ],
+        "status": "constraint_violation",
+        "continuation": [
+          "v:return",
+          "@end"
+        ],
+        "japanese": "家で帰ります。",
+        "violations": [
+          "slot_allowed"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:weekend",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:music",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "週末音楽を聞きました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:work",
+          "@end"
+        ],
+        "japanese": "働きますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "今週聞く。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:colleague"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@v",
+          "uk:ゼ",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "error": "expected v:<key>, got 'uk:ゼ'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@with",
+          "n:family",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:meet",
+          "@end"
+        ],
+        "japanese": "家族と会いました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:restaurant",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "japanese": "レストランで勉強します。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "uk:セ",
+          "@v",
+          "v:return",
+          "@end"
+        ],
+        "error": "expected a time filler (time:<key>), got 'uk:セ'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time"
+        ],
+        "status": "constraint_violation",
+        "continuation": [
+          "time:next_year",
+          "@loc",
+          "n:office",
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "japanese": "来年会社で待ちました。",
+        "violations": [
+          "time_tense_coherence"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:next_month",
+          "@with",
+          "n:mother",
+          "@obj",
+          "n:beer",
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "来月母とビールを飲みます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:hospital"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:wait",
+          "@end"
+        ],
+        "japanese": "病院で待つ。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:older_brother",
+          "@obj",
+          "n:wine"
+        ],
+        "status": "constraint_violation",
+        "continuation": [
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "兄とワインをしますか。",
+        "violations": [
+          "slot_allowed",
+          "filler_allowed"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:home",
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "家で働きました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:every_day",
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "毎日働いた。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:next_year",
+          "@obj",
+          "n:cheese",
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "来年チーズを料理しない。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:this_month",
+          "@loc",
+          "n:school",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "今月学校で飲みません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:later",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:school",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "あとで学校で見ますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "constraint_violation",
+        "continuation": [
+          "@time",
+          "time:just_now",
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "さっき寝ません。",
+        "violations": [
+          "time_tense_coherence"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:park",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:play",
+          "@end"
+        ],
+        "japanese": "公園で遊びます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@with",
+          "n:boss"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "今週部長とくるか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:weekend",
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "japanese": "週末起きました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_month",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:speak",
+          "@end"
+        ],
+        "japanese": "来月話します。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@obj",
+          "n:homework",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "来年宿題をする。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:station",
+          "@with",
+          "n:mother"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:shop",
+          "@end"
+        ],
+        "japanese": "駅で母と買い物しました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "japanese": "起きます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:teacher",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:come",
+          "@end"
+        ],
+        "japanese": "先生とくる。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:read",
+          "@end"
+        ],
+        "japanese": "読みます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_week",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:photo",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "来週写真を見ますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:today"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@obj",
+          "n:cheese",
+          "@v",
+          "v:order",
+          "@end"
+        ],
+        "japanese": "今日チーズを注文する。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:every_morning",
+          "@loc",
+          "n:shop",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:meet",
+          "@end"
+        ],
+        "japanese": "毎朝店で会う。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:every_morning",
+          "@loc",
+          "n:station",
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "毎朝駅で料理しますか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@obj",
+          "n:meat",
+          "@v",
+          "v:order",
+          "@end"
+        ],
+        "japanese": "肉を注文する。",
+        "violations": []
+      }
+    ]
+  },
+  "prefix_continuation_holdout": {
+    "num_samples": 32,
+    "clean_rate": 0.875,
+    "status_counts": {
+      "clean": 28,
+      "invalid": 3,
+      "constraint_violation": 1
+    },
+    "constraint_violations": {
+      "slot_allowed": 1
+    },
+    "samples": [
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "散歩しません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@loc",
+          "n:gym",
+          "@v",
+          "v:read",
+          "@end"
+        ],
+        "japanese": "ジムで読んだ。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:last_month",
+          "@loc",
+          "n:restaurant",
+          "@v",
+          "v:eat",
+          "@end"
+        ],
+        "japanese": "先月レストランで食べませんでした。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_month",
+          "@loc",
+          "n:school"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "今月学校で働きます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_year",
+          "@obj",
+          "n:cheese"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:cook",
+          "@end"
+        ],
+        "japanese": "去年チーズを料理しました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_year",
+          "@obj",
+          "n:curry"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:eat",
+          "@end"
+        ],
+        "japanese": "去年カレーを食べた。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:weekend",
+          "@v",
+          "v:wake_up",
+          "@end"
+        ],
+        "japanese": "週末起きない。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@loc",
+          "n:library",
+          "@with",
+          "n:mother",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:shop",
+          "@end"
+        ],
+        "japanese": "図書館で母と買い物します。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:cafe"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@obj",
+          "n:letter",
+          "@v",
+          "v:read",
+          "@end"
+        ],
+        "japanese": "カフェで手紙を読んだ。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_year",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:homework",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "来年宿題をする。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@goal",
+          "n:park"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "@obj",
+          "n:juice",
+          "@v",
+          "uk:セ",
+          "@v",
+          "v:buy",
+          "@end"
+        ],
+        "error": "expected v:<key>, got 'uk:セ'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@time",
+          "time:today",
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "今日聞く。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:hear",
+          "@end"
+        ],
+        "japanese": "聞きません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_year",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:park",
+          "@v",
+          "v:eat",
+          "@end"
+        ],
+        "japanese": "去年公園で食べました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_morning",
+          "@goal",
+          "n:gym",
+          "@with"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "uk:ニ",
+          "@with",
+          "n:family",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "error": "expected a partner filler (n:<key>), got 'uk:ニ'"
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:next_month",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:hospital",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "来月病院で遊びます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_year",
+          "@loc",
+          "n:library"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@with",
+          "n:older_brother",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "今年図書館で兄と散歩します。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:school",
+          "@obj",
+          "n:photo"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "学校で写真を見た。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@int",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:every_day",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "毎日きましたか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@neg"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:meet",
+          "@end"
+        ],
+        "japanese": "会いませんでした。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:this_week"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:meet",
+          "@end"
+        ],
+        "japanese": "今週会いません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time"
+        ],
+        "status": "invalid",
+        "continuation": [
+          "time:next_week",
+          "n:gym",
+          "@v",
+          "v:study",
+          "@end"
+        ],
+        "error": "expected '@v', got 'n:gym'"
+      },
+      {
+        "prefix": [
+          "@int",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_year",
+          "@loc",
+          "n:office",
+          "@with"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:mother",
+          "@v",
+          "v:play",
+          "@end"
+        ],
+        "japanese": "去年会社で母と遊んだか。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@pos",
+          "@time",
+          "time:this_week",
+          "@loc",
+          "n:cafe",
+          "@v"
+        ],
+        "status": "clean",
+        "continuation": [
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "今週カフェで寝ます。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time"
+        ],
+        "status": "clean",
+        "continuation": [
+          "time:this_month",
+          "@obj",
+          "n:book",
+          "@v",
+          "v:write",
+          "@end"
+        ],
+        "japanese": "今月本を書きません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:tomorrow",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:homework",
+          "@v",
+          "v:do",
+          "@end"
+        ],
+        "japanese": "明日宿題をしません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:shop",
+          "@obj"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:movie",
+          "@v",
+          "v:see",
+          "@end"
+        ],
+        "japanese": "店で映画を見た。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@neg",
+          "@time",
+          "time:last_year",
+          "@goal",
+          "n:hospital"
+        ],
+        "status": "constraint_violation",
+        "continuation": [
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "去年病院に飲まなかった。",
+        "violations": [
+          "slot_allowed"
+        ]
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@past",
+          "@pos",
+          "@time",
+          "time:last_week"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@with",
+          "n:teacher",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "先週先生ときました。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@with",
+          "n:older_brother",
+          "@obj",
+          "n:soup"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:drink",
+          "@end"
+        ],
+        "japanese": "兄とスープを飲まない。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@loc",
+          "n:shop"
+        ],
+        "status": "clean",
+        "continuation": [
+          "@v",
+          "v:sleep",
+          "@end"
+        ],
+        "japanese": "店で寝ません。",
+        "violations": []
+      },
+      {
+        "prefix": [
+          "@decl",
+          "@polite",
+          "@nonpast",
+          "@neg",
+          "@time",
+          "time:tomorrow",
+          "@loc"
+        ],
+        "status": "clean",
+        "continuation": [
+          "n:park",
+          "@v",
+          "v:buy",
+          "@end"
+        ],
+        "japanese": "明日公園で買いません。",
+        "violations": []
+      }
+    ]
+  }
+}

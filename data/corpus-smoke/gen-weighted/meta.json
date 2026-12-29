@@ -1,0 +1,38 @@
+{
+  "language_version": "artificial-language-v0.1",
+  "seed": 0,
+  "sampler_config": {
+    "p_interrogative": 0.1,
+    "p_polite": 0.5,
+    "p_past": 0.3,
+    "p_negative": 0.2,
+    "p_time": 0.4,
+    "p_location": 0.3,
+    "p_goal": 0.3,
+    "p_partner": 0.25,
+    "p_object": 0.5
+  },
+  "counts": {
+    "train": 30,
+    "valid": 0,
+    "test": 0
+  },
+  "vocab_size": 193,
+  "lexicon": {
+    "verbs": 26,
+    "nouns": 49,
+    "time_words": 19
+  },
+  "weights": {
+    "source": "data/corpus-smoke/weights.json",
+    "floor": 0.1,
+    "meta": {
+      "source": "data/corpus-smoke/data/test-00000-of-00001.parquet",
+      "morphemes": 7688181,
+      "verb_types": 26,
+      "noun_types": 49,
+      "time_types": 18,
+      "documents": 7720
+    }
+  }
+}

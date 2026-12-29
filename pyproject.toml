@@ -1,0 +1,31 @@
+[project]
+name = "1m-japanese-lm"
+version = "0.1.0"
+description = "1M-parameter Japanese language model research"
+readme = "README.md"
+authors = [
+    { name = "Yugo Ito", email = "build@yugoito.dev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+1m-japanese-lm = "m1_japanese_lm:main"
+
+[tool.uv.build-backend]
+module-name = "m1_japanese_lm"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyarrow>=27.0.0",
+    "pytest>=9.2.0",
+    "sudachidict-core>=20261015",
+    "sudachipy>=0.7.0",
+]

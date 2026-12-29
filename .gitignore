@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+# This repo is a working-directory snapshot for cloud environments.
+# data/ IS tracked here (unlike the main 1m-lm repo), but large
+# generated artifacts are excluded to stay within GitHub file limits.
+*.pt
+*.bin
+*.parquet
