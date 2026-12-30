@@ -1,0 +1,375 @@
+{
+  "seed": 2,
+  "head": {
+    "rows": 65536,
+    "feature_sec": 136.26872865499172,
+    "readout_sec": 30.994252520991722,
+    "updates": 512,
+    "extra": 2560,
+    "reduced_train_snapshot": [
+      0.5015509724617004,
+      0.519949197769165,
+      0.5362321734428406,
+      0.5178077220916748,
+      0.5188959240913391,
+      0.5342745780944824,
+      0.5200473070144653,
+      0.5396271347999573
+    ]
+  },
+  "results": {
+    "base": {
+      "nll": 1.4759575612564384,
+      "struct_nll": 1.369551025991713,
+      "n_tokens": 19552,
+      "n_struct": 6597,
+      "p_struct": 0.3220618937096217,
+      "acc_struct": 0.6960739730180385,
+      "clean": 0.197265625,
+      "valid": 0.19921875,
+      "distinct": [
+        {
+          "n": 1,
+          "unique": 192,
+          "total": 6976,
+          "ratio": 0.027522935779816515
+        },
+        {
+          "n": 2,
+          "unique": 1638,
+          "total": 6464,
+          "ratio": 0.25340346534653463
+        }
+      ],
+      "avg_length": 13.625,
+      "num_generations": 512,
+      "examples": [
+        {
+          "status": "invalid",
+          "tokens": [
+            "@decl",
+            "@polite",
+            "@nonpast",
+            "@pos",
+            "@with",
+            "n:father",
+            "@time",
+            "time:this_morning",
+            "@v",
+            "v:shop",
+            "@end"
+          ],
+          "error": "expected '@v', got '@time'"
+        },
+        {
+          "status": "invalid",
+          "tokens": [
+            "@decl",
+            "@v",
+            "v:walk",
+            "@pred",
+            "a:cold",
+            "@decl",
+            "@polite",
+            "@past",
+            "@pos",
+            "@loc",
+            "n:shop",
+            "@pred",
+            "a:convenient",
+            "@end"
+          ],
+          "error": "expected one of ['@plain', '@polite'], got '@v'"
+        },
+        {
+          "status": "invalid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@nonpast",
+            "@neg",
+            "@time",
+            "time:lunch_break",
+            "@topic",
+            "n:airport",
+            "@topic",
+            "n:department_store",
+            "@plain",
+            "@nonpast",
+            "@neg",
+            "@obj",
+            "n:curry",
+            "@v",
+            "v:eat",
+            "@obj",
+            "n:child",
+            "num:8",
+            "c:person",
+            "@v",
+            "v:scold",
+            "@with",
+            "n:boss",
+            "@x_end",
+            "v:drink",
+            "@end"
+          ],
+          "error": "expected '@pred', got '@topic'"
+        }
+      ],
+      "params": {
+        "learned": 0,
+        "frozen": 693248,
+        "buffers": 36027,
+        "total": 729275
+      }
+    },
+    "scaled": {
+      "nll": 1.63296061669322,
+      "struct_nll": 1.4764123222676104,
+      "n_tokens": 19552,
+      "n_struct": 6597,
+      "p_struct": 0.6733929377556581,
+      "acc_struct": 0.6960739730180385,
+      "clean": 0.986328125,
+      "valid": 0.994140625,
+      "distinct": [
+        {
+          "n": 1,
+          "unique": 122,
+          "total": 4462,
+          "ratio": 0.02734199910354101
+        },
+        {
+          "n": 2,
+          "unique": 269,
+          "total": 3950,
+          "ratio": 0.0681012658227848
+        }
+      ],
+      "avg_length": 8.71484375,
+      "num_generations": 512,
+      "examples": [
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@polite",
+            "@nonpast",
+            "@pos",
+            "@time",
+            "time:next_week",
+            "@v",
+            "v:go",
+            "@end"
+          ],
+          "japanese": "来週行きます。",
+          "violations": []
+        },
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@nonpast",
+            "@pos",
+            "@time",
+            "time:this_year",
+            "@v",
+            "v:make",
+            "@end"
+          ],
+          "japanese": "今年作る。",
+          "violations": []
+        },
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@nonpast",
+            "@pos",
+            "@time",
+            "time:lunch_break",
+            "@v",
+            "v:climb",
+            "@end"
+          ],
+          "japanese": "昼休み登る。",
+          "violations": []
+        }
+      ],
+      "params": {
+        "learned": 0,
+        "frozen": 693248,
+        "buffers": 36028,
+        "total": 729276
+      }
+    },
+    "within": {
+      "nll": 1.6755411389118597,
+      "struct_nll": 1.565934184693027,
+      "n_tokens": 19552,
+      "n_struct": 6597,
+      "p_struct": 0.6081968506852811,
+      "acc_struct": 0.6960739730180385,
+      "clean": 0.607421875,
+      "valid": 0.61328125,
+      "distinct": [
+        {
+          "n": 1,
+          "unique": 142,
+          "total": 4928,
+          "ratio": 0.028814935064935064
+        },
+        {
+          "n": 2,
+          "unique": 476,
+          "total": 4416,
+          "ratio": 0.10778985507246377
+        }
+      ],
+      "avg_length": 9.625,
+      "num_generations": 512,
+      "examples": [
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@polite",
+            "@nonpast",
+            "@pos",
+            "@time",
+            "time:next_week",
+            "@v",
+            "v:go",
+            "@end"
+          ],
+          "japanese": "来週行きます。",
+          "violations": []
+        },
+        {
+          "status": "invalid",
+          "tokens": [
+            "@decl",
+            "@v",
+            "v:walk",
+            "@end"
+          ],
+          "error": "expected one of ['@plain', '@polite'], got '@v'"
+        },
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@nonpast",
+            "@pos",
+            "@time",
+            "time:lunch_break",
+            "@v",
+            "v:climb",
+            "@end"
+          ],
+          "japanese": "昼休み登る。",
+          "violations": []
+        }
+      ],
+      "params": {
+        "learned": 0,
+        "frozen": 693248,
+        "buffers": 36028,
+        "total": 729276
+      }
+    },
+    "probe": {
+      "nll": 1.2808090306530078,
+      "struct_nll": 0.9044671870116165,
+      "n_tokens": 19552,
+      "n_struct": 6597,
+      "p_struct": 0.5856034562209946,
+      "acc_struct": 0.6960739730180385,
+      "clean": 0.974609375,
+      "valid": 0.984375,
+      "distinct": [
+        {
+          "n": 1,
+          "unique": 177,
+          "total": 4765,
+          "ratio": 0.03714585519412382
+        },
+        {
+          "n": 2,
+          "unique": 588,
+          "total": 4253,
+          "ratio": 0.13825534916529508
+        }
+      ],
+      "avg_length": 9.306640625,
+      "num_generations": 512,
+      "examples": [
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@polite",
+            "@nonpast",
+            "@pos",
+            "@with",
+            "n:father",
+            "@v",
+            "v:go",
+            "@end"
+          ],
+          "japanese": "父と行きます。",
+          "violations": []
+        },
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@past",
+            "@pos",
+            "@time",
+            "time:this_year",
+            "@loc",
+            "n:train",
+            "@obj",
+            "n:bread",
+            "num:3",
+            "c:round",
+            "@v",
+            "v:cook",
+            "@end"
+          ],
+          "japanese": "今年電車でパンを3回料理した。",
+          "violations": []
+        },
+        {
+          "status": "valid",
+          "tokens": [
+            "@decl",
+            "@plain",
+            "@nonpast",
+            "@neg",
+            "@time",
+            "time:lunch_break",
+            "@topic",
+            "n:airport",
+            "@pred",
+            "a:beautiful",
+            "@end"
+          ],
+          "japanese": "昼休み空港はきれいではない。",
+          "violations": []
+        }
+      ],
+      "params": {
+        "learned": 0,
+        "frozen": 695808,
+        "buffers": 36027,
+        "total": 731835
+      }
+    }
+  }
+}
