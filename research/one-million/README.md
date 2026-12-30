@@ -32,7 +32,7 @@ bash run.sh small history
 bash run.sh search transfer marking
 ```
 
-日本語の実験では `bash run.sh corpus` でデータを取得する。人間の対話は RealPersonaChat の CC BY-SA 4.0、合成の Meguru 2資料は提供元の CC0 表記を参照。出典、分割と除外条件は [報告書 §8](REPORT.md) と [取得処理](lab/corpora.py) に記載。人間の対話本文、公開版の重み、取得したコーパスそのもの、人間の会話で学習した重みを再配布しない。
+日本語の実験では `bash run.sh corpus` でデータを取得する。人間の対話は RealPersonaChat の CC BY-SA 4.0、合成の Meguru 2資料は提供元の CC0 表記を参照。出典、分割と除外条件は [報告書 §8](REPORT.md) と [取得処理](lab/corpora.py) に記載。人間の対話本文、公開版の重み、取得したコーパスそのもの、人間の会話で学習した重みを再配布しない。GitHubに個別の数値配列（`.npz`）は置かない。集計済みの結果はJSONで確認できる。対話別の配列が必要な場合は各評価を実行すると再生成される。
 
 ```bash
 # 先に small を実行する。独立の日本語統合版と確認用の会話
@@ -40,7 +40,7 @@ bash run.sh corpus joint japanese
 python -m lab.chat --model work/joint/shared.pt --trace
 
 # 7記号の計画、再提案、未知の名前、長文、習慣の相談
-bash run.sh days revisions followup names topics wording paragraphs activities
+bash run.sh days revisions followup names topics wording paragraphs outline activities gain
 ```
 
 `/reset` で対話内だけの辞書と履歴を消去し、`/quit` で終了する。全探索・全再学習には長いCPU時間がかかる。現在の作業ブランチでは評価途中の項目、最終試作の重み、配布確認の一部は未収録。途中の計画と最終的な選択は分けて読む。

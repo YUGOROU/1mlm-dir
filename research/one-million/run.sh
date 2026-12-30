@@ -189,6 +189,7 @@ function run_experiment {
     for v in switch all; do
       run_module interleave "work/switch/$v-s103.pt" --seed 838360 --n 48 --methods "$v" --topics 1 2 3 4 --out results/switch-test
     done
+    run_module interleave work/switch/{switch,all}-s103.pt --seed 838391 --n 48 --methods switch all recent address --topics 2 4 --out results/switch-cross
     ;;
   followup)
     local focus_models=(work/recurrence/plan-112.pt work/days/agenda-s92.pt work/recurrence/plan-1.pt work/revision/balanced-s97.pt)
@@ -211,10 +212,19 @@ function run_experiment {
     run_module train_paragraphs
     run_module eval_paragraphs "${expanded[@]}"
     ;;
+  outline)
+    run_module train_outline
+    run_module eval_paragraphs work/outline/{split,rotated,ordinary}-s113.pt --n 64 --seed 872257 --out results/outline-test
+    run_module eval_days work/outline/{split,rotated,ordinary}-s113.pt --n 64 --seed 872257 --tasks regular pair reword --out results/outline-short
+    ;;
   activities)
     run_module eval_habits work/binding/varspan-s95.pt --modes written --n 20 --out results/habits-base
     run_module train_habits
     run_module eval_habits work/habits/habit-{note,text}-s109.pt
+    ;;
+  gain)
+    run_module cross_gain
+    run_module eval_habits work/habits/habit-note-s109.pt work/cross-gain/{direct-1,direct-112,local-1,local-112}.pt --n 48 --seed 845381 --modes held novel shift newwords written --out results/cross-gain-test
     ;;
   # additional commands
   *)

@@ -8,7 +8,59 @@ from __future__ import annotations
 from . import protocol as P
 from .decode_spoken import generate
 
-LAYOUTS=("none","stream","local")
+LAYOUTS=("none","stream","local","split")
+
+
+def contexts(prompt,header):
+    """Disjoint evidence for which items to discuss and how much to say.
+
+    Speech turns are already framed by 3 (USR), 2 (END), 4 (BOT). A
+    truncated initial USR means that the entire window belongs to that turn.
+    Only the two actual emitted header symbols are given to both views.
+    """
+    cut=next((j for j in range(len(prompt)-1,1,-1) if prompt[j]==3),None)
+    if cut is None:
+        past,now=prompt[:2],prompt[2:]
+    else:
+        past,now=prompt[:cut],prompt[cut:]
+    return past+[3,2,4]+list(header),prompt[:2]+now+list(header)
+
+
+def split_response(net,prompts,limit,temperature,seed,read_again,decode):
+    """The speech model emits all tokens including the outline and its mode.
+
+    No case elicits two answers for the same token, and no token is forced.
+    If 2/5/1 slots end early, the failed or truncated sequence stays as is.
+    """
+    if limit<=2:
+        return decode(net,prompts,limit=limit,temperature=temperature,seed=seed)
+    out=decode(net,prompts,limit=2,temperature=temperature,seed=seed)
+    active=[i for i,s in enumerate(out) if len(s)==2 and s[-1]!=2]
+    full={i:(read_again(i,out[i]) if read_again else prompts[i]) for i in active}
+    plans=[i for i in active if out[i]==[P.SEP,33] and full[i][1]==P.SEP-1]
+    views={i:contexts(full[i],out[i]) for i in plans}
+    if plans:
+        parts=decode(net,[views[i][0] for i in plans],limit=min(5,limit-2),
+                     temperature=temperature,seed=seed+1)
+        for i,v in zip(plans,parts):
+            out[i]+=v
+        ready=[i for i in plans if len(out[i])==7 and out[i][-1]!=2 and limit>7]
+        if ready:
+            size=decode(net,[views[i][1] for i in ready],limit=1,
+                        temperature=temperature,seed=seed+2)
+            for i,v in zip(ready,size):
+                out[i]+=v
+    # Ordinary turns keep their full causal prefix, including all emitted
+    # tokens. Short summaries keep their first, independently generated word.
+    for n in (2,8):
+        group=[i for i in active if len(out[i])==n and n<limit and out[i][-1]!=2
+               and not (n==8 and out[i][-1]==P.EXPAND)]
+        if group:
+            parts=decode(net,[full[i]+out[i] for i in group],limit=limit-n,
+                         temperature=temperature,seed=seed+n+3)
+            for i,v in zip(group,parts):
+                out[i]+=v
+    return continuation(net,out,limit,temperature,seed)
 
 
 def continuation(net,sequences,limit,temperature=0.,seed=0,start=0):
@@ -33,6 +85,8 @@ def continuation(net,sequences,limit,temperature=0.,seed=0,start=0):
 def respond(net,prompts,limit,temperature,seed,read_again,layout,decode=generate):
     if layout not in LAYOUTS:
         raise ValueError("unknown paragraph layout")
+    if layout=="split":
+        return split_response(net,prompts,limit,temperature,seed,read_again,decode)
     if layout!="local":
         return decode(net,prompts,limit=limit,temperature=temperature,seed=seed,read_again=read_again)
     outputs=decode(net,prompts,limit=limit,temperature=temperature,seed=seed,

@@ -87,7 +87,7 @@ def summary(samples,traces,paired):
 def given(m,ss,users,items):
     """Diagnostic only. Consume a prescribed outline; never call for LIVE."""
     starts=[P.outline(ids)+[P.EXPAND] for ids in items]
-    if m.layout=="local":
+    if m.layout in ("local","split"):
         sequences=C.continuation(m.speech,starts,LIMIT)
     elif m.layout=="stream":
         prompts=[talk_prompt(P.history_view(s.transcript,m.view)+[m.lexicon.encode(u)],m.context)+header
