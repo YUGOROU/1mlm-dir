@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/research-contract.schema.json",
+  "title": "Research Contract Schema",
+  "description": "Normative schema for researcher-controlled project decisions shared by a researcher, ChatGPT, and Codex. This schema defines legal structure and status semantics; prose instructions must not redefine them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "objective",
+    "decisions",
+    "experiment"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "description": "Schema version. A change to the meaning of an existing field/status requires a new incompatible schema version."
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "stage"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "minLength": 1,
+          "description": "Stable machine-readable project identifier."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Current researcher-defined project/experiment stage, e.g. v0."
+        }
+      }
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hypothesis"],
+      "properties": {
+        "hypothesis": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The researcher-owned hypothesis or central question this contract is meant to preserve."
+        }
+      }
+    },
+    "decisions": {
+      "type": "object",
+      "description": "Decision map. Each key is a stable decision ID. Rename labels, not IDs. Agents must not invent fields or status values outside this schema.",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/decision"
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["success_conditions", "non_goals"],
+      "properties": {
+        "success_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "description": "Minimum conditions that make the current experiment useful enough to stop and return to researcher judgment."
+        },
+        "non_goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "description": "Work explicitly excluded from the current experiment unless the researcher changes the contract."
+        }
+      }
+    }
+  },
+  "$defs": {
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "value",
+        "authority",
+        "status",
+        "rationale"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable name. This may change without renaming the stable decision ID."
+        },
+        "value": {
+          "description": "Current value. `open` and `experimental` decisions must be null."
+        },
+        "authority": {
+          "type": "string",
+          "enum": ["researcher", "codex"],
+          "description": "Who has authority to make the decision. ChatGPT is intentionally not an authority value."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["locked", "open", "delegated", "experimental"],
+          "description": "locked = researcher decision fixed until explicit researcher change; open = researcher decision not yet made and agents must not fill it; delegated = Codex may decide this implementation detail; experimental = researcher has authorized comparison only among allowed_values, with no final value selected."
+        },
+        "rationale": {
+          "type": ["string", "null"],
+          "description": "Why the decision/state exists. Locked decisions require a non-empty rationale."
+        },
+        "allowed_values": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "description": "Only valid for status=experimental. Codex may test these alternatives but may not promote one to the final researcher decision."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status": {"const": "locked"}},
+            "required": ["status"]
+          },
+          "then": {
+            "properties": {
+              "authority": {"const": "researcher"},
+              "value": {"not": {"type": "null"}},
+              "rationale": {"type": "string", "minLength": 1}
+            },
+            "not": {"required": ["allowed_values"]}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status": {"const": "open"}},
+            "required": ["status"]
+          },
+          "then": {
+            "properties": {
+              "authority": {"const": "researcher"},
+              "value": {"type": "null"}
+            },
+            "not": {"required": ["allowed_values"]}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status": {"const": "delegated"}},
+            "required": ["status"]
+          },
+          "then": {
+            "properties": {
+              "authority": {"const": "codex"}
+            },
+            "not": {"required": ["allowed_values"]}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status": {"const": "experimental"}},
+            "required": ["status"]
+          },
+          "then": {
+            "required": ["allowed_values"],
+            "properties": {
+              "authority": {"const": "researcher"},
+              "value": {"type": "null"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+

@@ -1,0 +1,6 @@
+# Install torch first from the relevant CPU / CUDA / macOS index.
+torch==2.16.0
+numpy==2.5.5
+pytest==9.2.0
+PyYAML==6.0.5
+jsonschema==4.26.0
