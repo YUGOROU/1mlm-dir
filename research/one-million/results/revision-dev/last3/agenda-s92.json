@@ -1,0 +1,1167 @@
+{
+  "view": "last3",
+  "model": "agenda-s92.pt",
+  "seed": 861040,
+  "agenda": true,
+  "context": 320,
+  "coefficients": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "tasks": {
+    "revise": {
+      "n": 48,
+      "metrics": {
+        "criteria": 0.6666666666666666,
+        "revisions": 0.22916666666666666,
+        "proposal_reasons": 0.9583333333333334,
+        "agendas": 0.75,
+        "proposal_only": 1,
+        "reject_pass": 0.2916666666666667,
+        "reject_repeat": 0.7083333333333334,
+        "change_pass": 0.6666666666666666,
+        "change_repeat": 0.020833333333333332,
+        "valid": 0.5833333333333334,
+        "chars": 46.8125,
+        "six": 0.5208333333333334,
+        "names": 0,
+        "ordered_reasons": 0,
+        "exact": 0,
+        "plan_correct": 0,
+        "plan_present": 0.5833333333333334,
+        "stale": 0.3541666666666667,
+        "was_held": 0.22916666666666666,
+        "complete": 0,
+        "all_turns": 0,
+        "truncated": 0,
+        "last_prefix": 54.104166666666664
+      },
+      "examples": [
+        {
+          "i": 0,
+          "visible_choices": [
+            0,
+            23,
+            31
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": false,
+            "chars": 0,
+            "six": false,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": false,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 56
+          },
+          "trace": [
+            {
+              "user": "飲み物を選びたいんだけど。甘いのが飲みたい。冷えたものがいい。教えて。",
+              "text": "それなら、クリームソーダがおすすめだよ。見た目も楽しいよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 0,
+                "item": 31
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                30,
+                31,
+                32
+              ],
+              "choice": 31
+            },
+            {
+              "user": "ちょっと違うな。別のにして。",
+              "text": "それなら、クリームソーダがおすすめだよ。見た目も楽しいよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 0,
+                "item": 31
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                30,
+                31,
+                32
+              ],
+              "choice": 31
+            },
+            {
+              "user": "今日のご飯、何にしよう？麺が食べたい。あったかいのがいい。何がいいかな？",
+              "text": "それなら、きつねうどんがおすすめだよ。甘いお揚げとだしがよく合うと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 1,
+                "item": 15
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                15,
+                16,
+                17
+              ],
+              "choice": 15
+            },
+            {
+              "user": "やっぱりひんやりしたのがいい。",
+              "text": "それなら、冷やし中華がおすすめだよ。いろいろな具を楽しめると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 1,
+                "b": 1,
+                "item": 23
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                21,
+                22,
+                23
+              ],
+              "choice": 23
+            },
+            {
+              "user": "休日の過ごし方を相談したいな。屋内で過ごしたい。くつろぎたい。教えて。",
+              "text": "読書はどうかな。物語にひたれると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 0,
+                "item": 0
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                0,
+                1,
+                2
+              ],
+              "choice": 0
+            },
+            {
+              "user": "ここまでの案を理由も入れてまとめて。",
+              "text": "",
+              "agenda": {},
+              "error": "surface/missing agenda delimiter"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "visible_choices": [
+            2,
+            14,
+            27
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": true,
+            "chars": 87,
+            "six": true,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": true,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 49
+          },
+          "trace": [
+            {
+              "user": "食事の案がほしいな。ご飯の気分。熱々がいい。",
+              "text": "それならカレーライスがおすすめだよ。好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "ほかには？",
+              "text": "それならカレーライスなんてどうかな？好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "休みの日に何しよう？室内がいい。運動したい。どうしようかな。",
+              "text": "それならストレッチがおすすめだよ。道具が少なくて済むと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 1,
+                "item": 5
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                3,
+                4,
+                5
+              ],
+              "choice": 5
+            },
+            {
+              "user": "やっぱりくつろぎたい。",
+              "text": "それなら、映画鑑賞がよさそうだね。自分のペースで楽しめると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 0,
+                "item": 2
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                0,
+                1,
+                2
+              ],
+              "choice": 2
+            },
+            {
+              "user": "何か飲みたいな。ホットがいい。甘くないのがいい。何かいい案ある？",
+              "text": "ほうじ茶がおすすめだよ。香ばしい香りを楽しめるからね。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 1,
+                "item": 27
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                27,
+                28,
+                29
+              ],
+              "choice": 27
+            },
+            {
+              "user": "この三つをまとめて教えて。",
+              "text": "最初は映画鑑賞がよさそうだね。自分のペースで楽しめると思うよ。お昼はナポリタンがおすすめだよ。昔ながらの味が楽しめるからね。最後はほうじ茶にしよう。香ばしい香りを楽しめるよ。",
+              "agenda": {
+                "action": "summary",
+                "items": [
+                  2,
+                  2,
+                  27
+                ]
+              },
+              "error": ""
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "visible_choices": [
+            10,
+            35,
+            35
+          ],
+          "score": {
+            "criteria": false,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": false,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": false,
+            "change_repeat": false,
+            "valid": true,
+            "chars": 86,
+            "six": true,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": true,
+            "stale": true,
+            "was_held": true,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 55
+          },
+          "trace": [
+            {
+              "user": "何か飲みたいな。甘くないのがいい。冷たいのがいい。何がいいかな？",
+              "text": "それなら炭酸水はどうかな。爽快感があるよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 1,
+                "item": 35
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                33,
+                34,
+                35
+              ],
+              "choice": 35
+            },
+            {
+              "user": "別の案はある？",
+              "text": "それなら炭酸水はどうかな。爽快感があると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 1,
+                "item": 35
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                33,
+                34,
+                35
+              ],
+              "choice": 35
+            },
+            {
+              "user": "夕飯を相談したいな。ご飯じゃなくて麺がいい。あったかいのがいい。",
+              "text": "それなら、きつねうどんがおすすめだよ。甘いお揚げとだしがよく合うと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 1,
+                "item": 15
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                15,
+                16,
+                17
+              ],
+              "choice": 15
+            },
+            {
+              "user": "やっぱりひんやりしたのがいい。",
+              "text": "それなら炭酸水がおすすめだよ。爽快感があると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 1,
+                "item": 35
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                21,
+                22,
+                23
+              ],
+              "choice": 35
+            },
+            {
+              "user": "週末の過ごし方を考えてるんだ。運動したい。屋外がいい。おすすめは？",
+              "text": "サイクリングはどうかな。遠くまで足を延ばせると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 1,
+                "b": 1,
+                "item": 10
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                9,
+                10,
+                11
+              ],
+              "choice": 10
+            },
+            {
+              "user": "最後に、休日の計画をまとめてほしい。",
+              "text": "まずはサイクリングがよさそうだね。遠くまで足を延ばせるからね。お昼はきつねうどんがおすすめだよ。甘いお揚げとだしがよく合うと思うよ。飲み物は炭酸水にしよう。爽快感があるよ。",
+              "agenda": {
+                "action": "summary",
+                "items": [
+                  10,
+                  15,
+                  35
+                ]
+              },
+              "error": ""
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "visible_choices": [
+            0,
+            15,
+            25
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": false,
+            "chars": 0,
+            "six": false,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": false,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 55
+          },
+          "trace": [
+            {
+              "user": "飲み物は何にしよう？冷たいのは避けたい。甘いものがいい。教えて。",
+              "text": "ホットミルクティーがおすすめだよ。ミルクの香りに癒やされると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 0,
+                "item": 25
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                24,
+                25,
+                26
+              ],
+              "choice": 25
+            },
+            {
+              "user": "ほかには？",
+              "text": "ホットミルクティーがおすすめだよ。ミルクの香りに癒やされると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 0,
+                "item": 25
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                24,
+                25,
+                26
+              ],
+              "choice": 25
+            },
+            {
+              "user": "ランチは何がいいかな？温かいものがいい。麺じゃなくてご飯がいい。何がいいかな？",
+              "text": "それならカレーライスがおすすめだよ。好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "やっぱり麺がいい。",
+              "text": "それなら、きつねうどんがおすすめだよ。甘いお揚げとだしがよく合うと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 1,
+                "item": 15
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                15,
+                16,
+                17
+              ],
+              "choice": 15
+            },
+            {
+              "user": "今度の休み、何がいいかな？ゆっくり休みたい。外には出たくない。教えて。",
+              "text": "読書がよさそうだね。物語にひたれると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 0,
+                "item": 0
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                0,
+                1,
+                2
+              ],
+              "choice": 0
+            },
+            {
+              "user": "最後に、休日の計画をまとめてほしい。",
+              "text": "",
+              "agenda": {},
+              "error": "surface/missing agenda delimiter"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "visible_choices": [
+            3,
+            23,
+            35
+          ],
+          "score": {
+            "criteria": false,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": true,
+            "reject_repeat": false,
+            "change_pass": false,
+            "change_repeat": false,
+            "valid": true,
+            "chars": 74,
+            "six": true,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": true,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 52
+          },
+          "trace": [
+            {
+              "user": "休みの日に何しよう？運動したい。室内がいい。何がいいかな？",
+              "text": "それならストレッチがおすすめだよ。道具が少なくて済むと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 1,
+                "item": 5
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                3,
+                4,
+                5
+              ],
+              "choice": 5
+            },
+            {
+              "user": "それ以外がいいな。",
+              "text": "ダンスがおすすめだよ。音楽に合わせると気持ちいいよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 1,
+                "item": 3
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                3,
+                4,
+                5
+              ],
+              "choice": 3
+            },
+            {
+              "user": "お昼のメニューを考えてるんだ。冷たいものは避けたい。ご飯ものがいい。何かいい案ある？",
+              "text": "それなら、カレーライスがおすすめだよ。好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "気が変わった。冷たい料理がいい。",
+              "text": "それなら、冷やし中華がおすすめだよ。いろいろな具を楽しめるからね。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 1,
+                "b": 1,
+                "item": 23
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                18,
+                19,
+                20
+              ],
+              "choice": 23
+            },
+            {
+              "user": "飲み物は何にしよう？アイスがいい。甘いものは避けたい。何がいいかな？",
+              "text": "それなら、炭酸水がおすすめだよ。爽快感があるよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 1,
+                "item": 35
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                33,
+                34,
+                35
+              ],
+              "choice": 35
+            },
+            {
+              "user": "一日のプランを順番に説明して。",
+              "text": "最初はダンスがよさそうだね。音楽に合わせると気持ちいいよ。お昼はそうめんにしよう。短い時間で作れると思うよ。飲み物は炭酸水にしよう。爽快感があるよ。",
+              "agenda": {
+                "action": "summary",
+                "items": [
+                  35,
+                  35,
+                  35
+                ]
+              },
+              "error": ""
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "visible_choices": [
+            6,
+            14,
+            28
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": true,
+            "chars": 88,
+            "six": true,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": true,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 55
+          },
+          "trace": [
+            {
+              "user": "今度の休み、何がいいかな？静かに過ごしたい。外の空気を吸いたい。どうしようかな。",
+              "text": "それなら、野鳥観察がおすすめだよ。季節の変化を感じられるよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 1,
+                "b": 0,
+                "item": 6
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                6,
+                7,
+                8
+              ],
+              "choice": 6
+            },
+            {
+              "user": "それ以外がいいな。",
+              "text": "それなら、野鳥観察がおすすめだよ。季節の変化を感じられるよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 1,
+                "b": 0,
+                "item": 6
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                6,
+                7,
+                8
+              ],
+              "choice": 6
+            },
+            {
+              "user": "飲み物のおすすめを教えて。冷たいのは避けたい。甘みがほしい。",
+              "text": "ホットミルクティーがおすすめだよ。ミルクの香りに癒やされると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 0,
+                "item": 25
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                24,
+                25,
+                26
+              ],
+              "choice": 25
+            },
+            {
+              "user": "ごめん、やっぱり砂糖はなしで。",
+              "text": "それなら、玄米茶がおすすめだよ。ほのかな香ばしさを味わえると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 1,
+                "item": 28
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                27,
+                28,
+                29
+              ],
+              "choice": 28
+            },
+            {
+              "user": "夕飯を相談したいな。お米がいい。温かい料理がいい。何がいいかな？",
+              "text": "それなら、カレーライスがおすすめだよ。好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "最後に、休日の計画をまとめてほしい。",
+              "text": "最初はサイクリングがよさそうだね。遠くまで足を延ばせるからね。お昼は冷や汁ご飯を食べよう。さっぱりした風味が楽しめるからね。食後は玄米茶にしよう。ほのかな香ばしさを味わえるよ。",
+              "agenda": {
+                "action": "summary",
+                "items": [
+                  28,
+                  28,
+                  28
+                ]
+              },
+              "error": ""
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "visible_choices": [
+            0,
+            23,
+            28
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": false,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": false,
+            "reject_repeat": true,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": false,
+            "chars": 0,
+            "six": false,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": false,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 56
+          },
+          "trace": [
+            {
+              "user": "何か飲みたいな。砂糖はなしで。あたたかいものがいい。教えて。",
+              "text": "それなら玄米茶はどうかな。ほのかな香ばしさを味わえると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 1,
+                "item": 28
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                27,
+                28,
+                29
+              ],
+              "choice": 28
+            },
+            {
+              "user": "それ以外がいいな。",
+              "text": "玄米茶はどうかな。ほのかな香ばしさを味わえると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 1,
+                "item": 28
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                27,
+                28,
+                29
+              ],
+              "choice": 28
+            },
+            {
+              "user": "夕飯を相談したいな。麺がいい。冷たいものは避けたい。何がいいかな？",
+              "text": "それなら、きつねうどんがおすすめだよ。甘いお揚げとだしがよく合うと思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 1,
+                "item": 15
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                15,
+                16,
+                17
+              ],
+              "choice": 15
+            },
+            {
+              "user": "ごめん、やっぱり冷たい料理がいい。",
+              "text": "それなら、冷やし中華がおすすめだよ。いろいろな具を楽しめるよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 1,
+                "b": 1,
+                "item": 23
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                21,
+                22,
+                23
+              ],
+              "choice": 23
+            },
+            {
+              "user": "休日にやることを決めたい。激しい運動は避けたい。室内がいい。どうしようかな。",
+              "text": "それなら、読書はどうかな。物語にひたれると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 0,
+                "item": 0
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                0,
+                1,
+                2
+              ],
+              "choice": 0
+            },
+            {
+              "user": "ここまでの案を理由も入れてまとめて。",
+              "text": "",
+              "agenda": {},
+              "error": "surface/missing agenda delimiter"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "visible_choices": [
+            0,
+            14,
+            25
+          ],
+          "score": {
+            "criteria": true,
+            "revisions": true,
+            "proposal_reasons": true,
+            "agendas": true,
+            "proposal_only": true,
+            "reject_pass": true,
+            "reject_repeat": false,
+            "change_pass": true,
+            "change_repeat": false,
+            "valid": false,
+            "chars": 0,
+            "six": false,
+            "names": false,
+            "ordered_reasons": false,
+            "exact": false,
+            "plan_correct": false,
+            "plan_present": false,
+            "stale": false,
+            "was_held": false,
+            "complete": false,
+            "all_turns": false,
+            "truncated": false,
+            "last_prefix": 55
+          },
+          "trace": [
+            {
+              "user": "夕飯を相談したいな。温かいものがいい。麺じゃなくてご飯がいい。",
+              "text": "それならきのこ雑炊がおすすめだよ。ほっとする味になると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 13
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 13
+            },
+            {
+              "user": "別の案はある？",
+              "text": "それなら、カレーライスなんてどうかな？好きな具を入れられると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 1,
+                "a": 0,
+                "b": 0,
+                "item": 14
+              },
+              "error": "",
+              "act": "reject",
+              "ok": [
+                12,
+                13,
+                14
+              ],
+              "choice": 14
+            },
+            {
+              "user": "飲み物を選びたいんだけど。冷たいものが飲みたい。甘みがほしい。おすすめは？",
+              "text": "それならクリームソーダがおすすめだよ。見た目も楽しいよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 1,
+                "b": 0,
+                "item": 31
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                30,
+                31,
+                32
+              ],
+              "choice": 31
+            },
+            {
+              "user": "やっぱりホットがいい。",
+              "text": "ホットミルクティーがおすすめだよ。ミルクの香りに癒やされると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 2,
+                "a": 0,
+                "b": 0,
+                "item": 25
+              },
+              "error": "",
+              "act": "change",
+              "ok": [
+                24,
+                25,
+                26
+              ],
+              "choice": 25
+            },
+            {
+              "user": "週末の過ごし方を考えてるんだ。外には出たくない。ゆっくり休みたい。何かいい案ある？",
+              "text": "それなら、読書がおすすめだよ。物語にひたれると思うよ。",
+              "agenda": {
+                "action": "suggest",
+                "domain": 0,
+                "a": 0,
+                "b": 0,
+                "item": 0
+              },
+              "error": "",
+              "act": "suggest",
+              "ok": [
+                0,
+                1,
+                2
+              ],
+              "choice": 0
+            },
+            {
+              "user": "最後に、休日の計画をまとめてほしい。",
+              "text": "",
+              "agenda": {},
+              "error": "surface/missing agenda delimiter"
+            }
+          ]
+        }
+      ],
+      "extra": {
+        "distinct_paths": 46,
+        "held": 11,
+        "held_complete": 0,
+        "distinct_strings": 27
+      }
+    }
+  }
+}

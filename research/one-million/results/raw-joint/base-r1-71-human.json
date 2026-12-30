@@ -1,0 +1,36 @@
+{
+  "file": "base-r1-71-human.pt",
+  "params": {
+    "learned": 918656,
+    "frozen": 0,
+    "buffers": 16,
+    "total": 918672
+  },
+  "split": "test",
+  "frame_user": {
+    "prefix": [
+      1,
+      3
+    ],
+    "n": 256,
+    "valid": 252,
+    "unique": 85,
+    "exact_training": 218,
+    "triples": 0,
+    "median_chars": 6.0,
+    "long": 8
+  },
+  "frame_agent": {
+    "prefix": [
+      1,
+      4
+    ],
+    "n": 256,
+    "valid": 255,
+    "unique": 94,
+    "exact_training": 220,
+    "triples": 0,
+    "median_chars": 6.0,
+    "long": 8
+  }
+}

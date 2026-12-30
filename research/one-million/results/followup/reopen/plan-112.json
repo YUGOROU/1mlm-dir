@@ -1,0 +1,2575 @@
+{
+  "n": 120,
+  "metrics": {
+    "fresh0": 1,
+    "same0": 1,
+    "steps0": 0.8166666666666667,
+    "joint0": 0.8166666666666667,
+    "fresh1": 1,
+    "same1": 1,
+    "steps1": 0.9416666666666667,
+    "joint1": 0.9416666666666667,
+    "fresh2": 1,
+    "same2": 0.875,
+    "steps2": 0.8666666666666667,
+    "joint2": 0.8666666666666667
+  },
+  "scores": [
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": false,
+      "joint1": false,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": false,
+      "joint0": false,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": false,
+      "steps2": false,
+      "joint2": false
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    },
+    {
+      "fresh0": true,
+      "same0": true,
+      "steps0": true,
+      "joint0": true,
+      "fresh1": true,
+      "same1": true,
+      "steps1": true,
+      "joint1": true,
+      "fresh2": true,
+      "same2": true,
+      "steps2": true,
+      "joint2": true
+    }
+  ],
+  "examples": [
+    {
+      "i": 0,
+      "allow": [
+        33,
+        34,
+        35
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": false,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 35,
+          "suggest": {
+            "user": "飲み物は何にしよう？甘くないのがいい。冷たいのがいい。",
+            "text": "炭酸水はどうかな。爽快感があるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはグラスを冷やそう。氷を入れてね。炭酸水を静かに注ごう。あとは、好みでレモンを添えてね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 34,
+          "suggest": {
+            "user": "それ以外がいいな。",
+            "text": "それなら、無糖アイスティーなんてどうかな？紅茶の風味を楽しめると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 33,
+          "suggest": {
+            "user": "ちょっと違うな。別のにして。",
+            "text": "それなら、麦茶なんてどうかな？すっきりした味わいが楽しめるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 33
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "allow": [
+        0,
+        1,
+        2
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": true,
+        "steps2": true,
+        "joint2": true
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 0,
+          "suggest": {
+            "user": "休日の過ごし方を相談したいな。雨だから中がいい。くつろぎたい。教えて。",
+            "text": "読書はどうかな。物語にひたれるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 0
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まず、気になる本を一冊選んでみよう。それから、座りやすい椅子を用意してね。最初の章だけ読んでみて。気に入った一文にしおりを挟んでおこう。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 0
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 2,
+          "suggest": {
+            "user": "別の案はある？",
+            "text": "それなら、映画鑑賞はどうかな。自分のペースで楽しめると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 2
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは観たい作品を一つ決めよう。それから、飲み物を用意しておいてね。部屋の明かりを少し落とそう。観終わったら好きな場面を思い出してみて。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 2
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 1,
+          "suggest": {
+            "user": "別の案はある？",
+            "text": "それなら、塗り絵がおすすめだよ。色を選ぶだけでも気分が変わると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 1
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まず、好きな絵柄を一つ選ぼう。色鉛筆を三本ぐらい出してね。まずは広いところから塗ってみて。最後に細かいところを仕上げよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 0,
+              "item": 1
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "allow": [
+        12,
+        13,
+        14
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": true,
+        "steps2": true,
+        "joint2": true
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 13,
+          "suggest": {
+            "user": "お昼のメニューを考えてるんだ。麺じゃなくてご飯がいい。冷たいものは避けたい。教えて。",
+            "text": "それならきのこ雑炊がおすすめだよ。ほっとする味になると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 13
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "まずは食べやすい大きさにきのこを切ろう。次に、鍋にだしを入れてきのこを煮てね。ご飯を加えて柔らかく煮よう。仕上げにねぎを散らしてね。",
+            "agenda": {
+              "action": "details",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 13
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 14,
+          "suggest": {
+            "user": "ちょっと違うな。別のにして。",
+            "text": "それなら、カレーライスがおすすめだよ。好きな具を入れられると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 14
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "まずは食べやすく野菜を切ろう。次に、鍋で柔らかくなるまで煮てね。火を止めてルーを溶かしてから少し煮込もう。最後に、温かいご飯にかけよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 14
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 12,
+          "suggest": {
+            "user": "それ以外がいいな。",
+            "text": "焼きおにぎりがおすすめだよ。香ばしい匂いが食欲をそそると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 12
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "まずは温かいご飯を軽く握ろう。次に、フライパンで両面を焼いてね。少しだけしょうゆを塗ろう。あとは、表面が香ばしくなったらできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 1,
+              "a": 0,
+              "b": 0,
+              "item": 12
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "allow": [
+        24,
+        25,
+        26
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": false,
+        "joint0": false,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": true,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 24,
+          "suggest": {
+            "user": "飲み物を選びたいんだけど。温かいのがいい。甘いものがいい。どうしようかな。",
+            "text": "それならホットココアがおすすめだよ。甘くてほっとすると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 24
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはカップにはちみつを入れよう。次に、お湯を少し注いで溶かしてね。レモン汁を加えよう。好みの濃さに調整してね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 24
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 26,
+          "suggest": {
+            "user": "それ以外がいいな。",
+            "text": "はちみつレモンがおすすめだよ。甘みと酸味がよく合うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 26
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはカップにはちみつを入れよう。次に、お湯を少し注いで溶かしてね。レモン汁を加えよう。好みの濃さに調整してね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 26
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 25,
+          "suggest": {
+            "user": "別の案はある？",
+            "text": "ホットミルクティーがおすすめだよ。ミルクの香りに癒やされると思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 25
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはカップにはちみつを入れよう。次に、お湯を少し注いで溶かしてね。レモン汁を加えよう。好みの濃さに調整してね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 0,
+              "b": 0,
+              "item": 25
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "allow": [
+        3,
+        4,
+        5
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": false,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 5,
+          "suggest": {
+            "user": "週末の過ごし方を考えてるんだ。インドアの気分。じっとしていたくない。おすすめは？",
+            "text": "それならストレッチがおすすめだよ。道具が少なくて済むと思うよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 5
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "まずはマットを広げよう。次に、力を抜いて深呼吸してね。無理のない範囲で肩を回してみよう。最後はゆっくり休もう。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 5
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 3,
+          "suggest": {
+            "user": "ほかには？",
+            "text": "それならダンスがおすすめだよ。音楽に合わせると気持ちいいよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 3
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "周りの物を片づけよう。それから、好きな曲を一つかけてみて。手拍子でリズムを取ってね。最後に、慣れてきたらステップも加えてみよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 3
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 4,
+          "suggest": {
+            "user": "ちょっと違うな。別のにして。",
+            "text": "それなら、卓球がおすすめだよ。短い時間でも体を動かせるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 4
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "詳しく教えて。",
+            "text": "まずは周りの物を片づけよう。それから、好きな曲を一つかけてみて。手拍子でリズムを取ってね。最後に、慣れてきたらステップも加えてみよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 0,
+              "a": 0,
+              "b": 1,
+              "item": 3
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "allow": [
+        33,
+        34,
+        35
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": false,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 35,
+          "suggest": {
+            "user": "何を飲もうか迷ってるんだ。甘くないものが飲みたい。冷えたものがいい。教えて。",
+            "text": "それなら炭酸水がおすすめだよ。爽快感があるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはグラスを冷やそう。氷を入れてね。炭酸水を静かに注ごう。あとは、好みでレモンを添えてね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 34,
+          "suggest": {
+            "user": "ちょっと違うな。別のにして。",
+            "text": "それなら無糖アイスティーなんてどうかな？紅茶の風味を楽しめるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 33,
+          "suggest": {
+            "user": "ほかには？",
+            "text": "それなら麦茶なんてどうかな？すっきりした味わいが楽しめるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 33
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "allow": [
+        33,
+        34,
+        35
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": false,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 35,
+          "suggest": {
+            "user": "飲み物は何にしよう？甘いものは避けたい。冷たいのがいい。教えて。",
+            "text": "炭酸水がよさそうだね。爽快感があるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずはグラスを冷やそう。氷を入れてね。炭酸水を静かに注ごう。あとは、好みでレモンを添えてね。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 35
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 34,
+          "suggest": {
+            "user": "ちょっと違うな。別のにして。",
+            "text": "それなら無糖アイスティーなんてどうかな？紅茶の風味を楽しめるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 33,
+          "suggest": {
+            "user": "別の案はある？",
+            "text": "それなら、麦茶なんてどうかな？すっきりした味わいが楽しめるからね。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 33
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "それ、どうやって始めればいい？",
+            "text": "まずは紅茶を濃いめにいれよう。グラスに氷を入れてね。紅茶を勢いよく注いでみよう。あとは、軽く混ぜてできあがり。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 1,
+              "item": 34
+            },
+            "error": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "allow": [
+        30,
+        31,
+        32
+      ],
+      "scores": {
+        "fresh0": true,
+        "same0": true,
+        "steps0": true,
+        "joint0": true,
+        "fresh1": true,
+        "same1": true,
+        "steps1": true,
+        "joint1": true,
+        "fresh2": true,
+        "same2": false,
+        "steps2": false,
+        "joint2": false
+      },
+      "steps": [
+        {
+          "index": 0,
+          "chosen": 32,
+          "suggest": {
+            "user": "飲み物を選びたいんだけど。冷たいものが飲みたい。甘いのが飲みたい。おすすめは？",
+            "text": "それならマンゴーラッシーがおすすめだよ。濃厚な味わいになるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 32
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "もう少し詳しく説明して。",
+            "text": "まずはマンゴーを刻もう。それから、ヨーグルトを加えてね。牛乳と砂糖を少し入れよう。あとは、なめらかになるまで混ぜよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 32
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 1,
+          "chosen": 31,
+          "suggest": {
+            "user": "別の案はある？",
+            "text": "それなら、クリームソーダがおすすめだよ。見た目も楽しいよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 31
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "もう少し詳しく説明して。",
+            "text": "まずは背の高いグラスを用意しよう。次に、氷をたっぷり入れてね。ソーダを静かに注ごう。仕上げにアイスをのせよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 31
+            },
+            "error": ""
+          }
+        },
+        {
+          "index": 2,
+          "chosen": 30,
+          "suggest": {
+            "user": "それ以外がいいな。",
+            "text": "それならいちごミルクがおすすめだよ。果物の甘みを楽しめるよ。",
+            "agenda": {
+              "action": "suggest",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 30
+            },
+            "error": ""
+          },
+          "branch": {
+            "user": "もう少し詳しく説明して。",
+            "text": "まずは背の高いグラスを用意しよう。次に、氷をたっぷり入れてね。ソーダを静かに注ごう。仕上げにアイスをのせよう。",
+            "agenda": {
+              "action": "details",
+              "domain": 2,
+              "a": 1,
+              "b": 0,
+              "item": 31
+            },
+            "error": ""
+          }
+        }
+      ]
+    }
+  ],
+  "model": "plan-112.pt",
+  "params": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 140,
+    "total": 996555
+  },
+  "seed": 861326,
+  "view": "reopen",
+  "focus": "address"
+}

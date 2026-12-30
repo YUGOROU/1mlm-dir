@@ -1,0 +1,71 @@
+{
+  "real": {
+    "cc0": {
+      "n": 784,
+      "last": 6,
+      "previous": 4,
+      "chars_last_seen": 34,
+      "chars": 16144
+    },
+    "human": {
+      "n": 784,
+      "last": 21,
+      "previous": 22,
+      "chars_last_seen": 167,
+      "chars": 16144
+    },
+    "all": {
+      "n": 784,
+      "last": 22,
+      "previous": 22,
+      "chars_last_seen": 175,
+      "chars": 16144
+    }
+  },
+  "short": {
+    "cc0": {
+      "n": 944,
+      "last": 99,
+      "previous": 108,
+      "chars_last_seen": 701,
+      "chars": 13683
+    },
+    "human": {
+      "n": 944,
+      "last": 19,
+      "previous": 27,
+      "chars_last_seen": 133,
+      "chars": 13683
+    },
+    "all": {
+      "n": 944,
+      "last": 102,
+      "previous": 109,
+      "chars_last_seen": 730,
+      "chars": 13683
+    }
+  },
+  "long": {
+    "cc0": {
+      "n": 1001,
+      "last": 526,
+      "previous": 999,
+      "chars_last_seen": 3799,
+      "chars": 8869
+    },
+    "human": {
+      "n": 1001,
+      "last": 1,
+      "previous": 0,
+      "chars_last_seen": 7,
+      "chars": 8869
+    },
+    "all": {
+      "n": 1001,
+      "last": 526,
+      "previous": 999,
+      "chars_last_seen": 3799,
+      "chars": 8869
+    }
+  }
+}

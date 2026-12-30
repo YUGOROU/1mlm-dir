@@ -1,0 +1,30 @@
+{
+  "path": "both-r1-71.pt",
+  "split": "dev",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "torch": "2.16.0+cpu",
+  "real": {
+    "n": 872,
+    "dialogs": 218,
+    "chars": 19915,
+    "bits_per_char": 3.662667669109244,
+    "advantage_nats": 6.154795375061256,
+    "retrieval4": 0.7844036697247706
+  },
+  "delayed": {
+    "n": 781,
+    "valid_original": 0.9884763124199744,
+    "recall_original": 0.5915492957746479,
+    "bare_repeat": 0.0499359795134443,
+    "valid_swap": 0.9788732394366197,
+    "recall_swap": 0.6651728553137004,
+    "both_swap": 0.5364916773367477,
+    "forced_prefix_both": 1.0,
+    "forced_prefix_margin": 33.785640211521006
+  }
+}

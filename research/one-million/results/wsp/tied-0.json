@@ -1,0 +1,214 @@
+{
+  "design": "tied",
+  "seed": 0,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "params": 693248,
+  "extra_fixed_effective": 0,
+  "steps": 2000,
+  "train_sec": 1444.5613422700008,
+  "curve": [
+    [
+      100,
+      4.003069448471069
+    ],
+    [
+      200,
+      2.5111737418174744
+    ],
+    [
+      300,
+      2.0621598184108736
+    ],
+    [
+      400,
+      1.9170257771015167
+    ],
+    [
+      500,
+      1.8377737164497376
+    ],
+    [
+      600,
+      1.7650919163227081
+    ],
+    [
+      700,
+      1.7188721334934234
+    ],
+    [
+      800,
+      1.6707481288909911
+    ],
+    [
+      900,
+      1.6353577888011932
+    ],
+    [
+      1000,
+      1.6072587525844575
+    ],
+    [
+      1100,
+      1.5807277464866638
+    ],
+    [
+      1200,
+      1.579765374660492
+    ],
+    [
+      1300,
+      1.5462219274044038
+    ],
+    [
+      1400,
+      1.5304074466228486
+    ],
+    [
+      1500,
+      1.5152154386043548
+    ],
+    [
+      1600,
+      1.4975377559661864
+    ],
+    [
+      1700,
+      1.48264972448349
+    ],
+    [
+      1800,
+      1.4740885591506958
+    ],
+    [
+      1900,
+      1.4606731176376342
+    ],
+    [
+      2000,
+      1.4535416913032533
+    ]
+  ],
+  "nll": 1.473059892654419,
+  "valid_tokens": 19552,
+  "p_struct": 0.32170358300209045,
+  "p_struct_max": 0.5056596994400024,
+  "acc_struct": 0.6960739493370056,
+  "p_struct_bound": 0.633398183713329,
+  "gamma": 2.0766496658325195,
+  "n": 512,
+  "valid": 0.1953125,
+  "clean": 0.19140625,
+  "examples": [
+    {
+      "status": "invalid",
+      "tokens": [
+        "@decl",
+        "@polite",
+        "@nonpast",
+        "@pos",
+        "@with",
+        "n:father",
+        "@time",
+        "time:this_morning",
+        "@v",
+        "v:shop",
+        "@end"
+      ],
+      "error": "expected '@v', got '@time'"
+    },
+    {
+      "status": "invalid",
+      "tokens": [
+        "@decl",
+        "@v",
+        "v:walk",
+        "@pred",
+        "v:fish",
+        "@decl",
+        "@polite",
+        "@past",
+        "@pos",
+        "@loc",
+        "n:shop",
+        "@pred",
+        "v:walk",
+        "@end"
+      ],
+      "error": "expected one of ['@plain', '@polite'], got '@v'"
+    },
+    {
+      "status": "invalid",
+      "tokens": [
+        "@decl",
+        "@plain",
+        "@nonpast",
+        "@neg",
+        "@time",
+        "time:lunch_break",
+        "@nonpast",
+        "@pos",
+        "@topic",
+        "n:department_store",
+        "@plain",
+        "@nonpast",
+        "@neg",
+        "@obj",
+        "n:curry",
+        "@v",
+        "v:eat",
+        "@obj",
+        "n:child",
+        "num:8",
+        "c:person",
+        "@v",
+        "v:scold",
+        "@with",
+        "n:boss",
+        "@x_end",
+        "v:play",
+        "@end"
+      ],
+      "error": "expected '@v', got '@nonpast'"
+    },
+    {
+      "status": "invalid",
+      "tokens": [
+        "@decl",
+        "@polite",
+        "@nonpast",
+        "@pos",
+        "@loc",
+        "n:hospital",
+        "@v",
+        "v:sleep",
+        "@x_end",
+        "v:drink",
+        "@adv",
+        "adv:definitely",
+        "@v",
+        "v:see",
+        "@pred",
+        "a:big",
+        "@end"
+      ],
+      "error": "expected '@end', got '@x_end'"
+    },
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@plain",
+        "@nonpast",
+        "@neg",
+        "@with",
+        "n:cat",
+        "@v",
+        "v:wait",
+        "@end"
+      ],
+      "japanese": "猫と待たない。",
+      "violations": []
+    }
+  ]
+}

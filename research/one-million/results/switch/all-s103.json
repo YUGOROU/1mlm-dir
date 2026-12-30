@@ -1,0 +1,484 @@
+{
+  "initial": "varspan-s95.pt",
+  "method": "all",
+  "seed": 103,
+  "steps": 1536,
+  "lr": 0.00048,
+  "warmup": 96,
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "weights": {
+    "intro": [
+      17,
+      11
+    ],
+    "reaction": [
+      12,
+      9
+    ],
+    "review": [
+      30,
+      9
+    ],
+    "single": [
+      9,
+      9
+    ],
+    "router": [
+      3,
+      16
+    ],
+    "summary": [
+      5,
+      4
+    ],
+    "change": [
+      4,
+      8
+    ],
+    "reject": [
+      4,
+      8
+    ],
+    "detail": [
+      2,
+      6
+    ],
+    "proposal": [
+      2,
+      7
+    ],
+    "encode": [
+      4,
+      14
+    ],
+    "voice": [
+      4,
+      14
+    ],
+    "free": [
+      2,
+      20
+    ],
+    "chat": [
+      2,
+      10
+    ]
+  },
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "curve": [
+    {
+      "step": 128,
+      "train": 0.3077639614439262,
+      "dev": {
+        "intro": 0.08402284979820251,
+        "reaction": 0.07805023342370987,
+        "review": 0.23426081240177155,
+        "single": 0.039445459842681885,
+        "summary": 0.16967129707336426,
+        "encode": 0.004173801280558109
+      },
+      "sec": 368.2919221820048,
+      "examples": {
+        "reaction": 189,
+        "reject": 88,
+        "review": 279,
+        "summary": 32,
+        "intro": 165,
+        "voice": 56,
+        "detail": 24,
+        "change": 16,
+        "chat": 40,
+        "proposal": 21,
+        "single": 108,
+        "encode": 70,
+        "router": 48,
+        "free": 100
+      },
+      "targets": "1e02aa3eb82f6411a28c65d27bda99b5930e81cd075d9ebe2c9f230d12e44ece",
+      "data": "79902a4449ed6ca172c98c7a0031586464fcd3da051c5b54b95ae290cb54e6c8",
+      "labels": 21277,
+      "positions": 89177,
+      "padded": 107985
+    },
+    {
+      "step": 256,
+      "train": 0.14763211930891204,
+      "dev": {
+        "intro": 0.05011548846960068,
+        "reaction": 0.06688199937343597,
+        "review": 0.1009136289358139,
+        "single": 0.03779841214418411,
+        "summary": 0.16893243789672852,
+        "encode": 0.023900805041193962
+      },
+      "sec": 747.1642578750034,
+      "examples": {
+        "reaction": 333,
+        "reject": 128,
+        "review": 729,
+        "summary": 64,
+        "intro": 330,
+        "voice": 112,
+        "detail": 30,
+        "change": 56,
+        "chat": 60,
+        "proposal": 49,
+        "single": 171,
+        "encode": 126,
+        "router": 144,
+        "free": 120
+      },
+      "targets": "abc88535fb78099b01e188229c3d1cbc9fe7d28f420f57035767350a67985f84",
+      "data": "5e777b6fac67ffdedde550cbc17aee829d17859fb20c0db6ba1d7cb352937497",
+      "labels": 42294,
+      "positions": 188180,
+      "padded": 227720
+    },
+    {
+      "step": 384,
+      "train": 0.12352507495331562,
+      "dev": {
+        "intro": 0.04858497530221939,
+        "reaction": 0.0486551858484745,
+        "review": 0.0721844807267189,
+        "single": 0.029979819431900978,
+        "summary": 0.16712690889835358,
+        "encode": 0.03445953130722046
+      },
+      "sec": 1175.4987224340002,
+      "examples": {
+        "reaction": 540,
+        "reject": 168,
+        "review": 1089,
+        "summary": 96,
+        "intro": 517,
+        "voice": 168,
+        "detail": 42,
+        "change": 64,
+        "chat": 90,
+        "proposal": 49,
+        "single": 243,
+        "encode": 196,
+        "router": 256,
+        "free": 220
+      },
+      "targets": "b8214f22f764cc1f9568e229d4921145037c70dab1aea317ffe3f4125af1d385",
+      "data": "8586fac412c75bb68499def6f7389dd77bc8517f8957a0f760c7936183c0e66f",
+      "labels": 62554,
+      "positions": 281698,
+      "padded": 341782
+    },
+    {
+      "step": 512,
+      "train": 0.1348700253206228,
+      "dev": {
+        "intro": 0.05182325467467308,
+        "reaction": 0.06376920640468597,
+        "review": 0.08480819314718246,
+        "single": 0.04961354285478592,
+        "summary": 0.1716267615556717,
+        "encode": 0.05173793062567711
+      },
+      "sec": 1576.3966335620062,
+      "examples": {
+        "reaction": 648,
+        "reject": 248,
+        "review": 1368,
+        "summary": 128,
+        "intro": 781,
+        "voice": 252,
+        "detail": 66,
+        "change": 112,
+        "chat": 100,
+        "proposal": 84,
+        "single": 333,
+        "encode": 252,
+        "router": 320,
+        "free": 280
+      },
+      "targets": "d090438a63d3baf8308a1a7a14fc736c66688c322d939c396bb26ae0c0938dd9",
+      "data": "ac14e895f5c6ba782e0b7747c091bd3f1db81a7e1144abbcf79b40e6097d97bf",
+      "labels": 84893,
+      "positions": 369756,
+      "padded": 450016
+    },
+    {
+      "step": 640,
+      "train": 0.08833693044690388,
+      "dev": {
+        "intro": 0.053232524544000626,
+        "reaction": 0.046914681792259216,
+        "review": 0.056527893990278244,
+        "single": 0.032245565205812454,
+        "summary": 0.18123705685138702,
+        "encode": 0.014174479991197586
+      },
+      "sec": 2099.094762039007,
+      "examples": {
+        "reaction": 828,
+        "reject": 248,
+        "review": 1746,
+        "summary": 156,
+        "intro": 1045,
+        "voice": 280,
+        "detail": 78,
+        "change": 144,
+        "chat": 110,
+        "proposal": 112,
+        "single": 405,
+        "encode": 378,
+        "router": 352,
+        "free": 340
+      },
+      "targets": "b78b770595cc0595137247dc474b43ed41de587933f4a01cb0ce2afc9f682d90",
+      "data": "04bcc5eb40e423aa630b6289953099c880ae804adc7aa2fa2bc7743a9f61730a",
+      "labels": 105732,
+      "positions": 467790,
+      "padded": 568410
+    },
+    {
+      "step": 768,
+      "train": 0.1000413051358505,
+      "dev": {
+        "intro": 0.05042776092886925,
+        "reaction": 0.05516573414206505,
+        "review": 0.029187288135290146,
+        "single": 0.04351823031902313,
+        "summary": 0.16707843542099,
+        "encode": 0.011122279800474644
+      },
+      "sec": 2590.868703102009,
+      "examples": {
+        "reaction": 945,
+        "reject": 304,
+        "review": 2151,
+        "summary": 168,
+        "intro": 1309,
+        "voice": 364,
+        "detail": 90,
+        "change": 192,
+        "chat": 120,
+        "proposal": 133,
+        "single": 477,
+        "encode": 476,
+        "router": 352,
+        "free": 400
+      },
+      "targets": "2b2d585e483d964e9dcbbcc31b973a4be714ed091aa95f3a75acdebd6c29d1b2",
+      "data": "2908b406a0f0a3e4a7079f12a985aa733973a61a5aae161541a20ba9dcc677d7",
+      "labels": 127776,
+      "positions": 565756,
+      "padded": 687721
+    },
+    {
+      "step": 896,
+      "train": 0.11082204120191354,
+      "dev": {
+        "intro": 0.04262058809399605,
+        "reaction": 0.048859428614377975,
+        "review": 0.042526841163635254,
+        "single": 0.04386848583817482,
+        "summary": 0.15856720507144928,
+        "encode": 0.023625940084457397
+      },
+      "sec": 3031.251662144001,
+      "examples": {
+        "reaction": 1071,
+        "reject": 360,
+        "review": 2466,
+        "summary": 192,
+        "intro": 1562,
+        "voice": 434,
+        "detail": 108,
+        "change": 224,
+        "chat": 140,
+        "proposal": 154,
+        "single": 612,
+        "encode": 546,
+        "router": 432,
+        "free": 420
+      },
+      "targets": "1f111601af3fbf6cd574955ba427c420aaa84b8ee768f776fc8abe9b287467f1",
+      "data": "83e39ff7cc711d6e770976e06bb8057a49829a0c5edc3bd327c02cce65740b17",
+      "labels": 149660,
+      "positions": 657972,
+      "padded": 799967
+    },
+    {
+      "step": 1024,
+      "train": 0.09031629560751851,
+      "dev": {
+        "intro": 0.04263126105070114,
+        "reaction": 0.046117864549160004,
+        "review": 0.032318249344825745,
+        "single": 0.03457343205809593,
+        "summary": 0.16112330555915833,
+        "encode": 0.018741289153695107
+      },
+      "sec": 3455.9769613499957,
+      "examples": {
+        "reaction": 1170,
+        "reject": 416,
+        "review": 2844,
+        "summary": 224,
+        "intro": 1837,
+        "voice": 518,
+        "detail": 108,
+        "change": 240,
+        "chat": 150,
+        "proposal": 168,
+        "single": 720,
+        "encode": 658,
+        "router": 496,
+        "free": 420
+      },
+      "targets": "fa7364e82f5a4196c4e307f63130d2afb05729c4eb641849334df3a65a253881",
+      "data": "2a3a09c550422d1e326a7310a3893bbe608b6a5b3ab7073e0fb9e47bc69ba6fd",
+      "labels": 170472,
+      "positions": 751949,
+      "padded": 914568
+    },
+    {
+      "step": 1152,
+      "train": 0.12342788330832855,
+      "dev": {
+        "intro": 0.04101058840751648,
+        "reaction": 0.04806385934352875,
+        "review": 0.02787664532661438,
+        "single": 0.03225205838680267,
+        "summary": 0.15777085721492767,
+        "encode": 0.02013886347413063
+      },
+      "sec": 3842.7025652080047,
+      "examples": {
+        "reaction": 1314,
+        "reject": 440,
+        "review": 3186,
+        "summary": 252,
+        "intro": 2068,
+        "voice": 616,
+        "detail": 114,
+        "change": 296,
+        "chat": 180,
+        "proposal": 196,
+        "single": 828,
+        "encode": 714,
+        "router": 544,
+        "free": 460
+      },
+      "targets": "b44ed67fbee2fa20437e0cc0a2a7092dae0dca82324c3945315c7df107253038",
+      "data": "82bbf8a0ba0903dacc7a687efbbedfb222620da92906e019eaacdab0c9bb1ea0",
+      "labels": 191969,
+      "positions": 845330,
+      "padded": 1028816
+    },
+    {
+      "step": 1280,
+      "train": 0.10393176627246258,
+      "dev": {
+        "intro": 0.03973957151174545,
+        "reaction": 0.05017569288611412,
+        "review": 0.014721965417265892,
+        "single": 0.03140656650066376,
+        "summary": 0.15807992219924927,
+        "encode": 0.018434902653098106
+      },
+      "sec": 4169.782987724,
+      "examples": {
+        "reaction": 1449,
+        "reject": 472,
+        "review": 3609,
+        "summary": 280,
+        "intro": 2255,
+        "voice": 658,
+        "detail": 138,
+        "change": 312,
+        "chat": 200,
+        "proposal": 217,
+        "single": 918,
+        "encode": 770,
+        "router": 640,
+        "free": 540
+      },
+      "targets": "de1f23d2d77446fae9a76752a89714db1cc7a721c7eae25ba000912028a2ff30",
+      "data": "a12669bd176c73c050af8af2ed680527e9695a284a1649bdab6e349fa2d3b207",
+      "labels": 213031,
+      "positions": 941690,
+      "padded": 1145931
+    },
+    {
+      "step": 1408,
+      "train": 0.09640901213934445,
+      "dev": {
+        "intro": 0.04177309572696686,
+        "reaction": 0.046657707542181015,
+        "review": 0.020315151661634445,
+        "single": 0.029962265864014626,
+        "summary": 0.16558730602264404,
+        "encode": 0.019060827791690826
+      },
+      "sec": 4539.479057819,
+      "examples": {
+        "reaction": 1584,
+        "reject": 512,
+        "review": 3987,
+        "summary": 308,
+        "intro": 2453,
+        "voice": 728,
+        "detail": 150,
+        "change": 368,
+        "chat": 220,
+        "proposal": 231,
+        "single": 1053,
+        "encode": 840,
+        "router": 656,
+        "free": 580
+      },
+      "targets": "23efc6e74b2de584609b7ec204b8335a8f719e97f3489c84ffa9a9a24dd54301",
+      "data": "3b0dcee176da6e984ede4b2404a6e7f7a034f404bf9f63b2472453d2dfc07de2",
+      "labels": 234886,
+      "positions": 1038115,
+      "padded": 1263388
+    },
+    {
+      "step": 1536,
+      "train": 0.15044354981438554,
+      "dev": {
+        "intro": 0.042281217873096466,
+        "reaction": 0.05158662423491478,
+        "review": 0.019832367077469826,
+        "single": 0.031425390392541885,
+        "summary": 0.1627906858921051,
+        "encode": 0.0070650698617100716
+      },
+      "sec": 4856.953162339007,
+      "examples": {
+        "reaction": 1710,
+        "reject": 576,
+        "review": 4320,
+        "summary": 340,
+        "intro": 2673,
+        "voice": 798,
+        "detail": 174,
+        "change": 392,
+        "chat": 260,
+        "proposal": 238,
+        "single": 1116,
+        "encode": 952,
+        "router": 688,
+        "free": 720
+      },
+      "targets": "cc0ffe99c02e01350b89a01348253ca73d631512d5875eb99bad8faf37f0864e",
+      "data": "0674bc59df34119c0629f137f7d7b64f2a61df44759d5ba64cc810833c8ddc76",
+      "labels": 256192,
+      "positions": 1129050,
+      "padded": 1373321
+    }
+  ]
+}

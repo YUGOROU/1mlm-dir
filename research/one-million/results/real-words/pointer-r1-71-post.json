@@ -1,0 +1,37 @@
+{
+  "n": 139,
+  "distance": {
+    "3": 103,
+    "5": 36
+  },
+  "forced_both": 1.0,
+  "forced_margin": 24.1356516473373,
+  "original": {
+    "valid": 0.9928057553956835,
+    "contains": 0.12949640287769784,
+    "bare": 0.0,
+    "matched": 0.1223021582733813
+  },
+  "changed": {
+    "valid": 0.9892086330935251,
+    "contains": 0.11870503597122302,
+    "bare": 0.0,
+    "matched": 0.11151079136690648
+  },
+  "paired": {
+    "valid": 0.9856115107913669,
+    "contains": 0.050359712230215826,
+    "bare": 0.0,
+    "matched": 0.04316546762589928
+  },
+  "median_lead": 6.0,
+  "seed": 990872,
+  "file": "pointer-r1-71-post.pt",
+  "split": "test",
+  "params": {
+    "learned": 935169,
+    "frozen": 0,
+    "buffers": 16,
+    "total": 935185
+  }
+}

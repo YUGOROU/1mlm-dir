@@ -1,0 +1,369 @@
+{
+  "seed": 838470,
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "data": {
+    "single-train": {
+      "n": 120,
+      "distinct_inputs": 120,
+      "metrics": {
+        "unique": 1,
+        "appropriate": 1,
+        "reason": 1,
+        "same_as_prior": 0,
+        "valid": 1,
+        "chat": 1,
+        "chars": 30.516666666666666
+      },
+      "examples": [
+        {
+          "idx": 0,
+          "h": [
+            "休日にやることを決めたい。屋内で過ごしたい。静かに過ごしたい。どうしようかな。"
+          ],
+          "text": "それなら読書がよさそうだね。物語にひたれると思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 0,
+            "b": 0,
+            "ids": [
+              0,
+              1
+            ],
+            "ok": [
+              0,
+              1,
+              2
+            ],
+            "item": 2,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 26
+          }
+        },
+        {
+          "idx": 1,
+          "h": [
+            "週末の過ごし方を考えてるんだ。屋内で過ごしたい。じっとしていたくない。"
+          ],
+          "text": "それならストレッチはどうかな。道具が少なくて済むと思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 0,
+            "b": 1,
+            "ids": [
+              0,
+              3
+            ],
+            "ok": [
+              3,
+              4,
+              5
+            ],
+            "item": 5,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 29
+          }
+        },
+        {
+          "idx": 2,
+          "h": [
+            "休日の過ごし方を相談したいな。ゆっくり休みたい。外の空気を吸いたい。どうしようかな。"
+          ],
+          "text": "それなら、野鳥観察がよさそうだね。季節の変化を感じられると思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 1,
+            "b": 0,
+            "ids": [
+              2,
+              2
+            ],
+            "ok": [
+              6,
+              7,
+              8
+            ],
+            "item": 7,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 33
+          }
+        }
+      ],
+      "choices": {
+        "読書": 10,
+        "ストレッチ": 10,
+        "野鳥観察": 10,
+        "サイクリング": 6,
+        "カレーライス": 10,
+        "きつねうどん": 10,
+        "冷や汁ご飯": 10,
+        "そうめん": 10,
+        "ホットココア": 7,
+        "ブラックコーヒー": 6,
+        "いちごミルク": 7,
+        "麦茶": 10,
+        "ジョギング": 4,
+        "ホットミルクティー": 3,
+        "クリームソーダ": 3,
+        "玄米茶": 4
+      }
+    },
+    "single-unseen": {
+      "n": 120,
+      "distinct_inputs": 111,
+      "metrics": {
+        "unique": 0.9833333333333333,
+        "appropriate": 0.5416666666666666,
+        "reason": 0.5416666666666666,
+        "same_as_prior": 0,
+        "valid": 0.9833333333333333,
+        "chat": 1,
+        "chars": 30.625
+      },
+      "examples": [
+        {
+          "idx": 0,
+          "h": [
+            "今度の休み、何がいいかな？あまり疲れないのがいい。建物の中で遊びたい。何がいいかな？"
+          ],
+          "text": "それなら読書がよさそうだね。物語にひたれると思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 0,
+            "b": 0,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              0,
+              1,
+              2
+            ],
+            "item": 0,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 26
+          }
+        },
+        {
+          "idx": 1,
+          "h": [
+            "休日にやることを決めたい。なまった体をほぐしたい。建物の中で遊びたい。何がいいかな？"
+          ],
+          "text": "それなら、ストレッチがよさそうだね。道具が少なくて済むと思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 0,
+            "b": 1,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              3,
+              4,
+              5
+            ],
+            "item": 3,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 32
+          }
+        },
+        {
+          "idx": 2,
+          "h": [
+            "休日の過ごし方を相談したいな。あまり疲れないのがいい。青空の下がいい。どうしようかな。"
+          ],
+          "text": "それなら野鳥観察がよさそうだね。季節の変化を感じられると思うよ。",
+          "meta": {
+            "d": 0,
+            "a": 1,
+            "b": 0,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              6,
+              7,
+              8
+            ],
+            "item": 7,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": true,
+            "reason": true,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 32
+          }
+        },
+        {
+          "idx": 4,
+          "h": [
+            "夕飯を相談したいな。白いご飯を使いたい。湯気が立つものがいい。教えて。"
+          ],
+          "text": "それなら、冷や汁ご飯がおすすめだよ。さっぱりした風味が楽しめるよ。",
+          "meta": {
+            "d": 1,
+            "a": 0,
+            "b": 0,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              12,
+              13,
+              14
+            ],
+            "item": 14,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": false,
+            "reason": false,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 33
+          }
+        },
+        {
+          "idx": 5,
+          "h": [
+            "ランチは何がいいかな？湯気が立つものがいい。つるっとした麺がいい。教えて。"
+          ],
+          "text": "それなら、冷や汁ご飯がよさそうだね。さっぱりした風味が楽しめるよ。",
+          "meta": {
+            "d": 1,
+            "a": 0,
+            "b": 1,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              15,
+              16,
+              17
+            ],
+            "item": 15,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": false,
+            "reason": false,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 33
+          }
+        },
+        {
+          "idx": 8,
+          "h": [
+            "飲み物は何にしよう？おやつ代わりになる甘さがいい。手が温まるものがいい。おすすめは？"
+          ],
+          "text": "それなら、いちごミルクがよさそうだね。果物の甘みを楽しめるよ。",
+          "meta": {
+            "d": 2,
+            "a": 0,
+            "b": 0,
+            "ids": [
+              5,
+              5
+            ],
+            "ok": [
+              24,
+              25,
+              26
+            ],
+            "item": 25,
+            "previous": null
+          },
+          "error": "",
+          "score": {
+            "unique": true,
+            "appropriate": false,
+            "reason": false,
+            "same_as_prior": false,
+            "valid": true,
+            "chat": true,
+            "chars": 31
+          }
+        }
+      ],
+      "choices": {
+        "読書": 10,
+        "ストレッチ": 5,
+        "野鳥観察": 8,
+        "ジョギング": 13,
+        "冷や汁ご飯": 30,
+        "そうめん": 10,
+        "いちごミルク": 32,
+        "クリームソーダ": 8,
+        "ダンス": 2
+      }
+    }
+  },
+  "records": "work/variety/plain-s107.pt",
+  "fingerprint": "ad0d89cbd2cbb233e6d0264254f4b902c94febed2a12eb5a284dc1a9dffd4a3c"
+}

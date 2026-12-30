@@ -1,0 +1,1602 @@
+{
+  "initial": "agenda-s92.pt",
+  "method": "span",
+  "seed": 95,
+  "steps": 5120,
+  "lr": 0.00075,
+  "warmup": 144,
+  "context": 320,
+  "span_weight": 0.17,
+  "weights": {
+    "start": [
+      17,
+      14
+    ],
+    "emotion": [
+      17,
+      10
+    ],
+    "recall": [
+      27,
+      8
+    ],
+    "router": [
+      7,
+      18
+    ],
+    "summary": [
+      4,
+      5
+    ],
+    "proposal": [
+      2,
+      7
+    ],
+    "change": [
+      3,
+      8
+    ],
+    "reject": [
+      3,
+      8
+    ],
+    "detail": [
+      2,
+      6
+    ],
+    "half": [
+      2,
+      12
+    ],
+    "free": [
+      2,
+      20
+    ],
+    "encode": [
+      5,
+      16
+    ],
+    "voice": [
+      5,
+      16
+    ],
+    "social": [
+      2,
+      16
+    ],
+    "chat": [
+      2,
+      10
+    ]
+  },
+  "coefficients": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "curve": [
+    {
+      "step": 256,
+      "dev": {
+        "start": {
+          "nll": 0.304826945066452,
+          "prefix": 0.027237599715590477,
+          "boundary": 0.6047071814537048,
+          "rate": 0.6666666865348816
+        },
+        "emotion": {
+          "nll": 0.9450488686561584,
+          "prefix": 0.4813638925552368,
+          "boundary": 0.04226309061050415,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.105270154774189,
+          "prefix": 0.08599100261926651,
+          "boundary": 0.006081060040742159,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 0.00013855498400516808,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18632961809635162,
+          "prefix": 0.005302933044731617
+        },
+        "change": {
+          "nll": 0.27054470777511597,
+          "prefix": 0.2948172688484192
+        },
+        "chat": {
+          "nll": 3.2785470485687256,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11233058571815491,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0026570719201117754,
+          "prefix": null
+        }
+      },
+      "train": 1.1065060119810168,
+      "examples": {
+        "router": 432,
+        "encode": 192,
+        "detail": 30,
+        "change": 72,
+        "recall": 512,
+        "start": 588,
+        "social": 64,
+        "free": 120,
+        "emotion": 430,
+        "summary": 60,
+        "reject": 56,
+        "chat": 50,
+        "voice": 256,
+        "half": 48,
+        "proposal": 21
+      },
+      "positions": 124322,
+      "padded": 147394,
+      "signature": "dd1d0d5de35ab96f1664c950308b91a01c925890c2912efd845a0572b91a95ab",
+      "stream": "55e5a9673a1aab3a0c243ac8aa85d6cafd5e4aec00415eef332c9f41fa2b6ed1",
+      "scored": 35954,
+      "plans": 9229,
+      "sec": 358.13684427500266,
+      "boundary_positions": 28476,
+      "boundary_pairs": 1740,
+      "positive": 588,
+      "exact_boundary_in_train": 0.5758620689655173
+    },
+    {
+      "step": 512,
+      "dev": {
+        "start": {
+          "nll": 0.09560775756835938,
+          "prefix": 0.0015836257953196764,
+          "boundary": 0.16581043601036072,
+          "rate": 0.9166666865348816
+        },
+        "emotion": {
+          "nll": 0.3645590841770172,
+          "prefix": 0.16657604277133942,
+          "boundary": 0.0038846388924866915,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.004230613354593515,
+          "prefix": 0.0013347328640520573,
+          "boundary": 0.0008813685271888971,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 4.663597792387009e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.20415039360523224,
+          "prefix": 0.005883268546313047
+        },
+        "change": {
+          "nll": 0.2524513304233551,
+          "prefix": 0.1926964819431305
+        },
+        "chat": {
+          "nll": 3.5335874557495117,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.1118963211774826,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.003259466728195548,
+          "prefix": null
+        }
+      },
+      "train": 0.27511286442701866,
+      "examples": {
+        "router": 882,
+        "encode": 464,
+        "detail": 48,
+        "change": 128,
+        "recall": 1056,
+        "start": 1274,
+        "social": 240,
+        "free": 220,
+        "emotion": 780,
+        "summary": 95,
+        "reject": 104,
+        "chat": 90,
+        "voice": 432,
+        "half": 96,
+        "proposal": 49
+      },
+      "positions": 245959,
+      "padded": 292209,
+      "signature": "cea4932b7522ba0d9b8c516eeceabe60f61d705b8c445ad8f5fcfef7cc136d6e",
+      "stream": "e4b65d128dea78ac2f1732451cf1cef887b3279d737acc4763bd6660a4c1add6",
+      "scored": 69552,
+      "plans": 18410,
+      "sec": 710.8886025339962,
+      "boundary_positions": 58803,
+      "boundary_pairs": 3565,
+      "positive": 1274,
+      "exact_boundary_in_train": 0.7380084151472651
+    },
+    {
+      "step": 768,
+      "dev": {
+        "start": {
+          "nll": 0.16569657623767853,
+          "prefix": 0.001127231982536614,
+          "boundary": 0.053015828132629395,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.1282052844762802,
+          "prefix": 0.0130845932289958,
+          "boundary": 0.00047396562877111137,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0016868665115907788,
+          "prefix": 0.00019893959688488394,
+          "boundary": 0.00010741498408606276,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.8527667382149957e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.2177610844373703,
+          "prefix": 0.009533314034342766
+        },
+        "change": {
+          "nll": 0.33657553791999817,
+          "prefix": 0.3494635224342346
+        },
+        "chat": {
+          "nll": 3.453584909439087,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.13200192153453827,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.01797582022845745,
+          "prefix": null
+        }
+      },
+      "train": 0.20984307436521585,
+      "examples": {
+        "router": 1260,
+        "encode": 592,
+        "detail": 78,
+        "change": 184,
+        "recall": 1632,
+        "start": 1960,
+        "social": 336,
+        "free": 320,
+        "emotion": 1140,
+        "summary": 150,
+        "reject": 168,
+        "chat": 150,
+        "voice": 640,
+        "half": 144,
+        "proposal": 84
+      },
+      "positions": 373064,
+      "padded": 442193,
+      "signature": "0c42bebbe565b093fac4d3028c1541c6213927909aa9e207c7a7fdbf11842110",
+      "stream": "85c521e31f1d46c83a0114f7b0e2b89b925d60f0a7c275dc0912dd3ae133fa12",
+      "scored": 105727,
+      "plans": 28176,
+      "sec": 1121.3173614949992,
+      "boundary_positions": 89412,
+      "boundary_pairs": 5432,
+      "positive": 1960,
+      "exact_boundary_in_train": 0.8179307805596465
+    },
+    {
+      "step": 1024,
+      "dev": {
+        "start": {
+          "nll": 0.11328296363353729,
+          "prefix": 0.0005837329081259668,
+          "boundary": 0.028978852555155754,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.11216534674167633,
+          "prefix": 0.006405536085367203,
+          "boundary": 0.0010380457388237119,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0006871699588373303,
+          "prefix": 0.00034499558387324214,
+          "boundary": 9.680892253527418e-05,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 0.00019739281560759991,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18119601905345917,
+          "prefix": 0.0027868275064975023
+        },
+        "change": {
+          "nll": 0.2792375683784485,
+          "prefix": 0.3407181203365326
+        },
+        "chat": {
+          "nll": 3.4038829803466797,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.1316266506910324,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.015782378613948822,
+          "prefix": null
+        }
+      },
+      "train": 0.20623520877202442,
+      "examples": {
+        "router": 1602,
+        "encode": 816,
+        "detail": 102,
+        "change": 240,
+        "recall": 2160,
+        "start": 2576,
+        "social": 416,
+        "free": 400,
+        "emotion": 1570,
+        "summary": 220,
+        "reject": 232,
+        "chat": 220,
+        "voice": 816,
+        "half": 192,
+        "proposal": 126
+      },
+      "positions": 500375,
+      "padded": 593820,
+      "signature": "4e290f39357457263440dbd64886ea0b8d151bd51865b6d1d48d8bbf7b8f145f",
+      "stream": "4777f07d6741ffe07e2f873834764dd1d0e6688576c72ee103c99db153f5ee2e",
+      "scored": 142241,
+      "plans": 37744,
+      "sec": 1532.928442027005,
+      "boundary_positions": 118789,
+      "boundary_pairs": 7226,
+      "positive": 2576,
+      "exact_boundary_in_train": 0.8551065596457238
+    },
+    {
+      "step": 1280,
+      "dev": {
+        "start": {
+          "nll": 0.056358639150857925,
+          "prefix": 0.0006330495816655457,
+          "boundary": 0.02915280871093273,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.0757768526673317,
+          "prefix": 0.003755795769393444,
+          "boundary": 0.0003106870863121003,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0031758490949869156,
+          "prefix": 0.0001442465145373717,
+          "boundary": 1.624697142688092e-05,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.309505180164706e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.20965179800987244,
+          "prefix": 0.0007213533972389996
+        },
+        "change": {
+          "nll": 0.30545774102211,
+          "prefix": 0.253744512796402
+        },
+        "chat": {
+          "nll": 3.35380482673645,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10100924223661423,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.012771508656442165,
+          "prefix": null
+        }
+      },
+      "train": 0.20370446945521134,
+      "examples": {
+        "router": 1872,
+        "encode": 1072,
+        "detail": 144,
+        "change": 296,
+        "recall": 2680,
+        "start": 3038,
+        "social": 464,
+        "free": 460,
+        "emotion": 2050,
+        "summary": 270,
+        "reject": 296,
+        "chat": 300,
+        "voice": 1120,
+        "half": 228,
+        "proposal": 203
+      },
+      "positions": 628685,
+      "padded": 746126,
+      "signature": "6208cc2ec6ee04f6cedde11c46c2cd9584b9bc8a6559b118d41241507161e4c9",
+      "stream": "2cb1896ecb35e3900fc154be6b2ac114f31403f468a1df21231f0f97f2f55a94",
+      "scored": 179939,
+      "plans": 46849,
+      "sec": 1869.0352370020046,
+      "boundary_positions": 145037,
+      "boundary_pairs": 8853,
+      "positive": 3038,
+      "exact_boundary_in_train": 0.8807184005421891
+    },
+    {
+      "step": 1536,
+      "dev": {
+        "start": {
+          "nll": 0.05255010724067688,
+          "prefix": 0.0008137708064168692,
+          "boundary": 0.025097034871578217,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.08240543305873871,
+          "prefix": 0.0016594968037679791,
+          "boundary": 2.837073952832725e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0005090903723612428,
+          "prefix": 8.201591117540374e-05,
+          "boundary": 6.794886303396197e-06,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.0407938791322522e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.22089090943336487,
+          "prefix": 0.0018320255912840366
+        },
+        "change": {
+          "nll": 0.24811948835849762,
+          "prefix": 0.2463463991880417
+        },
+        "chat": {
+          "nll": 3.3623604774475098,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.12019509822130203,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.008928603492677212,
+          "prefix": null
+        }
+      },
+      "train": 0.16200857962310328,
+      "examples": {
+        "router": 2268,
+        "encode": 1360,
+        "detail": 174,
+        "change": 328,
+        "recall": 3104,
+        "start": 3654,
+        "social": 560,
+        "free": 660,
+        "emotion": 2590,
+        "summary": 295,
+        "reject": 400,
+        "chat": 350,
+        "voice": 1280,
+        "half": 288,
+        "proposal": 217
+      },
+      "positions": 753633,
+      "padded": 897157,
+      "signature": "98dbc151ff1077ccfa34e7926058d476c909f5e01a99e10e504572bb655b101d",
+      "stream": "ce4e108d6ff91f3a84ba533a75b35e75c58a679eda25868febda406e9501f0b9",
+      "scored": 215688,
+      "plans": 56064,
+      "sec": 2198.8117512030076,
+      "boundary_positions": 174517,
+      "boundary_pairs": 10653,
+      "positive": 3654,
+      "exact_boundary_in_train": 0.8992771989111048
+    },
+    {
+      "step": 1792,
+      "dev": {
+        "start": {
+          "nll": 0.08112991601228714,
+          "prefix": 0.00028247435693629086,
+          "boundary": 0.3865553140640259,
+          "rate": 0.8333333134651184
+        },
+        "emotion": {
+          "nll": 0.07933897525072098,
+          "prefix": 0.003722558729350567,
+          "boundary": 0.0001030402272590436,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00043996801832690835,
+          "prefix": 5.0498510972829536e-05,
+          "boundary": 2.037880040006712e-05,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 0.0001135952552431263,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.19742892682552338,
+          "prefix": 0.0029013915918767452
+        },
+        "change": {
+          "nll": 0.27523744106292725,
+          "prefix": 0.36732932925224304
+        },
+        "chat": {
+          "nll": 3.142568588256836,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11739429831504822,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.05135215073823929,
+          "prefix": null
+        }
+      },
+      "train": 0.15303383197396117,
+      "examples": {
+        "router": 2646,
+        "encode": 1504,
+        "detail": 198,
+        "change": 392,
+        "recall": 3720,
+        "start": 4312,
+        "social": 592,
+        "free": 740,
+        "emotion": 3010,
+        "summary": 345,
+        "reject": 448,
+        "chat": 390,
+        "voice": 1472,
+        "half": 348,
+        "proposal": 252
+      },
+      "positions": 880036,
+      "padded": 1047719,
+      "signature": "08d7d9a5cfad9e9e064cf5f6f8aee635f4b62b7895dd51b7710bf45058a11225",
+      "stream": "52671a7b53f5eb6365527219b280af18393747f3bf056009c0614025bbf23362",
+      "scored": 249759,
+      "plans": 66081,
+      "sec": 2542.787486570007,
+      "boundary_positions": 206438,
+      "boundary_pairs": 12582,
+      "positive": 4312,
+      "exact_boundary_in_train": 0.913924654268002
+    },
+    {
+      "step": 2048,
+      "dev": {
+        "start": {
+          "nll": 0.04775227978825569,
+          "prefix": 0.00041438365587964654,
+          "boundary": 0.006573345512151718,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.09403450042009354,
+          "prefix": 0.0016867435770109296,
+          "boundary": 1.8630964405019768e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00042824563570320606,
+          "prefix": 3.16195328196045e-05,
+          "boundary": 6.53152892482467e-06,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.0435416445252486e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.19317756593227386,
+          "prefix": 0.0009304677369073033
+        },
+        "change": {
+          "nll": 0.2873232066631317,
+          "prefix": 0.20906668901443481
+        },
+        "chat": {
+          "nll": 3.4268126487731934,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.0982443243265152,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.011705557815730572,
+          "prefix": null
+        }
+      },
+      "train": 0.13395120409345496,
+      "examples": {
+        "router": 2898,
+        "encode": 1840,
+        "detail": 234,
+        "change": 440,
+        "recall": 4256,
+        "start": 4942,
+        "social": 784,
+        "free": 840,
+        "emotion": 3470,
+        "summary": 400,
+        "reject": 480,
+        "chat": 410,
+        "voice": 1616,
+        "half": 384,
+        "proposal": 287
+      },
+      "positions": 1005187,
+      "padded": 1196074,
+      "signature": "2c4ffe3877fb8fce7eeb263bc65ca10abd0ff31c9971e378240ef96971620025",
+      "stream": "68eacf09d39661f20deb552eb8d0c7dcfc9661e95c0a94464a9cfd49ddae52a2",
+      "scored": 285898,
+      "plans": 75445,
+      "sec": 2874.999358663008,
+      "boundary_positions": 236892,
+      "boundary_pairs": 14433,
+      "positive": 4942,
+      "exact_boundary_in_train": 0.9242014827132267
+    },
+    {
+      "step": 2304,
+      "dev": {
+        "start": {
+          "nll": 0.10744978487491608,
+          "prefix": 0.00026701620663516223,
+          "boundary": 0.0038961442187428474,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.0593535490334034,
+          "prefix": 0.0011601592414081097,
+          "boundary": 1.2521698408818338e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0008898196392692626,
+          "prefix": 1.677428008406423e-05,
+          "boundary": 2.0911184037686326e-06,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.801697701215744e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.19918522238731384,
+          "prefix": 0.0006010485230945051
+        },
+        "change": {
+          "nll": 0.27135542035102844,
+          "prefix": 0.20243385434150696
+        },
+        "chat": {
+          "nll": 3.314969062805176,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.08892934769392014,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0007675339584238827,
+          "prefix": null
+        }
+      },
+      "train": 0.11861937596428182,
+      "examples": {
+        "router": 3222,
+        "encode": 2016,
+        "detail": 258,
+        "change": 480,
+        "recall": 4808,
+        "start": 5544,
+        "social": 896,
+        "free": 960,
+        "emotion": 4010,
+        "summary": 440,
+        "reject": 520,
+        "chat": 440,
+        "voice": 1824,
+        "half": 432,
+        "proposal": 329
+      },
+      "positions": 1130741,
+      "padded": 1346881,
+      "signature": "b1f16fea1019d59d368920abf540f2db3329dc4fbdf486c1a9ffce9f2e2f8b62",
+      "stream": "37b9a87521a599bdf58e22706c7f0df81c97778e9a73886e76d226b805043f1b",
+      "scored": 321108,
+      "plans": 85013,
+      "sec": 3208.297897716002,
+      "boundary_positions": 267984,
+      "boundary_pairs": 16342,
+      "positive": 5544,
+      "exact_boundary_in_train": 0.9328723534451108
+    },
+    {
+      "step": 2560,
+      "dev": {
+        "start": {
+          "nll": 0.06664019823074341,
+          "prefix": 0.005984016228467226,
+          "boundary": 0.0008983130683191121,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.08804310858249664,
+          "prefix": 0.0005747886025346816,
+          "boundary": 8.000469097169116e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00022060978517401963,
+          "prefix": 1.9950004571001045e-05,
+          "boundary": 0.00010881442722165957,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 4.32175729656592e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18716777861118317,
+          "prefix": 0.0016248896718025208
+        },
+        "change": {
+          "nll": 0.2755884826183319,
+          "prefix": 0.2527048587799072
+        },
+        "chat": {
+          "nll": 3.228749990463257,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11425469815731049,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0012314365012571216,
+          "prefix": null
+        }
+      },
+      "train": 0.12989713702796088,
+      "examples": {
+        "router": 3474,
+        "encode": 2256,
+        "detail": 306,
+        "change": 536,
+        "recall": 5424,
+        "start": 6160,
+        "social": 1008,
+        "free": 1060,
+        "emotion": 4430,
+        "summary": 455,
+        "reject": 568,
+        "chat": 460,
+        "voice": 2112,
+        "half": 456,
+        "proposal": 371
+      },
+      "positions": 1255927,
+      "padded": 1495856,
+      "signature": "e539d6558c24922d3fcffd1841027d8663d9d2b32661ea1bd205ee70b6ccfb6e",
+      "stream": "8ecf7885e7830d2df7a0e1117299688360b92ce580ff9dd3de23fc460a28a62e",
+      "scored": 356735,
+      "plans": 94484,
+      "sec": 3510.685937905997,
+      "boundary_positions": 298440,
+      "boundary_pairs": 18214,
+      "positive": 6160,
+      "exact_boundary_in_train": 0.9392225760404085
+    },
+    {
+      "step": 2816,
+      "dev": {
+        "start": {
+          "nll": 0.05168381333351135,
+          "prefix": 0.00019813449762295932,
+          "boundary": 0.0005723738577216864,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.07129360735416412,
+          "prefix": 0.0005178232095204294,
+          "boundary": 1.025678648147732e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00033501340658403933,
+          "prefix": 2.396676063654013e-05,
+          "boundary": 3.228583409509156e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 2.1565921997535042e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18328054249286652,
+          "prefix": 0.00031992062577046454
+        },
+        "change": {
+          "nll": 0.2576788067817688,
+          "prefix": 0.20292538404464722
+        },
+        "chat": {
+          "nll": 3.245847702026367,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09224060922861099,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.009335996583104134,
+          "prefix": null
+        }
+      },
+      "train": 0.1579047043263815,
+      "examples": {
+        "router": 3816,
+        "encode": 2432,
+        "detail": 348,
+        "change": 624,
+        "recall": 5944,
+        "start": 6832,
+        "social": 1072,
+        "free": 1100,
+        "emotion": 4970,
+        "summary": 495,
+        "reject": 600,
+        "chat": 530,
+        "voice": 2288,
+        "half": 492,
+        "proposal": 385
+      },
+      "positions": 1386322,
+      "padded": 1650858,
+      "signature": "5329683aaad198646b504b4343c4a729f808a96abe356963af24e0893a20e344",
+      "stream": "d1694a48838bf2fe4a5a5f73ac0ab78ae726e81e43aeeb1b0db48729ca84c588",
+      "scored": 393646,
+      "plans": 104368,
+      "sec": 3810.002905733003,
+      "boundary_positions": 330800,
+      "boundary_pairs": 20186,
+      "positive": 6832,
+      "exact_boundary_in_train": 0.9451104726047755
+    },
+    {
+      "step": 3072,
+      "dev": {
+        "start": {
+          "nll": 0.09479968994855881,
+          "prefix": 0.00016333301027771086,
+          "boundary": 0.0005506559973582625,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.083623968064785,
+          "prefix": 0.00044668218470178545,
+          "boundary": 1.615248947928194e-05,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0002736936730798334,
+          "prefix": 2.4600285541964695e-05,
+          "boundary": 2.4537030185456388e-06,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 6.382695573847741e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18647903203964233,
+          "prefix": 0.0006477035931311548
+        },
+        "change": {
+          "nll": 0.24893240630626678,
+          "prefix": 0.21311262249946594
+        },
+        "chat": {
+          "nll": 3.2815141677856445,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11070143431425095,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00032765112700872123,
+          "prefix": null
+        }
+      },
+      "train": 0.11316661661616485,
+      "examples": {
+        "router": 4158,
+        "encode": 2608,
+        "detail": 360,
+        "change": 656,
+        "recall": 6496,
+        "start": 7462,
+        "social": 1216,
+        "free": 1180,
+        "emotion": 5390,
+        "summary": 560,
+        "reject": 696,
+        "chat": 550,
+        "voice": 2480,
+        "half": 576,
+        "proposal": 420
+      },
+      "positions": 1511381,
+      "padded": 1799182,
+      "signature": "09463d4ba8065ddf320e941b4bb6e5cb52fbe905d431db0e11e6d66a4a92a2f4",
+      "stream": "2c575f78684e71b8b407a0c6c41add52d672235414f1f08037697139fb40ce15",
+      "scored": 429030,
+      "plans": 114226,
+      "sec": 4064.9181709610057,
+      "boundary_positions": 360610,
+      "boundary_pairs": 22013,
+      "positive": 7462,
+      "exact_boundary_in_train": 0.9493935401808022
+    },
+    {
+      "step": 3328,
+      "dev": {
+        "start": {
+          "nll": 0.08613208681344986,
+          "prefix": 0.0001490305585321039,
+          "boundary": 0.00038650367059744895,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.06340647488832474,
+          "prefix": 0.00047125687706284225,
+          "boundary": 6.352790933306096e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00025025077047757804,
+          "prefix": 2.0251678506610915e-05,
+          "boundary": 4.3213267986175197e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 6.0548700275830925e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18246008455753326,
+          "prefix": 0.0004569339216686785
+        },
+        "change": {
+          "nll": 0.2787812352180481,
+          "prefix": 0.17847710847854614
+        },
+        "chat": {
+          "nll": 3.1597769260406494,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09550312161445618,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0003473745018709451,
+          "prefix": null
+        }
+      },
+      "train": 0.10664749014242732,
+      "examples": {
+        "router": 4644,
+        "encode": 2848,
+        "detail": 384,
+        "change": 704,
+        "recall": 6976,
+        "start": 8134,
+        "social": 1328,
+        "free": 1340,
+        "emotion": 5820,
+        "summary": 635,
+        "reject": 744,
+        "chat": 560,
+        "voice": 2576,
+        "half": 624,
+        "proposal": 462
+      },
+      "positions": 1634264,
+      "padded": 1946671,
+      "signature": "c4aa05c1abd6754d3f8faf98ee33b1004e563bc5a12782fac8dcc0261660b1cf",
+      "stream": "cef009babc7d2c93b605d8d77759220328f5447f7738db7e2475c44cf34c0c98",
+      "scored": 463631,
+      "plans": 123701,
+      "sec": 4330.422487163007,
+      "boundary_positions": 390791,
+      "boundary_pairs": 23835,
+      "positive": 8134,
+      "exact_boundary_in_train": 0.9531780994336061
+    },
+    {
+      "step": 3584,
+      "dev": {
+        "start": {
+          "nll": 0.056122854351997375,
+          "prefix": 0.00011540704872459173,
+          "boundary": 0.0005548794870264828,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.06260480731725693,
+          "prefix": 0.0004255153180565685,
+          "boundary": 4.013354100607103e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00020421139197424054,
+          "prefix": 2.6068213628605008e-05,
+          "boundary": 2.284843532152081e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 5.2526884246617556e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17793753743171692,
+          "prefix": 0.0003548092790879309
+        },
+        "change": {
+          "nll": 0.26503434777259827,
+          "prefix": 0.18511962890625
+        },
+        "chat": {
+          "nll": 3.2618560791015625,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09147728234529495,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00013314290845301002,
+          "prefix": null
+        }
+      },
+      "train": 0.11076761210166962,
+      "examples": {
+        "router": 5040,
+        "encode": 3136,
+        "detail": 402,
+        "change": 760,
+        "recall": 7448,
+        "start": 8736,
+        "social": 1408,
+        "free": 1420,
+        "emotion": 6220,
+        "summary": 705,
+        "reject": 816,
+        "chat": 580,
+        "voice": 2880,
+        "half": 696,
+        "proposal": 497
+      },
+      "positions": 1759108,
+      "padded": 2094505,
+      "signature": "7914c6b8aa9a771148e793d0213ee29aadf1d39c330d043ac2d167ba6fa15c60",
+      "stream": "333ce5f611c89f61af0aef92275a2660bc35577690dd95a239395b91357e53de",
+      "scored": 500935,
+      "plans": 132932,
+      "sec": 4574.153631166999,
+      "boundary_positions": 418896,
+      "boundary_pairs": 25524,
+      "positive": 8736,
+      "exact_boundary_in_train": 0.956237266886068
+    },
+    {
+      "step": 3840,
+      "dev": {
+        "start": {
+          "nll": 0.0866626501083374,
+          "prefix": 0.00010422132618259639,
+          "boundary": 0.00010073745943373069,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.07499812543392181,
+          "prefix": 0.00026651620282791555,
+          "boundary": 5.359388978831703e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0001538529177196324,
+          "prefix": 1.5714282199041918e-05,
+          "boundary": 8.642610396236705e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 5.319740012055263e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17292724549770355,
+          "prefix": 0.00023856779444031417
+        },
+        "change": {
+          "nll": 0.25277963280677795,
+          "prefix": 0.1662369817495346
+        },
+        "chat": {
+          "nll": 3.2015433311462402,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10182879120111465,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00019989960128441453,
+          "prefix": null
+        }
+      },
+      "train": 0.0986303963374534,
+      "examples": {
+        "router": 5382,
+        "encode": 3392,
+        "detail": 426,
+        "change": 824,
+        "recall": 7992,
+        "start": 9268,
+        "social": 1408,
+        "free": 1660,
+        "emotion": 6730,
+        "summary": 760,
+        "reject": 872,
+        "chat": 600,
+        "voice": 3056,
+        "half": 780,
+        "proposal": 511
+      },
+      "positions": 1884129,
+      "padded": 2244389,
+      "signature": "6dc7179399f2bcc3d74a7b2e8adf395c16c558f90fdfd3172fe7f866b01e7a03",
+      "stream": "44e0b554b6d1b6a7364b58242047dddf07f778682ad2b093987e0e45d2b7528a",
+      "scored": 535205,
+      "plans": 142431,
+      "sec": 4793.128450887998,
+      "boundary_positions": 447599,
+      "boundary_pairs": 27300,
+      "positive": 9268,
+      "exact_boundary_in_train": 0.959047619047619
+    },
+    {
+      "step": 4096,
+      "dev": {
+        "start": {
+          "nll": 0.0695658028125763,
+          "prefix": 7.336049748118967e-05,
+          "boundary": 0.0002226192009402439,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.07906811684370041,
+          "prefix": 0.0007367078796960413,
+          "boundary": 6.2981566770758945e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00012875680113211274,
+          "prefix": 2.502492134226486e-05,
+          "boundary": 1.7732113519741688e-06,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 6.7428154579829425e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.1715095192193985,
+          "prefix": 0.00030688109109178185
+        },
+        "change": {
+          "nll": 0.23945991694927216,
+          "prefix": 0.15760983526706696
+        },
+        "chat": {
+          "nll": 3.1562700271606445,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10544910281896591,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0001326996716670692,
+          "prefix": null
+        }
+      },
+      "train": 0.13736380096072107,
+      "examples": {
+        "router": 5706,
+        "encode": 3552,
+        "detail": 456,
+        "change": 864,
+        "recall": 8584,
+        "start": 9926,
+        "social": 1488,
+        "free": 1800,
+        "emotion": 7170,
+        "summary": 795,
+        "reject": 904,
+        "chat": 650,
+        "voice": 3264,
+        "half": 840,
+        "proposal": 560
+      },
+      "positions": 2011846,
+      "padded": 2397264,
+      "signature": "5d833fbb5039cdcff6903b9137c68d330c19cab6b85c7f721fb1cddcf8c945f8",
+      "stream": "4587c04e70663e2578ad7029e8a2141658bb729caac4f2068f5f486d0d2fb558",
+      "scored": 570847,
+      "plans": 152163,
+      "sec": 5088.021212920001,
+      "boundary_positions": 478826,
+      "boundary_pairs": 29225,
+      "positive": 9926,
+      "exact_boundary_in_train": 0.9616766467065868
+    },
+    {
+      "step": 4352,
+      "dev": {
+        "start": {
+          "nll": 0.05663057789206505,
+          "prefix": 9.362191485706717e-05,
+          "boundary": 0.00012996468285564333,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.06556873023509979,
+          "prefix": 0.00035154237411916256,
+          "boundary": 4.952110884914873e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.0001132535544456914,
+          "prefix": 1.8060656657326035e-05,
+          "boundary": 7.301534878934035e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 7.962245035741944e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18023495376110077,
+          "prefix": 0.0002730947162490338
+        },
+        "change": {
+          "nll": 0.23682984709739685,
+          "prefix": 0.16938097774982452
+        },
+        "chat": {
+          "nll": 3.1216487884521484,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.1050615906715393,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0001218047400470823,
+          "prefix": null
+        }
+      },
+      "train": 0.11970981201000847,
+      "examples": {
+        "router": 6048,
+        "encode": 3728,
+        "detail": 498,
+        "change": 936,
+        "recall": 9184,
+        "start": 10500,
+        "social": 1520,
+        "free": 1900,
+        "emotion": 7560,
+        "summary": 855,
+        "reject": 968,
+        "chat": 690,
+        "voice": 3408,
+        "half": 912,
+        "proposal": 623
+      },
+      "positions": 2140725,
+      "padded": 2549764,
+      "signature": "b18cf2243910d6a2895741255e9cf57ff81319e633d9ecdc1595748cd482ddb2",
+      "stream": "ac4651c5a3b93f9eb493f9c65bde50bc5222f68b8c99df885b139be952f17025",
+      "scored": 607268,
+      "plans": 162204,
+      "sec": 5339.180985110004,
+      "boundary_positions": 507609,
+      "boundary_pairs": 30994,
+      "positive": 10500,
+      "exact_boundary_in_train": 0.9638639736723237
+    },
+    {
+      "step": 4608,
+      "dev": {
+        "start": {
+          "nll": 0.055772554129362106,
+          "prefix": 7.476718019461259e-05,
+          "boundary": 7.972693128976971e-05,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.06450109928846359,
+          "prefix": 0.0002707399835344404,
+          "boundary": 4.654084932553815e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00013402276090346277,
+          "prefix": 1.976845487661194e-05,
+          "boundary": 5.761763759437599e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 7.023458692856366e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17261478304862976,
+          "prefix": 0.0002505499869585037
+        },
+        "change": {
+          "nll": 0.23766912519931793,
+          "prefix": 0.17882485687732697
+        },
+        "chat": {
+          "nll": 3.0933949947357178,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09252004325389862,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00012567348312586546,
+          "prefix": null
+        }
+      },
+      "train": 0.15459435181682338,
+      "examples": {
+        "router": 6354,
+        "encode": 3920,
+        "detail": 510,
+        "change": 1000,
+        "recall": 9696,
+        "start": 11186,
+        "social": 1568,
+        "free": 1980,
+        "emotion": 8090,
+        "summary": 915,
+        "reject": 1024,
+        "chat": 780,
+        "voice": 3568,
+        "half": 948,
+        "proposal": 644
+      },
+      "positions": 2268645,
+      "padded": 2702459,
+      "signature": "8b3ed06a63e7c83ce5b4939b5f65ddf122b41c6c7acb197b7f840ba97177563e",
+      "stream": "30acac99a05fd4b22b3ce8af04a7e7b407b409228a84c600d5d70122bfca6b84",
+      "scored": 642766,
+      "plans": 172057,
+      "sec": 5601.919129695998,
+      "boundary_positions": 540122,
+      "boundary_pairs": 32967,
+      "positive": 11186,
+      "exact_boundary_in_train": 0.9659962993296327
+    },
+    {
+      "step": 4864,
+      "dev": {
+        "start": {
+          "nll": 0.05556445196270943,
+          "prefix": 7.167971489252523e-05,
+          "boundary": 8.261284528998658e-05,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.05842037871479988,
+          "prefix": 0.00023931603936944157,
+          "boundary": 4.1673265513964e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00012158267782069743,
+          "prefix": 1.5859210179769434e-05,
+          "boundary": 5.463741103994835e-07,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 7.2991338129213545e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.16950426995754242,
+          "prefix": 0.00027870264602825046
+        },
+        "change": {
+          "nll": 0.2326401174068451,
+          "prefix": 0.18344351649284363
+        },
+        "chat": {
+          "nll": 3.030690908432007,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09382229298353195,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00010160833335248753,
+          "prefix": null
+        }
+      },
+      "train": 0.12601521552848863,
+      "examples": {
+        "router": 6678,
+        "encode": 4176,
+        "detail": 552,
+        "change": 1072,
+        "recall": 10288,
+        "start": 11690,
+        "social": 1680,
+        "free": 2060,
+        "emotion": 8480,
+        "summary": 945,
+        "reject": 1152,
+        "chat": 820,
+        "voice": 3696,
+        "half": 1044,
+        "proposal": 672
+      },
+      "positions": 2393522,
+      "padded": 2851032,
+      "signature": "400115e2476689d1810b942254b76ddee31b3dad63e4b294a93ee0af2c39775a",
+      "stream": "4a249fe7e094edabf641f3857102f8ad3fbfbed876c409d12e5ba1544f9c5e33",
+      "scored": 677044,
+      "plans": 181869,
+      "sec": 5852.222105818008,
+      "boundary_positions": 567345,
+      "boundary_pairs": 34633,
+      "positive": 11690,
+      "exact_boundary_in_train": 0.9676320272572402
+    },
+    {
+      "step": 5120,
+      "dev": {
+        "start": {
+          "nll": 0.061990298330783844,
+          "prefix": 6.860450230306014e-05,
+          "boundary": 8.586209878558293e-05,
+          "rate": 1.0
+        },
+        "emotion": {
+          "nll": 0.05313757807016373,
+          "prefix": 0.0002066973684122786,
+          "boundary": 2.3345071440417087e-06,
+          "rate": 1.0
+        },
+        "recall": {
+          "nll": 0.00011891886970261112,
+          "prefix": 1.7296690202783793e-05,
+          "boundary": 8.940696005765858e-08,
+          "rate": 1.0
+        },
+        "router": {
+          "nll": 5.838800916535547e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.16972529888153076,
+          "prefix": 0.00022437503503169864
+        },
+        "change": {
+          "nll": 0.24184808135032654,
+          "prefix": 0.1835777312517166
+        },
+        "chat": {
+          "nll": 3.026289701461792,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10057130455970764,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 9.599197073839605e-05,
+          "prefix": null
+        }
+      },
+      "train": 0.10376929779543469,
+      "examples": {
+        "router": 7092,
+        "encode": 4352,
+        "detail": 588,
+        "change": 1104,
+        "recall": 10848,
+        "start": 12488,
+        "social": 1776,
+        "free": 2160,
+        "emotion": 8850,
+        "summary": 985,
+        "reject": 1192,
+        "chat": 840,
+        "voice": 3872,
+        "half": 1116,
+        "proposal": 707
+      },
+      "positions": 2517054,
+      "padded": 2997605,
+      "signature": "a6ebc14a6f878db5705e5815485639a6b370a02ccd4838fa368b55b5e89a578a",
+      "stream": "e5195d892f6bc23e8be6b22ab9b671994095f0d937af381508f489aef3ad3d06",
+      "scored": 710792,
+      "plans": 191924,
+      "sec": 6123.684788035003,
+      "boundary_positions": 600842,
+      "boundary_pairs": 36646,
+      "positive": 12488,
+      "exact_boundary_in_train": 0.9693827430006003
+    }
+  ]
+}

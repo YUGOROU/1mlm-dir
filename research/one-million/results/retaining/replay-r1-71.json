@@ -1,0 +1,93 @@
+{
+  "method": "replay",
+  "initial": "shift-r1-71-human.pt",
+  "seed": 71,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 2048,
+  "peak": 0.0009,
+  "batch": 8,
+  "length": 128,
+  "replayed": 2,
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "rename": null,
+  "curve": [
+    {
+      "step": 256,
+      "nll": 2.2516475493953796,
+      "dev": 2.016529315561304,
+      "supervised": 114148,
+      "human": 65536,
+      "signature": "8a29ce7db9ace3b139e353bcc66f5eb307de35b115660425be1468c3a6279585",
+      "sec": 789.3979604979977
+    },
+    {
+      "step": 512,
+      "nll": 2.1766024140964007,
+      "dev": 1.8919576076818583,
+      "supervised": 229449,
+      "human": 131072,
+      "signature": "84125cff15481271862fc74015638ca965a5d91a1a78402cd121ee8bc595ea88",
+      "sec": 1577.5752244169998
+    },
+    {
+      "step": 768,
+      "nll": 2.1203508239922577,
+      "dev": 1.8375311167585275,
+      "supervised": 345414,
+      "human": 196608,
+      "signature": "20a37b08d23274a61449a14a1fe320b8a69dc12c59c042ee32d94b88b7a61255",
+      "sec": 2288.2875781440016
+    },
+    {
+      "step": 1024,
+      "nll": 2.081148094014602,
+      "dev": 1.7823304644440257,
+      "supervised": 461202,
+      "human": 262144,
+      "signature": "c2864afad99f21335ca906215bd62ed5239b73c18f727eb80a178ce63936ea2d",
+      "sec": 3051.6129892280005
+    },
+    {
+      "step": 1280,
+      "nll": 2.037748373346136,
+      "dev": 1.7470747911196183,
+      "supervised": 576230,
+      "human": 327680,
+      "signature": "beff6f38b851f21191ed3e3ff736486dc3e3bdb88fcab355445a597fa59cfb9d",
+      "sec": 3798.7783673410013
+    },
+    {
+      "step": 1536,
+      "nll": 2.0625437850022608,
+      "dev": 1.7234324831335794,
+      "supervised": 691466,
+      "human": 393216,
+      "signature": "f183e20906d988b6fb1bd4fa5afcf3cda46a010be09b54c9e474a2305736bbfc",
+      "sec": 4539.511947275001
+    },
+    {
+      "step": 1792,
+      "nll": 2.0130037342614298,
+      "dev": 1.6992832888382643,
+      "supervised": 806399,
+      "human": 458752,
+      "signature": "3201038facb423420aa2014b049931d5b6b272424455103b3c0b41b04fb08a71",
+      "sec": 5275.996623345003
+    },
+    {
+      "step": 2048,
+      "nll": 2.0108191608203536,
+      "dev": 1.6900769936661553,
+      "supervised": 920948,
+      "human": 524288,
+      "signature": "0b4db4f5d926e798b8bb40a341308e06c4d4ade1945635d84a240db75d8df623",
+      "sec": 5916.899732655998
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "cfg": {
+    "kind": "repeat",
+    "grammar": "ASRV-ASRV",
+    "size": "small",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 43,
+  "stream_seed": 215043,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 1400,
+  "batch": 24,
+  "peak": 0.0018,
+  "warmup": 140,
+  "proxy": false,
+  "params": {
+    "learned": 253413,
+    "frozen": 3199,
+    "buffers": 14,
+    "total": 256626
+  },
+  "decoder_positions": 327840,
+  "targets": 286928,
+  "reply_clauses": 63332,
+  "train_seconds": 279.1919232529999,
+  "curve": [
+    {
+      "step": 700,
+      "train_nll_token": 0.7537842320915266,
+      "elapsed": 108.49261093600035,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.734375,
+          "first": 0.734375,
+          "nats_per_clause": 0.8253975492535215,
+          "nats_per_reply": 0.8511912226676941
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.625,
+          "first": 0.84375,
+          "nats_per_clause": 0.629347046216329,
+          "nats_per_reply": 1.8880411386489868
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.796875,
+          "first": 0.796875,
+          "nats_per_clause": 0.689994870699369,
+          "nats_per_reply": 0.7007760405540466
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.484375,
+          "first": 0.484375,
+          "nats_per_clause": 2.4727379083633423,
+          "nats_per_reply": 2.4727379083633423
+        },
+        "now": {
+          "n": 128,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.6868869364261627,
+          "nats_per_reply": 0.6868869364261627
+        },
+        "first": {
+          "n": 128,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.5791864544153214,
+          "nats_per_reply": 0.5791864544153214
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.6875,
+          "first": 0.6875,
+          "nats_per_clause": 0.4930401513742846,
+          "nats_per_reply": 0.662522703409195
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.140625,
+          "first": 0.78125,
+          "nats_per_clause": 0.638632595539093,
+          "nats_per_reply": 5.109060764312744
+        }
+      }
+    },
+    {
+      "step": 1400,
+      "train_nll_token": 0.06674263727017007,
+      "elapsed": 277.862282479,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.25323912591645215,
+          "nats_per_reply": 0.26115284860134125
+        },
+        "multi": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.10563604533672333,
+          "nats_per_reply": 0.31690813601017
+        },
+        "cross": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.10484989973214956,
+          "nats_per_reply": 0.1064881794154644
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.6875,
+          "first": 0.6875,
+          "nats_per_clause": 1.2120808362960815,
+          "nats_per_reply": 1.2120808362960815
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.20457419753074646,
+          "nats_per_reply": 0.20457419753074646
+        },
+        "first": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.3496135398745537,
+          "nats_per_reply": 0.3496135398745537
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.07061546763708425,
+          "nats_per_reply": 0.09488953463733196
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.96875,
+          "first": 1.0,
+          "nats_per_clause": 0.12435454875230789,
+          "nats_per_reply": 0.9948363900184631
+        }
+      }
+    }
+  ]
+}

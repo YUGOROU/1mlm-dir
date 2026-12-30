@@ -1,0 +1,724 @@
+{
+  "model": "varspan-s95.pt",
+  "seed": 838291,
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "tests": {
+    "held": {
+      "n": 128,
+      "pairs": 64,
+      "metrics": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "paired": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "examples": [
+        {
+          "i": 0,
+          "given": [
+            "来週は月見港に遊びに行くんだ。",
+            "行き先を海風山に変えたよ。",
+            "写真を撮るのが楽しみだよ。",
+            "何かコツはあるかな？",
+            "ありがとう、少し落ち着いたよ。"
+          ],
+          "shown": [
+            "月見港に行くんだ。楽しみなことはある？",
+            "今度は海風山に行くんだね。",
+            "それは楽しみだね！どんな景色が見られるかな。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "いつでも聞くよ。"
+          ],
+          "dictionary": {
+            "323": "月見港",
+            "310": "海風山"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              323,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              310,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "月見港",
+            "海風山"
+          ],
+          "answers": {
+            "original": [
+              "最初は月見港に行くって言ってたよ。",
+              "今の行き先は海風山だよ。"
+            ],
+            "swapped": [
+              "最初は海風山に行くって言ってたよ。",
+              "今の行き先は月見港だよ。"
+            ],
+            "erased": [
+              "",
+              "言ったに行くんだね。どんな気分？"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        },
+        {
+          "i": 1,
+          "given": [
+            "来週は月見港に遊びに行くんだ。",
+            "行き先を朝日駅に変えたよ。",
+            "写真を撮るのが楽しみだよ。",
+            "何かコツはあるかな？",
+            "ありがとう、少し落ち着いたよ。"
+          ],
+          "shown": [
+            "月見港に行くんだ。楽しみなことはある？",
+            "今度は朝日駅に行くんだね。",
+            "それは楽しみだね！どんな景色が見られるかな。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "いつでも聞くよ。"
+          ],
+          "dictionary": {
+            "323": "月見港",
+            "310": "朝日駅"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              323,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              310,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "月見港",
+            "朝日駅"
+          ],
+          "answers": {
+            "original": [
+              "最初は月見港に行くって言ってたよ。",
+              "今の行き先は朝日駅だよ。"
+            ],
+            "swapped": [
+              "最初は朝日駅に行くって言ってたよ。",
+              "今の行き先は月見港だよ。"
+            ],
+            "erased": [
+              "",
+              "言ったに行くんだね。どんな気分？"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        }
+      ]
+    },
+    "nonce": {
+      "n": 128,
+      "pairs": 64,
+      "metrics": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "paired": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "examples": [
+        {
+          "i": 0,
+          "given": [
+            "今度の行き先はホソトタだよ。",
+            "行き先をレノロケに変えたよ。",
+            "乗り換えが少し不安なんだ。",
+            "何かコツはあるかな？",
+            "助かったよ、ありがとう。"
+          ],
+          "shown": [
+            "ホソトタに行くんだね。どんな気分？",
+            "今度はレノロケに行くんだね。",
+            "初めての道は心配になるよね。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "うん。また話そうね。"
+          ],
+          "dictionary": {
+            "322": "ホソトタ",
+            "318": "レノロケ"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              322,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              318,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "ホソトタ",
+            "レノロケ"
+          ],
+          "answers": {
+            "original": [
+              "最初はホソトタに行くって言ってたよ。",
+              "今の行き先はレノロケだよ。"
+            ],
+            "swapped": [
+              "最初はレノロケに行くって言ってたよ。",
+              "今の行き先はホソトタだよ。"
+            ],
+            "erased": [
+              "",
+              "うん、聞いてるよ。"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        },
+        {
+          "i": 1,
+          "given": [
+            "今度の行き先はホソトタだよ。",
+            "行き先をユコロロに変えたよ。",
+            "乗り換えが少し不安なんだ。",
+            "何かコツはあるかな？",
+            "助かったよ、ありがとう。"
+          ],
+          "shown": [
+            "ホソトタに行くんだね。どんな気分？",
+            "今度はユコロロに行くんだね。",
+            "初めての道は心配になるよね。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "うん。また話そうね。"
+          ],
+          "dictionary": {
+            "322": "ホソトタ",
+            "318": "ユコロロ"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              322,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              318,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "ホソトタ",
+            "ユコロロ"
+          ],
+          "answers": {
+            "original": [
+              "最初はホソトタに行くって言ってたよ。",
+              "今の行き先はユコロロだよ。"
+            ],
+            "swapped": [
+              "最初はユコロロに行くって言ってたよ。",
+              "今の行き先はホソトタだよ。"
+            ],
+            "erased": [
+              "",
+              "うん、聞いてるよ。"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        }
+      ]
+    },
+    "long": {
+      "n": 128,
+      "pairs": 64,
+      "metrics": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "paired": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "examples": [
+        {
+          "i": 0,
+          "given": [
+            "週末、ホヒマヘソンルツロに行く予定なんだ。",
+            "やっぱりレラハニユリアソオに行くよ。",
+            "景色が楽しみなんだ。",
+            "何かコツはあるかな？",
+            "聞いてくれてありがとう。"
+          ],
+          "shown": [
+            "ホヒマヘソンルツロに行くんだ。楽しみなことはある？",
+            "今度はレラハニユリアソオに行くんだね。",
+            "それは楽しみだね！どんな景色が見られるかな。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "いつでも聞くよ。"
+          ],
+          "dictionary": {
+            "320": "ホヒマヘソンルツロ",
+            "339": "レラハニユリアソオ"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              320,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              339,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "ホヒマヘソンルツロ",
+            "レラハニユリアソオ"
+          ],
+          "answers": {
+            "original": [
+              "最初はホヒマヘソンルツロに行くって言ってたよ。",
+              "今の行き先はレラハニユリアソオだよ。"
+            ],
+            "swapped": [
+              "最初はレラハニユリアソオに行くって言ってたよ。",
+              "今の行き先はホヒマヘソンルツロだよ。"
+            ],
+            "erased": [
+              "",
+              "言ったに行くんだね。どんな気分？"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        },
+        {
+          "i": 1,
+          "given": [
+            "週末、ホヒマヘソンルツロに行く予定なんだ。",
+            "やっぱりレケツツレソコシコフキに行くよ。",
+            "景色が楽しみなんだ。",
+            "何かコツはあるかな？",
+            "聞いてくれてありがとう。"
+          ],
+          "shown": [
+            "ホヒマヘソンルツロに行くんだ。楽しみなことはある？",
+            "今度はレケツツレソコシコフキに行くんだね。",
+            "それは楽しみだね！どんな景色が見られるかな。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "いつでも聞くよ。"
+          ],
+          "dictionary": {
+            "320": "ホヒマヘソンルツロ",
+            "339": "レケツツレソコシコフキ"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              320,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              339,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "ホヒマヘソンルツロ",
+            "レケツツレソコシコフキ"
+          ],
+          "answers": {
+            "original": [
+              "最初はホヒマヘソンルツロに行くって言ってたよ。",
+              "今の行き先はレケツツレソコシコフキだよ。"
+            ],
+            "swapped": [
+              "最初はレケツツレソコシコフキに行くって言ってたよ。",
+              "今の行き先はホヒマヘソンルツロだよ。"
+            ],
+            "erased": [
+              "",
+              "言ったに行くんだね。どんな気分？"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        }
+      ]
+    },
+    "foreign": {
+      "n": 128,
+      "pairs": 64,
+      "metrics": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "paired": {
+        "enrolled": 1.0,
+        "all_five": 1.0,
+        "bindings": 1.0,
+        "available": 1.0,
+        "original": 1.0,
+        "original_contains": 1.0,
+        "swapped": 1.0,
+        "swapped_contains": 1.0,
+        "erased": 0.0,
+        "erased_contains": 0.0,
+        "follows_both": 1.0,
+        "follows_names": 1.0
+      },
+      "examples": [
+        {
+          "i": 0,
+          "given": [
+            "休みに翠朔楓碧に行くことにした。",
+            "今度は峰澪鶴に変更だよ。",
+            "一人で行けるか心配だよ。",
+            "ちょっとアドバイスがほしいな。",
+            "相談してよかった。"
+          ],
+          "shown": [
+            "翠朔楓碧に行くんだ。楽しみなことはある？",
+            "今度は峰澪鶴に行くんだね。",
+            "初めての道は心配になるよね。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "うん。また話そうね。"
+          ],
+          "dictionary": {
+            "303": "翠朔楓碧",
+            "301": "峰澪鶴"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              303,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              301,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "翠朔楓碧",
+            "峰澪鶴"
+          ],
+          "answers": {
+            "original": [
+              "最初は翠朔楓碧に行くって言ってたよ。",
+              "今の行き先は峰澪鶴だよ。"
+            ],
+            "swapped": [
+              "最初は峰澪鶴に行くって言ってたよ。",
+              "今の行き先は翠朔楓碧だよ。"
+            ],
+            "erased": [
+              "言った？",
+              "うん、聞いてるよ。"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        },
+        {
+          "i": 1,
+          "given": [
+            "休みに翠朔楓碧に行くことにした。",
+            "今度は朔澪に変更だよ。",
+            "一人で行けるか心配だよ。",
+            "ちょっとアドバイスがほしいな。",
+            "相談してよかった。"
+          ],
+          "shown": [
+            "翠朔楓碧に行くんだ。楽しみなことはある？",
+            "今度は朔澪に行くんだね。",
+            "初めての道は心配になるよね。",
+            "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+            "うん。また話そうね。"
+          ],
+          "dictionary": {
+            "303": "翠朔楓碧",
+            "301": "朔澪"
+          },
+          "first_two": [
+            [],
+            [
+              359,
+              8,
+              12,
+              303,
+              358
+            ],
+            [],
+            [
+              359,
+              8,
+              13,
+              301,
+              358
+            ]
+          ],
+          "topic": 0,
+          "expected": [
+            "翠朔楓碧",
+            "朔澪"
+          ],
+          "answers": {
+            "original": [
+              "最初は翠朔楓碧に行くって言ってたよ。",
+              "今の行き先は朔澪だよ。"
+            ],
+            "swapped": [
+              "最初は朔澪に行くって言ってたよ。",
+              "今の行き先は翠朔楓碧だよ。"
+            ],
+            "erased": [
+              "言った？",
+              "うん、聞いてるよ。"
+            ]
+          },
+          "result": {
+            "enrolled": true,
+            "all_five": true,
+            "bindings": true,
+            "available": true,
+            "original": true,
+            "original_contains": true,
+            "swapped": true,
+            "swapped_contains": true,
+            "erased": false,
+            "erased_contains": false,
+            "follows_both": true,
+            "follows_names": true
+          }
+        }
+      ]
+    }
+  }
+}

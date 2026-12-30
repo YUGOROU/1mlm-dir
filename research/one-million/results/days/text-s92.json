@@ -1,0 +1,1273 @@
+{
+  "initial": "joint81-post.pt",
+  "seed": 92,
+  "method": "text",
+  "steps": 4608,
+  "lr": 0.0008,
+  "warmup": 128,
+  "context": 320,
+  "weights": {
+    "summary": [
+      23,
+      5
+    ],
+    "proposal": [
+      10,
+      7
+    ],
+    "initial": [
+      3,
+      10
+    ],
+    "multi": [
+      4,
+      10
+    ],
+    "start": [
+      3,
+      16
+    ],
+    "half": [
+      3,
+      12
+    ],
+    "reject": [
+      6,
+      8
+    ],
+    "change": [
+      6,
+      8
+    ],
+    "detail": [
+      4,
+      6
+    ],
+    "flow": [
+      6,
+      6
+    ],
+    "voice": [
+      6,
+      16
+    ],
+    "encode": [
+      6,
+      16
+    ],
+    "free": [
+      4,
+      20
+    ],
+    "route": [
+      4,
+      20
+    ],
+    "chat": [
+      8,
+      12
+    ],
+    "social": [
+      4,
+      18
+    ]
+  },
+  "coefficients": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "curve": [
+    {
+      "step": 256,
+      "train": 0.6116441472035533,
+      "dev": {
+        "summary": {
+          "target": 0.30123472213745117,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.34207096695899963,
+          "plan": null
+        },
+        "change": {
+          "target": 0.3057044744491577,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.19528116285800934,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.14145460724830627,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.046294927597046,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08052336424589157,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.000125359816593118,
+          "plan": null
+        },
+        "route": {
+          "target": 8.688050002092496e-05,
+          "plan": null
+        }
+      },
+      "sec": 297.11949208199803,
+      "examples": {
+        "flow": 102,
+        "summary": 335,
+        "change": 120,
+        "reject": 80,
+        "free": 340,
+        "encode": 176,
+        "voice": 208,
+        "proposal": 147,
+        "initial": 90,
+        "multi": 100,
+        "chat": 228,
+        "detail": 84,
+        "route": 280,
+        "social": 162,
+        "half": 72,
+        "start": 64
+      },
+      "positions": 172727,
+      "padded": 201733,
+      "scored": 51649,
+      "plans": 0,
+      "signature": "e3b6a4a64ed1d49a13d2bbd9d01f7d7e07ddaca3c692603d44def431b3c755d5"
+    },
+    {
+      "step": 512,
+      "train": 0.34599238950073674,
+      "dev": {
+        "summary": {
+          "target": 0.23206926882266998,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28652524948120117,
+          "plan": null
+        },
+        "change": {
+          "target": 0.3009089529514313,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.1382663995027542,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.14797882735729218,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.1054282188415527,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.11989208310842514,
+          "plan": null
+        },
+        "encode": {
+          "target": 9.277575009036809e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 7.501208165194839e-05,
+          "plan": null
+        }
+      },
+      "sec": 566.6327515579978,
+      "examples": {
+        "flow": 192,
+        "summary": 640,
+        "change": 232,
+        "reject": 184,
+        "free": 520,
+        "encode": 512,
+        "voice": 448,
+        "proposal": 329,
+        "initial": 150,
+        "multi": 160,
+        "chat": 528,
+        "detail": 150,
+        "route": 460,
+        "social": 306,
+        "half": 168,
+        "start": 208
+      },
+      "positions": 340679,
+      "padded": 399390,
+      "scored": 101459,
+      "plans": 0,
+      "signature": "74362216176afb91aa74a1a90cfa6955dd384006020bea045d200c9923a93935"
+    },
+    {
+      "step": 768,
+      "train": 0.3268443632397594,
+      "dev": {
+        "summary": {
+          "target": 0.19733761250972748,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2880280613899231,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2955400049686432,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.13938024640083313,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.12169251590967178,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.12498140335083,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.11084402352571487,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.005974449682980776,
+          "plan": null
+        },
+        "route": {
+          "target": 5.038516246713698e-05,
+          "plan": null
+        }
+      },
+      "sec": 804.2914695059953,
+      "examples": {
+        "flow": 270,
+        "summary": 950,
+        "change": 336,
+        "reject": 360,
+        "free": 660,
+        "encode": 752,
+        "voice": 704,
+        "proposal": 497,
+        "initial": 230,
+        "multi": 290,
+        "chat": 756,
+        "detail": 204,
+        "route": 680,
+        "social": 450,
+        "half": 288,
+        "start": 304
+      },
+      "positions": 508655,
+      "padded": 595330,
+      "scored": 150717,
+      "plans": 0,
+      "signature": "99ef301ef14c768fa82da611bd643daa399ae1c4c9c7da7b9d046c04623a8e4e"
+    },
+    {
+      "step": 1024,
+      "train": 0.2742491016123325,
+      "dev": {
+        "summary": {
+          "target": 0.21349410712718964,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2828441262245178,
+          "plan": null
+        },
+        "change": {
+          "target": 0.30065134167671204,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.13424058258533478,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.1337425857782364,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.231743097305298,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.10661491751670837,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.0002425478451186791,
+          "plan": null
+        },
+        "route": {
+          "target": 5.669471647706814e-05,
+          "plan": null
+        }
+      },
+      "sec": 1062.0298229269974,
+      "examples": {
+        "flow": 348,
+        "summary": 1290,
+        "change": 464,
+        "reject": 472,
+        "free": 880,
+        "encode": 1072,
+        "voice": 880,
+        "proposal": 665,
+        "initial": 310,
+        "multi": 370,
+        "chat": 948,
+        "detail": 288,
+        "route": 900,
+        "social": 612,
+        "half": 384,
+        "start": 384
+      },
+      "positions": 680256,
+      "padded": 796736,
+      "scored": 202068,
+      "plans": 0,
+      "signature": "f24972a96e1feee8c74ffe914bbaa0f8f8c1264f6fa1fc32690aac72c0011c34"
+    },
+    {
+      "step": 1280,
+      "train": 0.3007666960451123,
+      "dev": {
+        "summary": {
+          "target": 0.20323243737220764,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2835274636745453,
+          "plan": null
+        },
+        "change": {
+          "target": 0.3084172308444977,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.12015662342309952,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.13544045388698578,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.1192522048950195,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.09686794877052307,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00017095758812502027,
+          "plan": null
+        },
+        "route": {
+          "target": 3.910498708137311e-05,
+          "plan": null
+        }
+      },
+      "sec": 1322.1285972900005,
+      "examples": {
+        "flow": 432,
+        "summary": 1635,
+        "change": 552,
+        "reject": 584,
+        "free": 1120,
+        "encode": 1280,
+        "voice": 1184,
+        "proposal": 819,
+        "initial": 360,
+        "multi": 440,
+        "chat": 1224,
+        "detail": 402,
+        "route": 1040,
+        "social": 702,
+        "half": 492,
+        "start": 496
+      },
+      "positions": 852563,
+      "padded": 995887,
+      "scored": 254283,
+      "plans": 0,
+      "signature": "4806cac64ce7213921e3bbb3ba699d759a2255d4b24a9a9427e9a78ef5e9ae6f"
+    },
+    {
+      "step": 1536,
+      "train": 0.2790802588646792,
+      "dev": {
+        "summary": {
+          "target": 0.196529820561409,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28062066435813904,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2917311191558838,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.11162637919187546,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.11002446711063385,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.15290904045105,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.09156133979558945,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00014865303819533437,
+          "plan": null
+        },
+        "route": {
+          "target": 2.0283843696233816e-05,
+          "plan": null
+        }
+      },
+      "sec": 1544.493314471998,
+      "examples": {
+        "flow": 534,
+        "summary": 1880,
+        "change": 664,
+        "reject": 704,
+        "free": 1260,
+        "encode": 1584,
+        "voice": 1536,
+        "proposal": 1022,
+        "initial": 410,
+        "multi": 530,
+        "chat": 1416,
+        "detail": 462,
+        "route": 1360,
+        "social": 900,
+        "half": 612,
+        "start": 608
+      },
+      "positions": 1014021,
+      "padded": 1187475,
+      "scored": 304069,
+      "plans": 0,
+      "signature": "ae3439a79338a9b4b3ee6f55e3cc69524358276703411e3579b9ff67db785dc7"
+    },
+    {
+      "step": 1792,
+      "train": 0.330699515975336,
+      "dev": {
+        "summary": {
+          "target": 0.19186057150363922,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.27855217456817627,
+          "plan": null
+        },
+        "change": {
+          "target": 0.30289992690086365,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.1348080188035965,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.13857401907444,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.108806610107422,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.1051170751452446,
+          "plan": null
+        },
+        "encode": {
+          "target": 8.715325384400785e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 3.53651812474709e-05,
+          "plan": null
+        }
+      },
+      "sec": 1813.9055023689943,
+      "examples": {
+        "flow": 618,
+        "summary": 2250,
+        "change": 808,
+        "reject": 848,
+        "free": 1440,
+        "encode": 1776,
+        "voice": 1792,
+        "proposal": 1155,
+        "initial": 450,
+        "multi": 640,
+        "chat": 1740,
+        "detail": 492,
+        "route": 1600,
+        "social": 1062,
+        "half": 672,
+        "start": 656
+      },
+      "positions": 1188731,
+      "padded": 1390322,
+      "scored": 355889,
+      "plans": 0,
+      "signature": "63064d8e2ff25b5f5141982dfbf1a91f3c8666ae9cc97a3fa4b3373792d39ca3"
+    },
+    {
+      "step": 2048,
+      "train": 0.273701572322871,
+      "dev": {
+        "summary": {
+          "target": 0.18533827364444733,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28140637278556824,
+          "plan": null
+        },
+        "change": {
+          "target": 0.28519463539123535,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.11901554465293884,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.1190652847290039,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.18074631690979,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.09432412683963776,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00012121440522605553,
+          "plan": null
+        },
+        "route": {
+          "target": 3.276942879892886e-05,
+          "plan": null
+        }
+      },
+      "sec": 2081.8778764109957,
+      "examples": {
+        "flow": 708,
+        "summary": 2545,
+        "change": 968,
+        "reject": 928,
+        "free": 1600,
+        "encode": 2128,
+        "voice": 2032,
+        "proposal": 1358,
+        "initial": 520,
+        "multi": 700,
+        "chat": 1980,
+        "detail": 546,
+        "route": 1780,
+        "social": 1296,
+        "half": 744,
+        "start": 784
+      },
+      "positions": 1352860,
+      "padded": 1583260,
+      "scored": 405993,
+      "plans": 0,
+      "signature": "5f12c4091527b94f4864104b04ae2c52bb198dd61da6916dc5f38e63d31a2180"
+    },
+    {
+      "step": 2304,
+      "train": 0.27543348648203275,
+      "dev": {
+        "summary": {
+          "target": 0.19603988528251648,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.3223365247249603,
+          "plan": null
+        },
+        "change": {
+          "target": 0.3052612245082855,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.10274102538824081,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.10792546719312668,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.142146110534668,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08278504014015198,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.0002183051547035575,
+          "plan": null
+        },
+        "route": {
+          "target": 2.555905120971147e-05,
+          "plan": null
+        }
+      },
+      "sec": 2333.8110825309996,
+      "examples": {
+        "flow": 792,
+        "summary": 2870,
+        "change": 1080,
+        "reject": 1008,
+        "free": 1760,
+        "encode": 2352,
+        "voice": 2352,
+        "proposal": 1533,
+        "initial": 590,
+        "multi": 850,
+        "chat": 2184,
+        "detail": 612,
+        "route": 2000,
+        "social": 1512,
+        "half": 852,
+        "start": 848
+      },
+      "positions": 1520205,
+      "padded": 1778898,
+      "scored": 457922,
+      "plans": 0,
+      "signature": "4c648b13482921acc71a5501ab32912e8823bc3a079d3c443aae6da6ac664d5a"
+    },
+    {
+      "step": 2560,
+      "train": 0.3036290091529289,
+      "dev": {
+        "summary": {
+          "target": 0.17708313465118408,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2950785160064697,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2828409969806671,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.08662103116512299,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09878649562597275,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.064234972000122,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08429835736751556,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00022309865744318813,
+          "plan": null
+        },
+        "route": {
+          "target": 3.2932737667579204e-05,
+          "plan": null
+        }
+      },
+      "sec": 2590.907451274994,
+      "examples": {
+        "flow": 876,
+        "summary": 3155,
+        "change": 1264,
+        "reject": 1168,
+        "free": 1920,
+        "encode": 2720,
+        "voice": 2496,
+        "proposal": 1687,
+        "initial": 680,
+        "multi": 980,
+        "chat": 2400,
+        "detail": 666,
+        "route": 2180,
+        "social": 1620,
+        "half": 984,
+        "start": 928
+      },
+      "positions": 1689659,
+      "padded": 1977461,
+      "scored": 506410,
+      "plans": 0,
+      "signature": "c114fbfb7478dc4fe40d8a7935efc8e21e4319f0a6b620e2371bcee32b7e4785"
+    },
+    {
+      "step": 2816,
+      "train": 0.2881124208574617,
+      "dev": {
+        "summary": {
+          "target": 0.18204385042190552,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28622928261756897,
+          "plan": null
+        },
+        "change": {
+          "target": 0.3022516071796417,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.0877545177936554,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09806692600250244,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.991755485534668,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.0881633460521698,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00011556022218428552,
+          "plan": null
+        },
+        "route": {
+          "target": 2.9612574508064426e-05,
+          "plan": null
+        }
+      },
+      "sec": 2819.8365982749965,
+      "examples": {
+        "flow": 984,
+        "summary": 3425,
+        "change": 1448,
+        "reject": 1312,
+        "free": 2080,
+        "encode": 2928,
+        "voice": 2784,
+        "proposal": 1855,
+        "initial": 720,
+        "multi": 1050,
+        "chat": 2652,
+        "detail": 726,
+        "route": 2320,
+        "social": 1800,
+        "half": 1128,
+        "start": 1072
+      },
+      "positions": 1855752,
+      "padded": 2172419,
+      "scored": 556155,
+      "plans": 0,
+      "signature": "eae6a798e20139f640b1b8c7e02cce10fba06001eee8dbbc85c6b88c0955b37d"
+    },
+    {
+      "step": 3072,
+      "train": 0.3056030908486951,
+      "dev": {
+        "summary": {
+          "target": 0.17918846011161804,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2763817012310028,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2892668843269348,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.0845046266913414,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.10471071302890778,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.0289671421051025,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.09101136028766632,
+          "plan": null
+        },
+        "encode": {
+          "target": 9.572487033437937e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.4158314772648737e-05,
+          "plan": null
+        }
+      },
+      "sec": 3047.9923338429944,
+      "examples": {
+        "flow": 1086,
+        "summary": 3680,
+        "change": 1576,
+        "reject": 1440,
+        "free": 2320,
+        "encode": 3120,
+        "voice": 3088,
+        "proposal": 2051,
+        "initial": 780,
+        "multi": 1100,
+        "chat": 2940,
+        "detail": 792,
+        "route": 2480,
+        "social": 2034,
+        "half": 1236,
+        "start": 1216
+      },
+      "positions": 2018604,
+      "padded": 2365605,
+      "scored": 605485,
+      "plans": 0,
+      "signature": "6b2981d84df4b87d24ffcc4001f49de906c6d79ec89b24b4d63c96a5b527c8dd"
+    },
+    {
+      "step": 3328,
+      "train": 0.26056798993718794,
+      "dev": {
+        "summary": {
+          "target": 0.1781655251979828,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.29169660806655884,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2741032838821411,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.08239313960075378,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.08631538599729538,
+          "plan": null
+        },
+        "chat": {
+          "target": 3.0310184955596924,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.0836137905716896,
+          "plan": null
+        },
+        "encode": {
+          "target": 8.847928256727755e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.5550169084453955e-05,
+          "plan": null
+        }
+      },
+      "sec": 3281.6323589309977,
+      "examples": {
+        "flow": 1200,
+        "summary": 3985,
+        "change": 1688,
+        "reject": 1568,
+        "free": 2480,
+        "encode": 3424,
+        "voice": 3248,
+        "proposal": 2240,
+        "initial": 890,
+        "multi": 1250,
+        "chat": 3144,
+        "detail": 846,
+        "route": 2680,
+        "social": 2160,
+        "half": 1320,
+        "start": 1312
+      },
+      "positions": 2188573,
+      "padded": 2564146,
+      "scored": 656305,
+      "plans": 0,
+      "signature": "5641db87ef8e8e171354b99865c70a43ccd7acb31020226de550115a6aabb57c"
+    },
+    {
+      "step": 3584,
+      "train": 0.32693606707489314,
+      "dev": {
+        "summary": {
+          "target": 0.1777966171503067,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2881424129009247,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2860075831413269,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.07828383892774582,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09623010456562042,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.990523099899292,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08580661565065384,
+          "plan": null
+        },
+        "encode": {
+          "target": 8.814944158075377e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.330293136765249e-05,
+          "plan": null
+        }
+      },
+      "sec": 3494.5236999499975,
+      "examples": {
+        "flow": 1278,
+        "summary": 4255,
+        "change": 1760,
+        "reject": 1688,
+        "free": 2720,
+        "encode": 3696,
+        "voice": 3520,
+        "proposal": 2422,
+        "initial": 990,
+        "multi": 1340,
+        "chat": 3480,
+        "detail": 900,
+        "route": 2860,
+        "social": 2358,
+        "half": 1428,
+        "start": 1440
+      },
+      "positions": 2350539,
+      "padded": 2755832,
+      "scored": 704957,
+      "plans": 0,
+      "signature": "08457c03131f55cce3d56286ff39c1af1f21fc04f4caa799af948dd711f0116d"
+    },
+    {
+      "step": 3840,
+      "train": 0.34350106034392475,
+      "dev": {
+        "summary": {
+          "target": 0.17190837860107422,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2735033333301544,
+          "plan": null
+        },
+        "change": {
+          "target": 0.280226469039917,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.07736837863922119,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.1000838652253151,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.902205228805542,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.07952306419610977,
+          "plan": null
+        },
+        "encode": {
+          "target": 7.630488835275173e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.3329706891672686e-05,
+          "plan": null
+        }
+      },
+      "sec": 3694.4107746269947,
+      "examples": {
+        "flow": 1380,
+        "summary": 4550,
+        "change": 1856,
+        "reject": 1800,
+        "free": 2880,
+        "encode": 3984,
+        "voice": 3760,
+        "proposal": 2555,
+        "initial": 1040,
+        "multi": 1480,
+        "chat": 3876,
+        "detail": 978,
+        "route": 3020,
+        "social": 2448,
+        "half": 1524,
+        "start": 1568
+      },
+      "positions": 2519238,
+      "padded": 2952065,
+      "scored": 755224,
+      "plans": 0,
+      "signature": "77f597e7a350a17e10b93370d2b78c3b5973554439711bbf010ca181c7e6df72"
+    },
+    {
+      "step": 4096,
+      "train": 0.31672417410975157,
+      "dev": {
+        "summary": {
+          "target": 0.17959246039390564,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.2751122713088989,
+          "plan": null
+        },
+        "change": {
+          "target": 0.28427883982658386,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.07420793920755386,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09957103431224823,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.9279749393463135,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08302533626556396,
+          "plan": null
+        },
+        "encode": {
+          "target": 0.00011342778452672064,
+          "plan": null
+        },
+        "route": {
+          "target": 2.2447526134783402e-05,
+          "plan": null
+        }
+      },
+      "sec": 3869.4847746249943,
+      "examples": {
+        "flow": 1428,
+        "summary": 4855,
+        "change": 2032,
+        "reject": 1912,
+        "free": 3000,
+        "encode": 4208,
+        "voice": 3952,
+        "proposal": 2744,
+        "initial": 1090,
+        "multi": 1600,
+        "chat": 4176,
+        "detail": 1044,
+        "route": 3360,
+        "social": 2592,
+        "half": 1608,
+        "start": 1680
+      },
+      "positions": 2686151,
+      "padded": 3147721,
+      "scored": 803848,
+      "plans": 0,
+      "signature": "e3832638353cfb85b54aa1c42d9cc2bcb8274bcb375e776de93f4c941111b3ff"
+    },
+    {
+      "step": 4352,
+      "train": 0.26877250504920136,
+      "dev": {
+        "summary": {
+          "target": 0.17496562004089355,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28375810384750366,
+          "plan": null
+        },
+        "change": {
+          "target": 0.2704283595085144,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.07768110930919647,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09584217518568039,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.8954269886016846,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08412768691778183,
+          "plan": null
+        },
+        "encode": {
+          "target": 8.210513624362648e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.269498145324178e-05,
+          "plan": null
+        }
+      },
+      "sec": 4091.8262727269976,
+      "examples": {
+        "flow": 1494,
+        "summary": 5100,
+        "change": 2176,
+        "reject": 2064,
+        "free": 3240,
+        "encode": 4528,
+        "voice": 4256,
+        "proposal": 2947,
+        "initial": 1140,
+        "multi": 1670,
+        "chat": 4404,
+        "detail": 1122,
+        "route": 3600,
+        "social": 2736,
+        "half": 1680,
+        "start": 1824
+      },
+      "positions": 2851473,
+      "padded": 3343814,
+      "scored": 852287,
+      "plans": 0,
+      "signature": "414a3a5c691a9f07c86af41e0817ecc5f97579816b5c39f1f09980f101a50bee"
+    },
+    {
+      "step": 4608,
+      "train": 0.2727158382544682,
+      "dev": {
+        "summary": {
+          "target": 0.17688249051570892,
+          "plan": null
+        },
+        "proposal": {
+          "target": 0.28770697116851807,
+          "plan": null
+        },
+        "change": {
+          "target": 0.27154412865638733,
+          "plan": null
+        },
+        "flow": {
+          "target": 0.07892447710037231,
+          "plan": null
+        },
+        "detail": {
+          "target": 0.09632173180580139,
+          "plan": null
+        },
+        "chat": {
+          "target": 2.921741247177124,
+          "plan": null
+        },
+        "voice": {
+          "target": 0.08152171224355698,
+          "plan": null
+        },
+        "encode": {
+          "target": 7.693013321841136e-05,
+          "plan": null
+        },
+        "route": {
+          "target": 2.5174696929752827e-05,
+          "plan": null
+        }
+      },
+      "sec": 4298.8253093349995,
+      "examples": {
+        "flow": 1614,
+        "summary": 5370,
+        "change": 2312,
+        "reject": 2168,
+        "free": 3500,
+        "encode": 4784,
+        "voice": 4512,
+        "proposal": 3108,
+        "initial": 1250,
+        "multi": 1780,
+        "chat": 4608,
+        "detail": 1188,
+        "route": 3800,
+        "social": 2934,
+        "half": 1764,
+        "start": 1920
+      },
+      "positions": 3016392,
+      "padded": 3537603,
+      "scored": 902220,
+      "plans": 0,
+      "signature": "7373669bc75a316ceda6b711d982510959d775453232383f984033940eee2233"
+    }
+  ]
+}

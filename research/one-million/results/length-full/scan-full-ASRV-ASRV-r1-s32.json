@@ -1,0 +1,251 @@
+{
+  "model": "scan-full-ASRV-ASRV-r1-s32.pt",
+  "cfg": {
+    "kind": "scan",
+    "grammar": "ASRV-ASRV",
+    "size": "full",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 97221,
+  "params": {
+    "base": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "length": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "scale1.5": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "trim0.03": {
+      "learned": 970161,
+      "frozen": 3206,
+      "buffers": 20,
+      "total": 973387
+    }
+  },
+  "n": 128,
+  "scores": {
+    "common": {
+      "base": {
+        "em": 0.953125
+      },
+      "length": {
+        "em": 0.953125
+      },
+      "scale1.5": {
+        "em": 0.9453125
+      },
+      "trim0.03": {
+        "em": 0.953125
+      }
+    },
+    "cross": {
+      "base": {
+        "em": 0.953125
+      },
+      "length": {
+        "em": 0.953125
+      },
+      "scale1.5": {
+        "em": 0.953125
+      },
+      "trim0.03": {
+        "em": 0.953125
+      }
+    },
+    "ellipsis": {
+      "base": {
+        "em": 0.9296875
+      },
+      "length": {
+        "em": 0.9296875
+      },
+      "scale1.5": {
+        "em": 0.875
+      },
+      "trim0.03": {
+        "em": 0.921875
+      }
+    },
+    "offer": {
+      "base": {
+        "em": 1.0
+      },
+      "length": {
+        "em": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0
+      }
+    },
+    "first": {
+      "base": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "length": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "scale1.5": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "trim0.03": {
+        "em": 0.0,
+        "pair": 0.0
+      }
+    },
+    "inert": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "list16": {
+      "base": {
+        "em": 0.4921875
+      },
+      "length": {
+        "em": 0.4609375
+      },
+      "scale1.5": {
+        "em": 0.4609375
+      },
+      "trim0.03": {
+        "em": 0.46875
+      }
+    },
+    "long_context": {
+      "base": {
+        "em": 0.9609375
+      },
+      "length": {
+        "em": 0.96875
+      },
+      "scale1.5": {
+        "em": 0.96875
+      },
+      "trim0.03": {
+        "em": 0.96875
+      }
+    },
+    "gap0": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap12": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap60": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap252": {
+      "base": {
+        "em": 0.05078125,
+        "pair": 0.046875
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap1020": {
+      "base": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "trim0.03": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "design": "learn",
+  "seed": 2,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "params": 693248,
+  "extra_fixed_effective": 0,
+  "steps": 2000,
+  "train_sec": 5331.891333480002,
+  "curve": [
+    [
+      100,
+      3.652511427402496
+    ],
+    [
+      200,
+      1.6891512513160705
+    ],
+    [
+      300,
+      1.448537870645523
+    ],
+    [
+      400,
+      1.3991352260112762
+    ],
+    [
+      500,
+      1.3638103199005127
+    ],
+    [
+      600,
+      1.3360761833190917
+    ],
+    [
+      700,
+      1.3106875205039978
+    ],
+    [
+      800,
+      1.28622994184494
+    ],
+    [
+      900,
+      1.2698378789424896
+    ],
+    [
+      1000,
+      1.2621105098724366
+    ],
+    [
+      1100,
+      1.2607273149490357
+    ],
+    [
+      1200,
+      1.258180913925171
+    ],
+    [
+      1300,
+      1.2528140485286712
+    ],
+    [
+      1400,
+      1.2545500540733336
+    ],
+    [
+      1500,
+      1.250722930431366
+    ],
+    [
+      1600,
+      1.2511655712127685
+    ],
+    [
+      1700,
+      1.2500760424137116
+    ],
+    [
+      1800,
+      1.2541395688056947
+    ],
+    [
+      1900,
+      1.2434885954856874
+    ],
+    [
+      2000,
+      1.2478532981872559
+    ]
+  ],
+  "nll": 1.2760533094406128,
+  "valid_tokens": 19552,
+  "p_struct": 0.5816909074783325,
+  "p_struct_max": 0.9995343685150146,
+  "acc_struct": 0.6962255835533142,
+  "p_struct_bound": null,
+  "gamma": 1.2786146402359009,
+  "n": 512,
+  "valid": 0.98046875,
+  "clean": 0.96484375,
+  "examples": [
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@polite",
+        "@nonpast",
+        "@pos",
+        "@with",
+        "n:father",
+        "@v",
+        "v:go",
+        "@end"
+      ],
+      "japanese": "父と行きます。",
+      "violations": []
+    },
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@plain",
+        "@past",
+        "@pos",
+        "@time",
+        "time:this_year",
+        "@loc",
+        "n:train",
+        "@obj",
+        "n:bread",
+        "num:3",
+        "c:round",
+        "@adv",
+        "adv:maybe",
+        "@v",
+        "v:make",
+        "@end"
+      ],
+      "japanese": "今年電車でパンを3回たぶん作った。",
+      "violations": []
+    },
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@plain",
+        "@nonpast",
+        "@neg",
+        "@time",
+        "time:lunch_break",
+        "@topic",
+        "n:airport",
+        "@pred",
+        "a:beautiful",
+        "@end"
+      ],
+      "japanese": "昼休み空港はきれいではない。",
+      "violations": []
+    },
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@polite",
+        "@nonpast",
+        "@pos",
+        "@loc",
+        "n:hospital",
+        "@v",
+        "v:sleep",
+        "@end"
+      ],
+      "japanese": "病院で寝ます。",
+      "violations": []
+    },
+    {
+      "status": "valid",
+      "tokens": [
+        "@decl",
+        "@plain",
+        "@nonpast",
+        "@neg",
+        "@with",
+        "n:cat",
+        "@v",
+        "v:wait",
+        "@end"
+      ],
+      "japanese": "猫と待たない。",
+      "violations": []
+    }
+  ]
+}

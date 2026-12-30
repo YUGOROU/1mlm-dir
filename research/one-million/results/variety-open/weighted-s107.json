@@ -1,0 +1,5139 @@
+{
+  "learned_quotes": true,
+  "file": "weighted-s107.pt",
+  "memo": true,
+  "agenda": true,
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "seed": 838470,
+  "panels": {
+    "held": {
+      "pairs": 48,
+      "conversations": 96,
+      "turns": 672,
+      "rates": {
+        "strict_all": 1.0,
+        "correct_both": 1.0,
+        "name_both": 1.0,
+        "retell": 1.0,
+        "past": 1.0,
+        "present": 1.0,
+        "past_contains": 1.0,
+        "present_contains": 1.0,
+        "past_reversed": 0.0,
+        "present_reversed": 0.0,
+        "mood": 1.0,
+        "request": 1.0,
+        "code_both": 1.0,
+        "code_before": 1.0,
+        "valid_all": 1.0
+      },
+      "paired": {
+        "strict_all": 1.0,
+        "correct_both": 1.0,
+        "name_both": 1.0,
+        "retell": 1.0,
+        "past": 1.0,
+        "present": 1.0,
+        "past_contains": 1.0,
+        "present_contains": 1.0,
+        "past_reversed": 0.0,
+        "present_reversed": 0.0,
+        "mood": 1.0,
+        "request": 1.0,
+        "code_both": 1.0,
+        "code_before": 1.0,
+        "valid_all": 1.0
+      },
+      "turns_mean": {
+        "strict": 1.0,
+        "valid": 1.0,
+        "chat": 1.0,
+        "contains": 0.5714285714285714,
+        "reversed": 0.0,
+        "code": 1.0,
+        "raw_code": 0.42857142857142855,
+        "private": 1.0,
+        "stop": 1.0,
+        "chars": 16.098214285714285
+      },
+      "by_action": {
+        "advice": {
+          "n": 40,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 30.35
+        },
+        "latest": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 12.333333333333334
+        },
+        "listen": {
+          "n": 56,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 14.071428571428571
+        },
+        "mention": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 17.854166666666668
+        },
+        "negative": {
+          "n": 42,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 16.857142857142858
+        },
+        "original": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 15.541666666666666
+        },
+        "positive": {
+          "n": 54,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 19.22222222222222
+        },
+        "replace": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 14.083333333333334
+        },
+        "thanks": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 13.833333333333334
+        }
+      },
+      "examples": [
+        {
+          "domain": 0,
+          "initial": "花咲広場",
+          "final": "かえで駅",
+          "conversation": [
+            {
+              "user": "今度花咲広場に行くよ。",
+              "reply": "花咲広場に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                2,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "行き先をかえで駅に変えたよ。",
+              "reply": "今度はかえで駅に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                8
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "道に迷いそうで心配。",
+              "reply": "そっか。無事に着けるか不安だよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "アドバイスはいらないよ。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "助かったよ、ありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "今の行き先はどこ？",
+              "reply": "今の行き先はかえで駅だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "もともとの行き先を教えて。",
+              "reply": "最初は花咲広場に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 0,
+          "initial": "花咲広場",
+          "final": "夕日台",
+          "conversation": [
+            {
+              "user": "今度花咲広場に行くよ。",
+              "reply": "花咲広場に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                2,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "行き先を夕日台に変えたよ。",
+              "reply": "今度は夕日台に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                7
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "道に迷いそうで心配。",
+              "reply": "そっか。無事に着けるか不安だよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "アドバイスはいらないよ。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "助かったよ、ありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "今の行き先はどこ？",
+              "reply": "今の行き先は夕日台だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "もともとの行き先を教えて。",
+              "reply": "最初は花咲広場に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "雨の音",
+          "final": "空の色",
+          "conversation": [
+            {
+              "user": "今度は雨の音を読むことにした。",
+              "reply": "雨の音を選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "勘違いしてた。正しくは空の色だよ。",
+              "reply": "わかった。空の色っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                11,
+                14
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "最後まで読めるか心配。",
+              "reply": "気になるのに読めないのはもどかしいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初に言った題名は何？",
+              "reply": "最初に聞いた題名は雨の音だったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "読む本の名前を覚えてる？",
+              "reply": "本の題名は空の色だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 11
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "雨の音",
+          "final": "海の物語",
+          "conversation": [
+            {
+              "user": "今度は雨の音を読むことにした。",
+              "reply": "雨の音を選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "勘違いしてた。正しくは海の物語だよ。",
+              "reply": "わかった。海の物語っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                11,
+                15
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "最後まで読めるか心配。",
+              "reply": "気になるのに読めないのはもどかしいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初に言った題名は何？",
+              "reply": "最初に聞いた題名は雨の音だったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "読む本の名前を覚えてる？",
+              "reply": "本の題名は海の物語だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "チオ",
+          "final": "フコ",
+          "conversation": [
+            {
+              "user": "子猫にチオって名前をつけたよ。",
+              "reply": "チオっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                5
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "猫の名前、今度はフコだよ。",
+              "reply": "今はフコって呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                8,
+                10
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "なかなか近くに来なくて悲しいな。",
+              "reply": "姿が見えないと心配になるよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "何かコツはあるかな？",
+              "reply": "少し離れて座ってみようか。向こうから来るまでそっとしておこう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 31
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "いつでも聞くよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 8
+              }
+            },
+            {
+              "user": "猫の名前を覚えてる？",
+              "reply": "今の名前はフコだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "猫の最初の名前を覚えてる？",
+              "reply": "最初はチオって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "チオ",
+          "final": "ハキ",
+          "conversation": [
+            {
+              "user": "子猫にチオって名前をつけたよ。",
+              "reply": "チオっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                5
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "猫の名前、今度はハキだよ。",
+              "reply": "今はハキって呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                8,
+                10
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "なかなか近くに来なくて悲しいな。",
+              "reply": "姿が見えないと心配になるよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "何かコツはあるかな？",
+              "reply": "少し離れて座ってみようか。向こうから来るまでそっとしておこう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 31
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "いつでも聞くよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 8
+              }
+            },
+            {
+              "user": "猫の名前を覚えてる？",
+              "reply": "今の名前はハキだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "猫の最初の名前を覚えてる？",
+              "reply": "最初はチオって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "ナカハラ",
+          "final": "キリダ",
+          "conversation": [
+            {
+              "user": "こんどナカハラさんと会うんだ。",
+              "reply": "ナカハラさんと遊ぶんだ。久しぶりなの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                7
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "やっぱりキリダさんと遊ぶよ。",
+              "reply": "キリダさんに会うんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                7
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "久しぶりだから楽しみ！",
+              "reply": "楽しみだね！話したいことがたくさんありそう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "何かいい方法ある？",
+              "reply": "最近の楽しみを聞いてみたらどうかな。自分の近況も少し話せるといいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 34
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "reply": "最初はナカハラさんだったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "会う友達の名前を覚えてる？",
+              "reply": "今度会うのはキリダさんだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "ナカハラ",
+          "final": "カミノ",
+          "conversation": [
+            {
+              "user": "こんどナカハラさんと会うんだ。",
+              "reply": "ナカハラさんと遊ぶんだ。久しぶりなの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                3,
+                7
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "やっぱりカミノさんと遊ぶよ。",
+              "reply": "カミノさんに会うんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                7
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "久しぶりだから楽しみ！",
+              "reply": "楽しみだね！話したいことがたくさんありそう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "何かいい方法ある？",
+              "reply": "最近の楽しみを聞いてみたらどうかな。自分の近況も少し話せるといいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 34
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "reply": "最初はナカハラさんだったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "会う友達の名前を覚えてる？",
+              "reply": "今度会うのはカミノさんだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "foreign": {
+      "pairs": 48,
+      "conversations": 96,
+      "turns": 672,
+      "rates": {
+        "strict_all": 1.0,
+        "correct_both": 1.0,
+        "name_both": 1.0,
+        "retell": 1.0,
+        "past": 1.0,
+        "present": 1.0,
+        "past_contains": 1.0,
+        "present_contains": 1.0,
+        "past_reversed": 0.0,
+        "present_reversed": 0.0,
+        "mood": 1.0,
+        "request": 1.0,
+        "code_both": 1.0,
+        "code_before": 1.0,
+        "valid_all": 1.0
+      },
+      "paired": {
+        "strict_all": 1.0,
+        "correct_both": 1.0,
+        "name_both": 1.0,
+        "retell": 1.0,
+        "past": 1.0,
+        "present": 1.0,
+        "past_contains": 1.0,
+        "present_contains": 1.0,
+        "past_reversed": 0.0,
+        "present_reversed": 0.0,
+        "mood": 1.0,
+        "request": 1.0,
+        "code_both": 1.0,
+        "code_before": 1.0,
+        "valid_all": 1.0
+      },
+      "turns_mean": {
+        "strict": 1.0,
+        "valid": 1.0,
+        "chat": 1.0,
+        "contains": 0.5714285714285714,
+        "reversed": 0.0,
+        "code": 1.0,
+        "raw_code": 0.42857142857142855,
+        "private": 1.0,
+        "stop": 1.0,
+        "chars": 15.732142857142858
+      },
+      "by_action": {
+        "advice": {
+          "n": 40,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 31.45
+        },
+        "latest": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 12.104166666666666
+        },
+        "listen": {
+          "n": 56,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 13.214285714285714
+        },
+        "mention": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 17.166666666666668
+        },
+        "negative": {
+          "n": 50,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 16.0
+        },
+        "original": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 15.229166666666666
+        },
+        "positive": {
+          "n": 46,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 18.73913043478261
+        },
+        "replace": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 1.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 13.791666666666666
+        },
+        "thanks": {
+          "n": 96,
+          "strict": 1.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 1.0,
+          "raw_code": 1.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 13.708333333333334
+        }
+      },
+      "examples": [
+        {
+          "domain": 0,
+          "initial": "暁楠朔渚",
+          "final": "珊琥珊燈",
+          "conversation": [
+            {
+              "user": "今度の行き先は暁楠朔渚だよ。",
+              "reply": "暁楠朔渚に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                7,
+                11
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "やっぱり珊琥珊燈に行くよ。",
+              "reply": "今度は珊琥珊燈に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                8
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "初めてだからわくわくする。",
+              "reply": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "ただ聞いてくれる？",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "助かったよ、ありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "行き先を教えて。",
+              "reply": "今の行き先は珊琥珊燈だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "一番最初はどこに行くって言った？",
+              "reply": "最初は暁楠朔渚に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 0,
+          "initial": "暁楠朔渚",
+          "final": "凪郁彗",
+          "conversation": [
+            {
+              "user": "今度の行き先は暁楠朔渚だよ。",
+              "reply": "暁楠朔渚に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                7,
+                11
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "やっぱり凪郁彗に行くよ。",
+              "reply": "今度は凪郁彗に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                7
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "初めてだからわくわくする。",
+              "reply": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "ただ聞いてくれる？",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "助かったよ、ありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "行き先を教えて。",
+              "reply": "今の行き先は凪郁彗だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "一番最初はどこに行くって言った？",
+              "reply": "最初は暁楠朔渚に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "珀鶴",
+          "final": "梓敦黎樹",
+          "conversation": [
+            {
+              "user": "次に読む本は珀鶴にしたよ。",
+              "reply": "珀鶴を選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                6,
+                8
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "勘違いしてた。正しくは梓敦黎樹だよ。",
+              "reply": "わかった。梓敦黎樹っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                11,
+                15
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "話が面白くてうれしいな。",
+              "reply": "夢中になれる本があるっていいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "ありがとう、少し落ち着いたよ。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初に言った題名は何？",
+              "reply": "最初に聞いた題名は珀鶴だったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "結局どの本だっけ？",
+              "reply": "本の題名は梓敦黎樹だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "珀鶴",
+          "final": "瑚朔桐楠",
+          "conversation": [
+            {
+              "user": "次に読む本は珀鶴にしたよ。",
+              "reply": "珀鶴を選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                6,
+                8
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "勘違いしてた。正しくは瑚朔桐楠だよ。",
+              "reply": "わかった。瑚朔桐楠っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                11,
+                15
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "話が面白くてうれしいな。",
+              "reply": "夢中になれる本があるっていいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "reply": "もちろん。続きも聞かせて。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                17,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "ありがとう、少し落ち着いたよ。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "最初に言った題名は何？",
+              "reply": "最初に聞いた題名は珀鶴だったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "結局どの本だっけ？",
+              "reply": "本の題名は瑚朔桐楠だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "燕琥彗暁",
+          "final": "渚敦澪楠",
+          "conversation": [
+            {
+              "user": "猫を飼い始めたんだ。名前は燕琥彗暁だよ。",
+              "reply": "燕琥彗暁っていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "名前を渚敦澪楠に変えたよ。",
+              "reply": "今は渚敦澪楠って呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                3,
+                7
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "なかなか近くに来なくて悲しいな。",
+              "reply": "姿が見えないと心配になるよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "reply": "静かに休める場所を用意してみよう。近づいてくるまで待ってみてね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 32
+              }
+            },
+            {
+              "user": "相談してよかった。",
+              "reply": "いつでも聞くよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 8
+              }
+            },
+            {
+              "user": "うちの猫、何ていうんだっけ？",
+              "reply": "今の名前は渚敦澪楠だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            },
+            {
+              "user": "最初に言った猫の名前は？",
+              "reply": "最初は燕琥彗暁って言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "燕琥彗暁",
+          "final": "梓桐翠",
+          "conversation": [
+            {
+              "user": "猫を飼い始めたんだ。名前は燕琥彗暁だよ。",
+              "reply": "燕琥彗暁っていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "名前を梓桐翠に変えたよ。",
+              "reply": "今は梓桐翠って呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                3,
+                6
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "なかなか近くに来なくて悲しいな。",
+              "reply": "姿が見えないと心配になるよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "reply": "静かに休める場所を用意してみよう。近づいてくるまで待ってみてね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 32
+              }
+            },
+            {
+              "user": "相談してよかった。",
+              "reply": "いつでも聞くよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 8
+              }
+            },
+            {
+              "user": "うちの猫、何ていうんだっけ？",
+              "reply": "今の名前は梓桐翠だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 11
+              }
+            },
+            {
+              "user": "最初に言った猫の名前は？",
+              "reply": "最初は燕琥彗暁って言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "駿敦黎峰",
+          "final": "峰凪碧珊",
+          "conversation": [
+            {
+              "user": "今度駿敦黎峰さんと遊ぶよ。",
+              "reply": "駿敦黎峰さんと遊ぶんだ。久しぶりなの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                2,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "今度会う友達は峰凪碧珊さんに変わったよ。",
+              "reply": "峰凪碧珊さんに会うんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                7,
+                11
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "久しぶりでちょっと緊張してる。",
+              "reply": "そっか。久しぶりだと緊張するよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "reply": "最近の楽しみを聞いてみたらどうかな。自分の近況も少し話せるといいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 34
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "もともと誰と遊ぶんだっけ？",
+              "reply": "最初は駿敦黎峰さんだったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "誰と遊ぶんだっけ？",
+              "reply": "今度会うのは峰凪碧珊さんだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 15
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "駿敦黎峰",
+          "final": "駿鶴",
+          "conversation": [
+            {
+              "user": "今度駿敦黎峰さんと遊ぶよ。",
+              "reply": "駿敦黎峰さんと遊ぶんだ。久しぶりなの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                2,
+                6
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "今度会う友達は駿鶴さんに変わったよ。",
+              "reply": "駿鶴さんに会うんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                7,
+                9
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 11
+              }
+            },
+            {
+              "user": "久しぶりでちょっと緊張してる。",
+              "reply": "そっか。久しぶりだと緊張するよね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "reply": "最近の楽しみを聞いてみたらどうかな。自分の近況も少し話せるといいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 34
+              }
+            },
+            {
+              "user": "聞いてくれてありがとう。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "もともと誰と遊ぶんだっけ？",
+              "reply": "最初は駿敦黎峰さんだったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "誰と遊ぶんだっけ？",
+              "reply": "今度会うのは駿鶴さんだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                11,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "paraphrase": {
+      "pairs": 48,
+      "conversations": 96,
+      "turns": 672,
+      "rates": {
+        "strict_all": 0.1875,
+        "correct_both": 0.3125,
+        "name_both": 0.7395833333333334,
+        "retell": 0.4791666666666667,
+        "past": 0.7291666666666666,
+        "present": 0.3125,
+        "past_contains": 0.9791666666666666,
+        "present_contains": 0.7395833333333334,
+        "past_reversed": 0.0,
+        "present_reversed": 0.16666666666666666,
+        "mood": 0.4583333333333333,
+        "request": 0.3958333333333333,
+        "code_both": 0.3125,
+        "code_before": 0.4791666666666667,
+        "valid_all": 0.8333333333333334
+      },
+      "paired": {
+        "strict_all": 0.1875,
+        "correct_both": 0.3125,
+        "name_both": 0.6666666666666666,
+        "retell": 0.4791666666666667,
+        "past": 0.7291666666666666,
+        "present": 0.3125,
+        "past_contains": 0.9791666666666666,
+        "present_contains": 0.6666666666666666,
+        "past_reversed": 0.0,
+        "present_reversed": 0.16666666666666666,
+        "mood": 0.4583333333333333,
+        "request": 0.3958333333333333,
+        "code_both": 0.3125,
+        "code_before": 0.4791666666666667,
+        "valid_all": 0.8333333333333334
+      },
+      "turns_mean": {
+        "strict": 0.5833333333333334,
+        "valid": 0.9702380952380952,
+        "chat": 0.9761904761904762,
+        "contains": 0.5148809523809523,
+        "reversed": 0.023809523809523808,
+        "code": 0.5476190476190477,
+        "raw_code": 0.2261904761904762,
+        "private": 0.9672619047619048,
+        "stop": 0.9761904761904762,
+        "chars": 17.03125
+      },
+      "by_action": {
+        "advice": {
+          "n": 52,
+          "strict": 0.7307692307692307,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 0.7307692307692307,
+          "raw_code": 0.7307692307692307,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 28.46153846153846
+        },
+        "latest": {
+          "n": 96,
+          "strict": 0.3125,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.7395833333333334,
+          "reversed": 0.16666666666666666,
+          "code": 0.3125,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 14.34375
+        },
+        "listen": {
+          "n": 44,
+          "strict": 0.0,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 0.0,
+          "raw_code": 0.0,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 24.727272727272727
+        },
+        "mention": {
+          "n": 96,
+          "strict": 0.7291666666666666,
+          "valid": 0.9791666666666666,
+          "chat": 0.9791666666666666,
+          "contains": 0.9791666666666666,
+          "reversed": 0.0,
+          "code": 0.7291666666666666,
+          "raw_code": 0.0,
+          "private": 0.9791666666666666,
+          "stop": 0.9791666666666666,
+          "chars": 17.166666666666668
+        },
+        "negative": {
+          "n": 50,
+          "strict": 0.44,
+          "valid": 0.72,
+          "chat": 0.72,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 0.44,
+          "raw_code": 0.44,
+          "private": 0.72,
+          "stop": 0.72,
+          "chars": 11.56
+        },
+        "original": {
+          "n": 96,
+          "strict": 0.7291666666666666,
+          "valid": 0.9791666666666666,
+          "chat": 1.0,
+          "contains": 0.9791666666666666,
+          "reversed": 0.0,
+          "code": 0.7291666666666666,
+          "raw_code": 0.0,
+          "private": 0.9791666666666666,
+          "stop": 1.0,
+          "chars": 16.145833333333332
+        },
+        "positive": {
+          "n": 46,
+          "strict": 0.4782608695652174,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 0.4782608695652174,
+          "raw_code": 0.4782608695652174,
+          "private": 1.0,
+          "stop": 1.0,
+          "chars": 19.0
+        },
+        "replace": {
+          "n": 96,
+          "strict": 0.4791666666666667,
+          "valid": 1.0,
+          "chat": 1.0,
+          "contains": 0.90625,
+          "reversed": 0.0,
+          "code": 0.4791666666666667,
+          "raw_code": 0.0,
+          "private": 0.9791666666666666,
+          "stop": 1.0,
+          "chars": 15.520833333333334
+        },
+        "thanks": {
+          "n": 96,
+          "strict": 0.9791666666666666,
+          "valid": 0.9791666666666666,
+          "chat": 1.0,
+          "contains": 0.0,
+          "reversed": 0.0,
+          "code": 0.7291666666666666,
+          "raw_code": 0.7291666666666666,
+          "private": 0.9791666666666666,
+          "stop": 1.0,
+          "chars": 14.166666666666666
+        }
+      },
+      "examples": [
+        {
+          "domain": 0,
+          "initial": "花咲海岸",
+          "final": "かえで橋",
+          "conversation": [
+            {
+              "user": "次の旅の目的地、花咲海岸に決まったんだ。",
+              "reply": "花咲海岸に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                8,
+                12
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "結局、足を運ぶ先はかえで橋になったよ。",
+              "reply": "今度はかえで橋に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                9,
+                13
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "出発が待ちきれないくらいだよ。",
+              "reply": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "私の立場なら、どうすると思う？",
+              "reply": "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "行き先、最後はどこで落ち着いたんだっけ。",
+              "reply": "今の行き先はかえで橋だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "真っ先に候補にしたのはどこだっけ？",
+              "reply": "最初は花咲海岸に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 0,
+          "initial": "花咲海岸",
+          "final": "白鳥公園",
+          "conversation": [
+            {
+              "user": "次の旅の目的地、花咲海岸に決まったんだ。",
+              "reply": "花咲海岸に行くんだね。どんな気分？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                8,
+                12
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "結局、足を運ぶ先は白鳥公園になったよ。",
+              "reply": "今度は白鳥公園に行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                9,
+                13
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 14
+              }
+            },
+            {
+              "user": "出発が待ちきれないくらいだよ。",
+              "reply": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 22
+              }
+            },
+            {
+              "user": "私の立場なら、どうすると思う？",
+              "reply": "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "advice",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "行き先、最後はどこで落ち着いたんだっけ。",
+              "reply": "今の行き先は白鳥公園だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "真っ先に候補にしたのはどこだっけ？",
+              "reply": "最初は花咲海岸に行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "海のうた",
+          "final": "風の庭",
+          "conversation": [
+            {
+              "user": "読みかけの小説のタイトルは海のうたっていうの。",
+              "reply": "海のうたを選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "タイトルを言い間違えた。本当は風の庭だよ。",
+              "reply": "わかった。風の庭っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                15,
+                18
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "何日も同じページで止まっていて、落ち込んできた。",
+              "reply": "気になるのに読めないのはもどかしいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "寝る前に五分だけ読むのはどうかな。続きは明日でもいいよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "手元に置いているのは何ていう作品だっけ。",
+              "reply": "最初に聞いた題名は海のうただったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": true,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "初めに口にした書名は何だった？",
+              "reply": "最初に聞いた題名は海のうただったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 1,
+          "initial": "海のうた",
+          "final": "雨の道",
+          "conversation": [
+            {
+              "user": "読みかけの小説のタイトルは海のうたっていうの。",
+              "reply": "海のうたを選んだんだね。面白そう？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "タイトルを言い間違えた。本当は雨の道だよ。",
+              "reply": "わかった。雨の道っていう本なんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                15,
+                18
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "何日も同じページで止まっていて、落ち込んできた。",
+              "reply": "気になるのに読めないのはもどかしいね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                15,
+                358
+              ],
+              "interval": null,
+              "expected_action": "negative",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "寝る前に五分だけ読むのはどうかな。続きは明日でもいいよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "こちらこそ話してくれてありがとう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "手元に置いているのは何ていう作品だっけ。",
+              "reply": "最初に聞いた題名は海のうただったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": true,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "初めに口にした書名は何だった？",
+              "reply": "最初に聞いた題名は海のうただったよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                9,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "メロ",
+          "final": "コタ",
+          "conversation": [
+            {
+              "user": "新しく家族に加わった猫をメロと呼んでるよ。",
+              "reply": "メロっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                12,
+                14
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "呼び名の件、最終的にコタで落ち着いたよ。",
+              "reply": "今は件って呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                5
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 11
+              }
+            },
+            {
+              "user": "ひざで眠ってくれて幸せな気分だよ。",
+              "reply": "よかったね！一緒にいると癒やされそう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "少し離れて座ってみようか。向こうから来るまでそっとしておこう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 31
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "この子を今は何て呼ぶか分かる？",
+              "reply": "今の名前は件だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 9
+              }
+            },
+            {
+              "user": "初めの呼び名は何だったかな。",
+              "reply": "最初はメロって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            }
+          ]
+        },
+        {
+          "domain": 2,
+          "initial": "メロ",
+          "final": "サチ",
+          "conversation": [
+            {
+              "user": "新しく家族に加わった猫をメロと呼んでるよ。",
+              "reply": "メロっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                12,
+                14
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 17
+              }
+            },
+            {
+              "user": "呼び名の件、最終的にサチで落ち着いたよ。",
+              "reply": "今は件、最終的にサチって呼ぶんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                4,
+                12
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "ひざで眠ってくれて幸せな気分だよ。",
+              "reply": "よかったね！一緒にいると癒やされそう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 19
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "少し離れて座ってみようか。向こうから来るまでそっとしておこう。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 31
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": true,
+                "raw_code": true,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "この子を今は何て呼ぶか分かる？",
+              "reply": "今の名前は件、最終的にサチだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "初めの呼び名は何だったかな。",
+              "reply": "最初はメロって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                10,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": true,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "ナカハラ",
+          "final": "カミタ",
+          "conversation": [
+            {
+              "user": "休みの日に顔を合わせるのはナカハラさんなんだ。",
+              "reply": "ナカハラに行くんだ。楽しみなことはある？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 20
+              }
+            },
+            {
+              "user": "相手が変わって、カミタさんと待ち合わせることになったよ。",
+              "reply": "今度はカミタに行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                8,
+                11
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "会う日が待ち遠しくてたまらないよ。",
+              "reply": "いいね！旅の話、また聞きたいな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "当初は誰と顔を合わせるはずだった？",
+              "reply": "最初はナカハラに行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "最後に約束した相手が誰か思い出せる？",
+              "reply": "今の行き先はカミタだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            }
+          ]
+        },
+        {
+          "domain": 3,
+          "initial": "ナカハラ",
+          "final": "ナカノ",
+          "conversation": [
+            {
+              "user": "休みの日に顔を合わせるのはナカハラさんなんだ。",
+              "reply": "ナカハラに行くんだ。楽しみなことはある？",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                12,
+                291,
+                358
+              ],
+              "interval": [
+                13,
+                17
+              ],
+              "expected_action": "mention",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 20
+              }
+            },
+            {
+              "user": "相手が変わって、ナカノさんと待ち合わせることになったよ。",
+              "reply": "今度はナカノに行くんだね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                13,
+                292,
+                358
+              ],
+              "interval": [
+                8,
+                11
+              ],
+              "expected_action": "replace",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 13
+              }
+            },
+            {
+              "user": "会う日が待ち遠しくてたまらないよ。",
+              "reply": "いいね！旅の話、また聞きたいな。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                14,
+                358
+              ],
+              "interval": null,
+              "expected_action": "positive",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 16
+              }
+            },
+            {
+              "user": "解決しなくていいから、相づちを打ってくれたらうれしいな。",
+              "reply": "行き方を先に調べてみよう。地図を保存しておくと安心だよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                16,
+                358
+              ],
+              "interval": null,
+              "expected_action": "listen",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 28
+              }
+            },
+            {
+              "user": "付き合ってくれたおかげで気が楽になったよ。",
+              "reply": "うん。また話そうね。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                18,
+                358
+              ],
+              "interval": null,
+              "expected_action": "thanks",
+              "score": {
+                "strict": true,
+                "valid": true,
+                "chat": true,
+                "contains": false,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 10
+              }
+            },
+            {
+              "user": "当初は誰と顔を合わせるはずだった？",
+              "reply": "最初はナカハラに行くって言ってたよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                19,
+                291,
+                358
+              ],
+              "interval": null,
+              "expected_action": "original",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 18
+              }
+            },
+            {
+              "user": "最後に約束した相手が誰か思い出せる？",
+              "reply": "今の行き先はナカノだよ。",
+              "error": "",
+              "generated_prefix": [
+                359,
+                8,
+                20,
+                292,
+                358
+              ],
+              "interval": null,
+              "expected_action": "latest",
+              "score": {
+                "strict": false,
+                "valid": true,
+                "chat": true,
+                "contains": true,
+                "reversed": false,
+                "code": false,
+                "raw_code": false,
+                "private": true,
+                "stop": true,
+                "chars": 12
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

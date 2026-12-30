@@ -1,0 +1,831 @@
+{
+  "cfg": {
+    "kind": "soft",
+    "grammar": "ASRV-ASRV",
+    "size": "full",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "params": {
+    "learned": 970165,
+    "frozen": 3199,
+    "buffers": 16,
+    "total": 973380
+  },
+  "disabled": [],
+  "eval_seed": 97133,
+  "split": "test",
+  "tests": {
+    "common": {
+      "n": 256,
+      "em": 0.94921875,
+      "first": 0.94921875,
+      "nats_per_clause": 0.1675611219622872,
+      "nats_per_reply": 0.17279740702360868,
+      "free_em": 0.94921875,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 0.99609375,
+      "clause": 0.9507575757575758,
+      "act": 0.9848484848484849,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.9344262295081968,
+      "n_values": 183,
+      "asserted_in_unknown": 0,
+      "n_unknown": 73,
+      "actions": {
+        "MAYACK": [
+          10,
+          10
+        ],
+        "CHANGE": [
+          9,
+          10
+        ],
+        "ACCEPT": [
+          23,
+          24
+        ],
+        "ALREADY": [
+          10,
+          10
+        ],
+        "UNKNOWN": [
+          68,
+          68
+        ],
+        "HEARD": [
+          18,
+          18
+        ],
+        "VALUE": [
+          41,
+          41
+        ],
+        "WAS": [
+          13,
+          22
+        ],
+        "YES": [
+          17,
+          18
+        ],
+        "BLANKED": [
+          5,
+          5
+        ],
+        "FIX": [
+          13,
+          14
+        ],
+        "DROP": [
+          8,
+          8
+        ],
+        "REMIND": [
+          8,
+          8
+        ]
+      }
+    },
+    "multi": {
+      "n": 256,
+      "em": 0.89453125,
+      "first": 0.96484375,
+      "nats_per_clause": 0.13022771601875624,
+      "nats_per_reply": 0.3906831480562687,
+      "free_em": 0.89453125,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.96484375,
+      "act": 0.99609375,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.95,
+      "n_values": 520,
+      "asserted_in_unknown": 0,
+      "n_unknown": 216,
+      "actions": {
+        "MAYACK": [
+          13,
+          14
+        ],
+        "VALUE": [
+          49,
+          53
+        ],
+        "HEARD": [
+          15,
+          16
+        ],
+        "YES": [
+          24,
+          26
+        ],
+        "CHANGE": [
+          6,
+          6
+        ],
+        "DROP": [
+          14,
+          14
+        ],
+        "WAS": [
+          13,
+          23
+        ],
+        "ALREADY": [
+          10,
+          10
+        ],
+        "UNKNOWN": [
+          53,
+          56
+        ],
+        "FIX": [
+          21,
+          24
+        ],
+        "BLANKED": [
+          11,
+          14
+        ]
+      }
+    },
+    "cross": {
+      "n": 256,
+      "em": 0.953125,
+      "first": 0.953125,
+      "nats_per_clause": 0.15142093799007472,
+      "nats_per_reply": 0.15851879445835948,
+      "free_em": 0.953125,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 0.99609375,
+      "clause": 0.9552238805970149,
+      "act": 0.996268656716418,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.9393939393939394,
+      "n_values": 198,
+      "asserted_in_unknown": 0,
+      "n_unknown": 63,
+      "actions": {
+        "REMIND": [
+          12,
+          12
+        ],
+        "CHANGE": [
+          6,
+          6
+        ],
+        "HEARD": [
+          14,
+          14
+        ],
+        "FIX": [
+          27,
+          27
+        ],
+        "VALUE": [
+          49,
+          49
+        ],
+        "YES": [
+          20,
+          20
+        ],
+        "WAS": [
+          13,
+          24
+        ],
+        "UNKNOWN": [
+          46,
+          46
+        ],
+        "BLANKED": [
+          17,
+          17
+        ],
+        "DROP": [
+          7,
+          7
+        ],
+        "ALREADY": [
+          14,
+          14
+        ],
+        "ACCEPT": [
+          12,
+          13
+        ],
+        "MAYACK": [
+          7,
+          7
+        ]
+      }
+    },
+    "quote": {
+      "n": 256,
+      "em": 0.96484375,
+      "first": 0.96484375,
+      "nats_per_clause": 0.13556517949744837,
+      "nats_per_reply": 0.14191979728639126,
+      "free_em": 0.96484375,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.9664179104477612,
+      "act": 1.0,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.9508196721311475,
+      "n_values": 183,
+      "asserted_in_unknown": 0,
+      "n_unknown": 77,
+      "actions": {
+        "UNKNOWN": [
+          57,
+          57
+        ],
+        "MAYACK": [
+          11,
+          11
+        ],
+        "FIX": [
+          21,
+          21
+        ],
+        "VALUE": [
+          42,
+          42
+        ],
+        "ACCEPT": [
+          10,
+          10
+        ],
+        "HEARD": [
+          25,
+          25
+        ],
+        "BLANKED": [
+          20,
+          20
+        ],
+        "WAS": [
+          12,
+          21
+        ],
+        "DROP": [
+          8,
+          8
+        ],
+        "ALREADY": [
+          10,
+          10
+        ],
+        "YES": [
+          11,
+          11
+        ],
+        "REMIND": [
+          12,
+          12
+        ],
+        "CHANGE": [
+          8,
+          8
+        ]
+      }
+    },
+    "novel": {
+      "n": 256,
+      "em": 0.953125,
+      "first": 0.953125,
+      "nats_per_clause": 0.1626500905925081,
+      "nats_per_reply": 0.16646220209077,
+      "free_em": 0.953125,
+      "valid": 0.99609375,
+      "grounded": 0.99609375,
+      "stop": 0.99609375,
+      "length": 0.9921875,
+      "clause": 0.9541984732824428,
+      "act": 0.9809160305343512,
+      "subject": 0.9923664122137404,
+      "relation": 0.9961832061068703,
+      "value_acc": 0.9479166666666666,
+      "n_values": 192,
+      "asserted_in_unknown": 0,
+      "n_unknown": 60,
+      "actions": {
+        "CHANGE": [
+          7,
+          7
+        ],
+        "ALREADY": [
+          12,
+          12
+        ],
+        "ACCEPT": [
+          29,
+          31
+        ],
+        "VALUE": [
+          48,
+          48
+        ],
+        "BLANKED": [
+          18,
+          18
+        ],
+        "HEARD": [
+          11,
+          11
+        ],
+        "YES": [
+          26,
+          27
+        ],
+        "UNKNOWN": [
+          40,
+          42
+        ],
+        "DROP": [
+          10,
+          10
+        ],
+        "WAS": [
+          15,
+          21
+        ],
+        "FIX": [
+          14,
+          15
+        ],
+        "MAYACK": [
+          8,
+          8
+        ],
+        "REMIND": [
+          6,
+          6
+        ]
+      }
+    },
+    "ellipsis": {
+      "n": 256,
+      "em": 0.98828125,
+      "first": 0.98828125,
+      "nats_per_clause": 0.10151351848617196,
+      "nats_per_reply": 0.10151351848617196,
+      "free_em": 0.98828125,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.98828125,
+      "act": 0.9921875,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.9836065573770492,
+      "n_values": 122,
+      "asserted_in_unknown": 0,
+      "n_unknown": 134,
+      "actions": {
+        "VALUE": [
+          120,
+          122
+        ],
+        "UNKNOWN": [
+          108,
+          109
+        ],
+        "BLANKED": [
+          25,
+          25
+        ]
+      }
+    },
+    "offer": {
+      "n": 256,
+      "em": 0.9921875,
+      "first": 0.9921875,
+      "nats_per_clause": 0.07079390575975093,
+      "nats_per_reply": 0.0959589269477874,
+      "free_em": 0.9921875,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 0.9921875,
+      "clause": 0.9942363112391931,
+      "act": 0.9942363112391931,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.9942363112391931,
+      "n_values": 347,
+      "asserted_in_unknown": 0,
+      "n_unknown": 0,
+      "actions": {
+        "REMIND": [
+          91,
+          91
+        ],
+        "ACCEPT": [
+          163,
+          165
+        ]
+      }
+    },
+    "long_context": {
+      "n": 256,
+      "em": 0.90625,
+      "first": 0.90625,
+      "nats_per_clause": 0.4342087421777113,
+      "nats_per_reply": 0.4494738932698965,
+      "free_em": 0.90625,
+      "valid": 0.9921875,
+      "grounded": 0.9921875,
+      "stop": 1.0,
+      "length": 0.984375,
+      "clause": 0.909433962264151,
+      "act": 0.9547169811320755,
+      "subject": 0.9924528301886792,
+      "relation": 0.9924528301886792,
+      "value_acc": 0.8839779005524862,
+      "n_values": 181,
+      "asserted_in_unknown": 0,
+      "n_unknown": 74,
+      "actions": {
+        "FIX": [
+          15,
+          20
+        ],
+        "HEARD": [
+          13,
+          13
+        ],
+        "UNKNOWN": [
+          59,
+          59
+        ],
+        "REMIND": [
+          9,
+          9
+        ],
+        "ALREADY": [
+          3,
+          3
+        ],
+        "ACCEPT": [
+          19,
+          21
+        ],
+        "WAS": [
+          9,
+          20
+        ],
+        "VALUE": [
+          49,
+          51
+        ],
+        "DROP": [
+          10,
+          10
+        ],
+        "CHANGE": [
+          11,
+          12
+        ],
+        "YES": [
+          11,
+          12
+        ],
+        "MAYACK": [
+          11,
+          11
+        ],
+        "BLANKED": [
+          13,
+          15
+        ]
+      }
+    },
+    "list8": {
+      "n": 256,
+      "em": 0.60546875,
+      "first": 0.96484375,
+      "nats_per_clause": 0.2235251571983099,
+      "nats_per_reply": 1.7882012575864792,
+      "free_em": 0.60546875,
+      "valid": 0.88671875,
+      "grounded": 0.88671875,
+      "stop": 1.0,
+      "length": 0.88671875,
+      "clause": 0.84619140625,
+      "act": 0.8818359375,
+      "subject": 0.88671875,
+      "relation": 0.88671875,
+      "value_acc": 0.8370044052863436,
+      "n_values": 1362,
+      "asserted_in_unknown": 1,
+      "n_unknown": 614,
+      "actions": {
+        "VALUE": [
+          37,
+          55
+        ],
+        "CHANGE": [
+          12,
+          16
+        ],
+        "UNKNOWN": [
+          31,
+          59
+        ],
+        "DROP": [
+          8,
+          12
+        ],
+        "YES": [
+          8,
+          14
+        ],
+        "FIX": [
+          9,
+          21
+        ],
+        "ALREADY": [
+          8,
+          11
+        ],
+        "WAS": [
+          12,
+          23
+        ],
+        "BLANKED": [
+          11,
+          17
+        ],
+        "MAYACK": [
+          8,
+          12
+        ],
+        "HEARD": [
+          11,
+          16
+        ]
+      }
+    },
+    "list16": {
+      "n": 256,
+      "em": 0.30078125,
+      "first": 0.9609375,
+      "nats_per_clause": 0.3840479999780655,
+      "nats_per_reply": 6.144767999649048,
+      "free_em": 0.30078125,
+      "valid": 0.61328125,
+      "grounded": 0.61328125,
+      "stop": 1.0,
+      "length": 0.61328125,
+      "clause": 0.583984375,
+      "act": 0.60986328125,
+      "subject": 0.61328125,
+      "relation": 0.61328125,
+      "value_acc": 0.5712198685171658,
+      "n_values": 2738,
+      "asserted_in_unknown": 5,
+      "n_unknown": 1168,
+      "actions": {
+        "WAS": [
+          7,
+          25
+        ],
+        "DROP": [
+          6,
+          18
+        ],
+        "CHANGE": [
+          6,
+          14
+        ],
+        "UNKNOWN": [
+          21,
+          70
+        ],
+        "VALUE": [
+          18,
+          47
+        ],
+        "FIX": [
+          6,
+          21
+        ],
+        "YES": [
+          3,
+          16
+        ],
+        "MAYACK": [
+          1,
+          7
+        ],
+        "HEARD": [
+          6,
+          18
+        ],
+        "BLANKED": [
+          1,
+          9
+        ],
+        "ALREADY": [
+          2,
+          11
+        ]
+      }
+    },
+    "list_cross": {
+      "n": 256,
+      "em": 0.60546875,
+      "first": 0.94140625,
+      "nats_per_clause": 0.22780710086226463,
+      "nats_per_reply": 1.822456806898117,
+      "free_em": 0.60546875,
+      "valid": 0.90234375,
+      "grounded": 0.90234375,
+      "stop": 1.0,
+      "length": 0.90234375,
+      "clause": 0.8583984375,
+      "act": 0.89697265625,
+      "subject": 0.90234375,
+      "relation": 0.90234375,
+      "value_acc": 0.8338171262699564,
+      "n_values": 1378,
+      "asserted_in_unknown": 1,
+      "n_unknown": 592,
+      "actions": {
+        "UNKNOWN": [
+          37,
+          60
+        ],
+        "VALUE": [
+          23,
+          39
+        ],
+        "BLANKED": [
+          14,
+          20
+        ],
+        "DROP": [
+          6,
+          12
+        ],
+        "CHANGE": [
+          14,
+          20
+        ],
+        "YES": [
+          9,
+          15
+        ],
+        "FIX": [
+          14,
+          23
+        ],
+        "WAS": [
+          14,
+          28
+        ],
+        "ALREADY": [
+          10,
+          12
+        ],
+        "MAYACK": [
+          4,
+          9
+        ],
+        "HEARD": [
+          10,
+          18
+        ]
+      }
+    },
+    "now": {
+      "n": 512,
+      "em": 0.986328125,
+      "first": 0.986328125,
+      "nats_per_clause": 0.5177226848900318,
+      "nats_per_reply": 0.5177226848900318,
+      "free_em": 0.986328125,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.986328125,
+      "act": 1.0,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.986328125,
+      "n_values": 512,
+      "asserted_in_unknown": 0,
+      "n_unknown": 0,
+      "actions": {
+        "VALUE": [
+          505,
+          512
+        ]
+      },
+      "both": 0.98046875,
+      "changed": 0.9921875
+    },
+    "first": {
+      "n": 512,
+      "em": 0.021484375,
+      "first": 0.021484375,
+      "nats_per_clause": 0.9914887174963951,
+      "nats_per_reply": 0.9914887174963951,
+      "free_em": 0.021484375,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.021484375,
+      "act": 1.0,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.021484375,
+      "n_values": 512,
+      "asserted_in_unknown": 0,
+      "n_unknown": 0,
+      "actions": {
+        "WAS": [
+          11,
+          512
+        ]
+      },
+      "both": 0.01953125,
+      "changed": 0.0234375
+    },
+    "inert": {
+      "n": 512,
+      "em": 0.98828125,
+      "first": 0.98828125,
+      "nats_per_clause": 0.5003656055778265,
+      "nats_per_reply": 0.5003656055778265,
+      "free_em": 0.98828125,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.98828125,
+      "act": 1.0,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.98828125,
+      "n_values": 512,
+      "asserted_in_unknown": 0,
+      "n_unknown": 0,
+      "actions": {
+        "VALUE": [
+          506,
+          512
+        ]
+      },
+      "both": 0.98828125,
+      "changed": 0
+    },
+    "distant": {
+      "n": 512,
+      "em": 0.625,
+      "first": 0.625,
+      "nats_per_clause": 0.830659132450819,
+      "nats_per_reply": 0.830659132450819,
+      "free_em": 0.625,
+      "valid": 1.0,
+      "grounded": 1.0,
+      "stop": 1.0,
+      "length": 1.0,
+      "clause": 0.625,
+      "act": 0.998046875,
+      "subject": 1.0,
+      "relation": 1.0,
+      "value_acc": 0.625,
+      "n_values": 512,
+      "asserted_in_unknown": 0,
+      "n_unknown": 0,
+      "actions": {
+        "VALUE": [
+          320,
+          512
+        ]
+      },
+      "both": 0.484375,
+      "changed": 0.76953125
+    }
+  }
+}

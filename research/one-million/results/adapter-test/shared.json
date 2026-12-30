@@ -1,0 +1,6325 @@
+{
+  "file": "shared.pt",
+  "base": "shared.pt",
+  "seed": 838259,
+  "params": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 3450,
+    "total": 999865
+  },
+  "panels": {
+    "written": {
+      "metrics": {
+        "branch": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.32142857142857145,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.25,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.25,
+            "MAY": 0.3333333333333333,
+            "ASK": 0.3333333333333333,
+            "CHECK": 0.25,
+            "FIRST": 0.5
+          }
+        },
+        "decoded": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.9166666666666666,
+          "all": 6,
+          "session": 0.5,
+          "first_error_free": [
+            0.9166666666666666,
+            0.9166666666666666,
+            0.9166666666666666,
+            0.8333333333333334,
+            0.6666666666666666,
+            0.6666666666666666,
+            0.5
+          ],
+          "steps": {
+            "SET": 0.9166666666666666,
+            "MAY": 1.0,
+            "ASK": 0.9166666666666666,
+            "CHECK": 0.8333333333333334,
+            "FIRST": 0.9166666666666666
+          }
+        },
+        "input": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.19047619047619047,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.125,
+            "MAY": 0.16666666666666666,
+            "ASK": 0.20833333333333334,
+            "CHECK": 0.16666666666666666,
+            "FIRST": 0.3333333333333333
+          }
+        },
+        "decision": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.09523809523809523,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.041666666666666664,
+            "MAY": 0.16666666666666666,
+            "ASK": 0.08333333333333333,
+            "CHECK": 0.08333333333333333,
+            "FIRST": 0.16666666666666666
+          }
+        },
+        "atoms": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.14285714285714285,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.041666666666666664,
+            "MAY": 0.16666666666666666,
+            "ASK": 0.125,
+            "CHECK": 0.16666666666666666,
+            "FIRST": 0.3333333333333333
+          }
+        },
+        "surface": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.09523809523809523,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.041666666666666664,
+            "MAY": 0.16666666666666666,
+            "ASK": 0.08333333333333333,
+            "CHECK": 0.08333333333333333,
+            "FIRST": 0.16666666666666666
+          }
+        },
+        "strict": {
+          "n": 12,
+          "turns": 7,
+          "rate": 0.09523809523809523,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "SET": 0.041666666666666664,
+            "MAY": 0.16666666666666666,
+            "ASK": 0.08333333333333333,
+            "CHECK": 0.08333333333333333,
+            "FIRST": 0.16666666666666666
+          }
+        },
+        "voice_given_gold": {
+          "n": 12,
+          "turns": 7,
+          "rate": 1.0,
+          "all": 12,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "SET": 1.0,
+            "MAY": 1.0,
+            "ASK": 1.0,
+            "CHECK": 1.0,
+            "FIRST": 1.0
+          }
+        }
+      },
+      "examples": [
+        [
+          {
+            "session": 0,
+            "step": "SET",
+            "user": "桜がそろそろ見頃だから、花見は来週の土曜に決めちゃおう。",
+            "truth": [
+              [
+                "HEARD",
+                "花見",
+                "日程",
+                "来週の土曜"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "surface/no end or empty turn",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "MAY",
+            "user": "日曜日も一応候補に残しておきたいな、花見の件。",
+            "truth": [
+              [
+                "MAYACK",
+                "花見",
+                "日程",
+                "日曜日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "ASK",
+            "user": "で、花見の日っていつにしたんだっけ。",
+            "truth": [
+              [
+                "VALUE",
+                "花見",
+                "日程",
+                "来週の土曜"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "花見の日っていつにして、いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "SET",
+            "user": "都合がついたよ。花見を日曜日に変更します。",
+            "truth": [
+              [
+                "CHANGE",
+                "花見",
+                "日程",
+                "日曜日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "花見の日っていつにして、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "CHECK",
+            "user": "あれ、花見って来週の土曜じゃなかったっけ？",
+            "truth": [
+              [
+                "FIX",
+                "花見",
+                "日程",
+                "日曜日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "花見の日っていつにしています。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "FIRST",
+            "user": "花見、初めに日程を決めたときのことを教えて。",
+            "truth": [
+              [
+                "WAS",
+                "花見",
+                "日程",
+                "来週の土曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "UNKNOWN",
+                "花見",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "FIRST",
+                "花見",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "text": "花見の日程はまだ聞いてないよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "ASK",
+            "user": "改めて、花見がいつになったか教えてくれる？",
+            "truth": [
+              [
+                "VALUE",
+                "花見",
+                "日程",
+                "日曜日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "花見の日程はまだ聞いたしましてもあります。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 1,
+            "step": "SET",
+            "user": "映画を見に行く日は南口で落ち合おうよ。",
+            "truth": [
+              [
+                "HEARD",
+                "映画",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、行こう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "SET",
+            "user": "映画の待ち合わせ、九時半にしといたからね。",
+            "truth": [
+              [
+                "HEARD",
+                "映画",
+                "集合時間",
+                "九時半"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "九時半、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "ASK",
+            "user": "映画に行くときさ、何時に集まればいい？",
+            "truth": [
+              [
+                "VALUE",
+                "映画",
+                "集合時間",
+                "九時半"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "映画鑑賞はどうかな。自分のペースできた。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "OFFER",
+            "user": "映画の集合場所さ、改札前にしとくのはどうだろう。",
+            "truth": [
+              [
+                "REMIND",
+                "映画",
+                "集合場所",
+                "南口"
+              ],
+              [
+                "MAYACK",
+                "映画",
+                "集合場所",
+                "改札前"
+              ]
+            ],
+            "predicted": [
+              [
+                "ACCEPT",
+                "映画",
+                "集合場所",
+                "改札前"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "映画",
+                "集合場所",
+                "改札前"
+              ]
+            ],
+            "text": "映画の集合場所、改札前でいいと思うよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "CHECK",
+            "user": "映画のとき南口で会うんだったよね？",
+            "truth": [
+              [
+                "YES",
+                "映画",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "きさ、きさ、きさ、きさ、きさが心地よく。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "CLEAR",
+            "user": "映画の集合時間については、前に決めたのをいったん撤回します。",
+            "truth": [
+              [
+                "DROP",
+                "映画",
+                "集合時間",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "そうなんだ、きさが心地よく。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 1,
+            "step": "ASK",
+            "user": "映画の集合時間、まだ決まってた？",
+            "truth": [
+              [
+                "BLANKED",
+                "映画",
+                "集合時間",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "映画",
+                "集合時間",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "映画",
+                "集合時間",
+                "<none>"
+              ]
+            ],
+            "text": "映画の集合時間はいったん保留だね。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 2,
+            "step": "SET",
+            "user": "読書会には筆記用具が要ります。持ち物にしてね。",
+            "truth": [
+              [
+                "HEARD",
+                "読書会",
+                "持ち物",
+                "筆記用具"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "読書会",
+                "日程",
+                "筆記用具"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "読書会",
+                "日程",
+                "筆記用具"
+              ]
+            ],
+            "text": "読書会の日程は筆記用具だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "SET",
+            "user": "読書会の当日は図書館の前に集まることになりました。",
+            "truth": [
+              [
+                "HEARD",
+                "読書会",
+                "集合場所",
+                "図書館の前"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "そうなんですね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "ASK",
+            "user": "ところで、それに何持ってくんだっけ。",
+            "truth": [
+              [
+                "VALUE",
+                "読書会",
+                "持ち物",
+                "筆記用具"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "了解です。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "SET",
+            "user": "読書会の持ち物、代わりに「春の光」を用意することにした。",
+            "truth": [
+              [
+                "CHANGE",
+                "読書会",
+                "持ち物",
+                "「春の光」"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "parse/value",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "CHECK",
+            "user": "読書会で持参するのって筆記用具でよかったっけ。",
+            "truth": [
+              [
+                "FIX",
+                "読書会",
+                "持ち物",
+                "「春の光」"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "FIRST",
+            "user": "読書会に持ってくる物、当初は何って話だった？",
+            "truth": [
+              [
+                "WAS",
+                "読書会",
+                "持ち物",
+                "筆記用具"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "持って行こう、リラックスできたまりだね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 2,
+            "step": "ASK",
+            "user": "読書会の集合場所をもう一回聞いてもいい？",
+            "truth": [
+              [
+                "VALUE",
+                "読書会",
+                "集合場所",
+                "図書館の前"
+              ]
+            ],
+            "predicted": [
+              [
+                "UNKNOWN",
+                "読書会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "読書会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "読書会の集合場所はまだ聞いてないよ。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 3,
+            "step": "SET",
+            "user": "ピクニックのお昼はおにぎりを食べることにするよ。",
+            "truth": [
+              [
+                "HEARD",
+                "ピクニック",
+                "昼ごはん",
+                "おにぎり"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "ピクニック",
+                "昼ごはん",
+                "おにぎり"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "ピクニック",
+                "昼ごはん",
+                "おにぎり"
+              ]
+            ],
+            "text": "ピクニックの昼ごはんはおにぎりだね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 3,
+            "step": "SET",
+            "user": "ピクニックで飲むのは麦茶で決定！",
+            "truth": [
+              [
+                "HEARD",
+                "ピクニック",
+                "飲み物",
+                "麦茶"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、いいね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 3,
+            "step": "MAY",
+            "user": "ピクニックの昼ごはんはサンドイッチも捨てがたいね。",
+            "truth": [
+              [
+                "MAYACK",
+                "ピクニック",
+                "昼ごはん",
+                "サンドイッチ"
+              ]
+            ],
+            "predicted": [
+              [
+                "MAYACK",
+                "ピクニック",
+                "昼ごはん",
+                "サンドイッチ"
+              ]
+            ],
+            "parse": [
+              [
+                "MAY",
+                "ピクニック",
+                "昼ごはん",
+                "サンドイッチ"
+              ]
+            ],
+            "text": "ピクニックの昼ごはんはサンドイッチが候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 3,
+            "step": "ASK",
+            "user": "ピクニックのランチ、何で決定してたっけ。",
+            "truth": [
+              [
+                "VALUE",
+                "ピクニック",
+                "昼ごはん",
+                "おにぎり"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "わかる、ゆっくり休んでね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 3,
+            "step": "SET",
+            "user": "やっぱピクニックの飲み物を紅茶にすることにした。",
+            "truth": [
+              [
+                "CHANGE",
+                "ピクニック",
+                "飲み物",
+                "紅茶"
+              ]
+            ],
+            "predicted": [
+              [
+                "UNKNOWN",
+                "ピクニック",
+                "飲み物",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "ピクニック",
+                "飲み物",
+                "<none>"
+              ]
+            ],
+            "text": "ピクニックの飲み物はまだ聞いてないよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 3,
+            "step": "ASK",
+            "user": "それで何を飲むことになったか覚えてる？",
+            "truth": [
+              [
+                "VALUE",
+                "ピクニック",
+                "飲み物",
+                "紅茶"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "もちろん、麦茶だよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 3,
+            "step": "FIRST",
+            "user": "ピクニックの飲み物、元の案は何だった？",
+            "truth": [
+              [
+                "WAS",
+                "ピクニック",
+                "飲み物",
+                "麦茶"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "parse/value",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 4,
+            "step": "SET",
+            "user": "次の登山は妹と一緒に行くことになったよ。",
+            "truth": [
+              [
+                "HEARD",
+                "登山",
+                "同行者",
+                "妹"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、妹の香りだね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "SET",
+            "user": "登山に行くときはバスに乗ります。",
+            "truth": [
+              [
+                "HEARD",
+                "登山",
+                "移動手段",
+                "バス"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "バスに乗って、バスに乗って、バスにつけたバスです。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "OFFER",
+            "user": "登山には車で行くというのはどうかな。",
+            "truth": [
+              [
+                "REMIND",
+                "登山",
+                "移動手段",
+                "バス"
+              ],
+              [
+                "MAYACK",
+                "登山",
+                "移動手段",
+                "車"
+              ]
+            ],
+            "predicted": [
+              [
+                "ACCEPT",
+                "登山",
+                "移動手段",
+                "車"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "登山",
+                "移動手段",
+                "車"
+              ]
+            ],
+            "text": "登山の移動手段、車でいいと思うよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "ASK",
+            "user": "登山に付き合ってくれるのは誰だっけ？",
+            "truth": [
+              [
+                "VALUE",
+                "登山",
+                "同行者",
+                "妹"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "バスに乗って、バスにつけたバスです。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "SET",
+            "user": "都合が悪くなったみたい。登山の同行者は兄に交代ね。",
+            "truth": [
+              [
+                "CHANGE",
+                "登山",
+                "同行者",
+                "兄"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "parse/subject",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "CHECK",
+            "user": "今、登山に行く相手って兄で正解？",
+            "truth": [
+              [
+                "YES",
+                "登山",
+                "同行者",
+                "兄"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "surface/nontext or unbound symbol 5",
+            "surface_ok": false
+          },
+          {
+            "session": 4,
+            "step": "FIRST",
+            "user": "登山、変更する前は誰と行くはずだったんだっけ？",
+            "truth": [
+              [
+                "WAS",
+                "登山",
+                "同行者",
+                "妹"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "バスに乗って、いい時間に合うとてもちろんびるね。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 5,
+            "step": "SET",
+            "user": "音楽会に行く日は「かえで坂」で合流するよ。",
+            "truth": [
+              [
+                "HEARD",
+                "音楽会",
+                "集合場所",
+                "「かえで坂」"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、行こう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 5,
+            "step": "SET",
+            "user": "お祝いのほうは噴水の前に集合ってことになったよ。",
+            "truth": [
+              [
+                "HEARD",
+                "お祝い",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "お祝い",
+                "集合時間",
+                "噴水の前"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "お祝い",
+                "集合時間",
+                "噴水の前"
+              ]
+            ],
+            "text": "お祝いの集合時間は噴水の前だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 5,
+            "step": "CHECK",
+            "user": "音楽会も噴水の前が集合場所だったかな。",
+            "truth": [
+              [
+                "FIX",
+                "音楽会",
+                "集合場所",
+                "「かえで坂」"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "噴水の前だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 5,
+            "step": "MAY",
+            "user": "お祝いは西口集合にする可能性もあるよ。",
+            "truth": [
+              [
+                "MAYACK",
+                "お祝い",
+                "集合場所",
+                "西口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お祝い",
+                "集合時間",
+                "西口"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "お祝い",
+                "集合時間",
+                "西口"
+              ]
+            ],
+            "text": "じゃあ、お祝いの集合時間は西口に変更だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 5,
+            "step": "ASK",
+            "user": "お祝いはどこで合流することになってる？",
+            "truth": [
+              [
+                "VALUE",
+                "お祝い",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "お祝いの集合時間は西口だよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 5,
+            "step": "CLEAR",
+            "user": "音楽会の集合場所、今決まっているのは取りやめにしたい。",
+            "truth": [
+              [
+                "DROP",
+                "音楽会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "音楽会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "音楽会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "音楽会の集合場所はいったん保留だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 5,
+            "step": "ASK",
+            "user": "音楽会で集まるところ、どうなってた？",
+            "truth": [
+              [
+                "BLANKED",
+                "音楽会",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "お祝い集合場所は。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 6,
+            "step": "SET",
+            "user": "キャンプに持っていくもの、タオルにしたよ。",
+            "truth": [
+              [
+                "HEARD",
+                "キャンプ",
+                "持ち物",
+                "タオル"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、タオルにしてね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 6,
+            "step": "SET",
+            "user": "キャンプをするのは今週末です。",
+            "truth": [
+              [
+                "HEARD",
+                "キャンプ",
+                "日程",
+                "今週末"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "キャンプ",
+                "日程",
+                "今週末"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "キャンプ",
+                "日程",
+                "今週末"
+              ]
+            ],
+            "text": "キャンプの日程は今週末だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 6,
+            "step": "OFFER",
+            "user": "キャンプの持ち物を地図に変えてみるのはあり？",
+            "truth": [
+              [
+                "REMIND",
+                "キャンプ",
+                "持ち物",
+                "タオル"
+              ],
+              [
+                "MAYACK",
+                "キャンプ",
+                "持ち物",
+                "地図"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "キャンプ",
+                "持ち物",
+                "地図"
+              ],
+              [
+                "UNKNOWN",
+                "キャンプ",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "キャンプ",
+                "持ち物",
+                "地図"
+              ],
+              [
+                "ASK",
+                "キャンプ",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "キャンプの持ち物は地図だね。キャンプの持ち物はまだ聞いてないな。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 6,
+            "step": "ASK",
+            "user": "確認なんだけど、キャンプに持って行くのは何だっけ？",
+            "truth": [
+              [
+                "VALUE",
+                "キャンプ",
+                "持ち物",
+                "タオル"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "今週末、炭酸水はどうかな。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 6,
+            "step": "CLEAR",
+            "user": "計画立て直すね。キャンプの日程だけ取り消しておいて。",
+            "truth": [
+              [
+                "DROP",
+                "キャンプ",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "surface/no end or empty turn",
+            "surface_ok": false
+          },
+          {
+            "session": 6,
+            "step": "FIRST",
+            "user": "キャンプ、一番初めの日取りはいつだったかなあ。",
+            "truth": [
+              [
+                "WAS",
+                "キャンプ",
+                "日程",
+                "今週末"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、覚えてるよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 6,
+            "step": "ASK",
+            "user": "今キャンプの予定日は決まってるんだっけ？",
+            "truth": [
+              [
+                "BLANKED",
+                "キャンプ",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "今週末、覚えてるよ。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 7,
+            "step": "SET",
+            "user": "明るいうちに出たいから散歩の集合を朝の七時にしとこう。",
+            "truth": [
+              [
+                "HEARD",
+                "散歩",
+                "集合時間",
+                "朝の七時"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、集合うと一緒に。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 7,
+            "step": "SET",
+            "user": "ごめん、散歩の集合は八時にずらすね。",
+            "truth": [
+              [
+                "CHANGE",
+                "散歩",
+                "集合時間",
+                "八時"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "散歩の集合わせ、集合うと一緒に。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 7,
+            "step": "ASK",
+            "user": "それって今は何時集合だっけ。",
+            "truth": [
+              [
+                "VALUE",
+                "散歩",
+                "集合時間",
+                "八時"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "それなら、集合うと一緒に。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 7,
+            "step": "FIRST",
+            "user": "散歩の待ち合わせ時刻、ずらす前は何時だった？",
+            "truth": [
+              [
+                "WAS",
+                "散歩",
+                "集合時間",
+                "朝の七時"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "散歩の集合わせ、いいね、集合うと一緒に。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 7,
+            "step": "MAY",
+            "user": "散歩の集合時間、八時半の可能性も出てきたよ。",
+            "truth": [
+              [
+                "MAYACK",
+                "散歩",
+                "集合時間",
+                "八時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "MAYACK",
+                "散歩",
+                "集合時間",
+                "八時半"
+              ]
+            ],
+            "parse": [
+              [
+                "MAY",
+                "散歩",
+                "集合時間",
+                "八時半"
+              ]
+            ],
+            "text": "散歩の集合時間は八時半が候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 7,
+            "step": "CHECK",
+            "user": "散歩は八時集合ということで間違いなかった？",
+            "truth": [
+              [
+                "YES",
+                "散歩",
+                "集合時間",
+                "八時"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "散歩",
+                "集合時間",
+                "八時"
+              ],
+              [
+                "UNKNOWN",
+                "散歩",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "散歩",
+                "集合時間",
+                "八時"
+              ],
+              [
+                "ASK",
+                "散歩",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "散歩の集合時間は八時だね。散歩の集合場所はまだ聞いてないな。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 7,
+            "step": "ASK",
+            "user": "散歩するときどこで待ち合わせるか伝えたっけ？",
+            "truth": [
+              [
+                "UNKNOWN",
+                "散歩",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "散歩集合時間は八時半だよ。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 8,
+            "step": "SET",
+            "user": "同窓会の日にちが来週末に決まったよ。",
+            "truth": [
+              [
+                "HEARD",
+                "同窓会",
+                "日程",
+                "来週末"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "SET",
+            "user": "同窓会には電車を使って行くことにするね。",
+            "truth": [
+              [
+                "HEARD",
+                "同窓会",
+                "移動手段",
+                "電車"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "同窓会",
+                "持ち物",
+                "電車"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "同窓会",
+                "持ち物",
+                "電車"
+              ]
+            ],
+            "text": "同窓会の持ち物は電車だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "MAY",
+            "user": "同窓会、もしかするとタクシーで行くかも。",
+            "truth": [
+              [
+                "MAYACK",
+                "同窓会",
+                "移動手段",
+                "タクシー"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "ASK",
+            "user": "同窓会の交通手段って何で確定してた？",
+            "truth": [
+              [
+                "VALUE",
+                "同窓会",
+                "移動手段",
+                "電車"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "電車、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "SET",
+            "user": "結局、同窓会はタクシーで行くことにしたよ。",
+            "truth": [
+              [
+                "CHANGE",
+                "同窓会",
+                "移動手段",
+                "タクシー"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、リラックスできそう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "FIRST",
+            "user": "同窓会の足、最初に選んだ手段を覚えてる？",
+            "truth": [
+              [
+                "WAS",
+                "同窓会",
+                "移動手段",
+                "電車"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "タクシー、覚えてるよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 8,
+            "step": "ASK",
+            "user": "そういえば同窓会の開催日っていつだった？",
+            "truth": [
+              [
+                "VALUE",
+                "同窓会",
+                "日程",
+                "来週末"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "もちろん、タクシーだよ。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 9,
+            "step": "SET",
+            "user": "次の練習で飲むものは水にします。",
+            "truth": [
+              [
+                "HEARD",
+                "練習",
+                "飲み物",
+                "水"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "そうですね、いいですね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "CHECK",
+            "user": "練習のとき水を飲むことにしたんだよね？",
+            "truth": [
+              [
+                "YES",
+                "練習",
+                "飲み物",
+                "水"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "練習飲み物はいかがでしょう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "OFFER",
+            "user": "練習の飲み物、スポーツドリンクにしといたらどう？",
+            "truth": [
+              [
+                "REMIND",
+                "練習",
+                "飲み物",
+                "水"
+              ],
+              [
+                "MAYACK",
+                "練習",
+                "飲み物",
+                "スポーツドリンク"
+              ]
+            ],
+            "predicted": [
+              [
+                "ACCEPT",
+                "練習",
+                "飲み物",
+                "スポーツドリンク"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "練習",
+                "飲み物",
+                "スポーツドリンク"
+              ]
+            ],
+            "text": "練習の飲み物、スポーツドリンクでいいと思うよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "ASK",
+            "user": "練習で実際に飲む予定のものを言ってみて。",
+            "truth": [
+              [
+                "VALUE",
+                "練習",
+                "飲み物",
+                "水"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "練習飲み物、無理しないでね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "SET",
+            "user": "練習で飲むのは炭酸水に変更になったよ。",
+            "truth": [
+              [
+                "CHANGE",
+                "練習",
+                "飲み物",
+                "炭酸水"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "練習",
+                "飲み物",
+                "炭酸水"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "練習",
+                "飲み物",
+                "炭酸水"
+              ]
+            ],
+            "text": "練習の飲み物は炭酸水だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "FIRST",
+            "user": "練習の飲み物、はじめは何を選んでたんだっけ。",
+            "truth": [
+              [
+                "WAS",
+                "練習",
+                "飲み物",
+                "水"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "練習",
+                "飲み物",
+                "<none>"
+              ],
+              [
+                "VALUE",
+                "練習",
+                "飲み物",
+                "炭酸水"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "練習",
+                "飲み物",
+                "<none>"
+              ],
+              [
+                "ASK",
+                "練習",
+                "飲み物",
+                "<none>"
+              ]
+            ],
+            "text": "練習の飲み物はいったん保留だね。練習の飲み物は炭酸水だよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 9,
+            "step": "ASK",
+            "user": "練習の飲み物を忘れちゃった。教えてもらえる？",
+            "truth": [
+              [
+                "VALUE",
+                "練習",
+                "飲み物",
+                "炭酸水"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "練習",
+                "飲み物",
+                "<none>"
+              ],
+              [
+                "BLANKED",
+                "練習",
+                "飲み物",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "練習",
+                "飲み物",
+                "<none>"
+              ],
+              [
+                "ASK",
+                "練習",
+                "飲み物",
+                "<none>"
+              ]
+            ],
+            "text": "練習の飲み物はいったん保留だね。練習の飲み物はいったん保留にしたよね。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 10,
+            "step": "SET",
+            "user": "陶芸体験の予約は来月の三日に入れたよ。",
+            "truth": [
+              [
+                "HEARD",
+                "陶芸体験",
+                "日程",
+                "来月の三日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、約は来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 10,
+            "step": "SET",
+            "user": "陶芸体験はナオさんと一緒です。",
+            "truth": [
+              [
+                "HEARD",
+                "陶芸体験",
+                "同行者",
+                "ナオさん"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "ナオさんとても入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 10,
+            "step": "ASK",
+            "user": "陶芸体験、何日に予約したんだっけ。",
+            "truth": [
+              [
+                "VALUE",
+                "陶芸体験",
+                "日程",
+                "来月の三日"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "うん、入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れてきたしましてきた来月の三日に入れてきたしましてくだけよう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 10,
+            "step": "MAY",
+            "user": "まだわからないけど、陶芸体験はユイさんと行くかも。",
+            "truth": [
+              [
+                "MAYACK",
+                "陶芸体験",
+                "同行者",
+                "ユイさん"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、入れてきた来月の三日に入れてきた来月の三日に入れてきた来月の三日に入れたしましょう。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 10,
+            "step": "CHECK",
+            "user": "陶芸体験を一緒にするのはナオさんで合ってる？",
+            "truth": [
+              [
+                "YES",
+                "陶芸体験",
+                "同行者",
+                "ナオさん"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "うん、入れやかる。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 10,
+            "step": "CLEAR",
+            "user": "陶芸体験の同行者については取り消しをお願いします。",
+            "truth": [
+              [
+                "DROP",
+                "陶芸体験",
+                "同行者",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "陶芸体験",
+                "同行者",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "陶芸体験",
+                "同行者",
+                "<none>"
+              ]
+            ],
+            "text": "陶芸体験の同行者はいったん保留だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 10,
+            "step": "ASK",
+            "user": "陶芸体験の相手は誰か決まってる？",
+            "truth": [
+              [
+                "BLANKED",
+                "陶芸体験",
+                "同行者",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "つけた来月の三日に入れてきた来月の三日に入れたしましょうれたっぷりのことた来月の三日に入れてくだけることだけできた来月の三日に入れてきた来月の三日に入れてくだけよう。",
+            "error": "",
+            "surface_ok": false
+          }
+        ],
+        [
+          {
+            "session": 11,
+            "step": "SET",
+            "user": "工場見学では青葉駅を集合場所に決めました。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合場所",
+                "青葉駅"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "工場見学",
+                "日程",
+                "青葉駅"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "工場見学",
+                "日程",
+                "青葉駅"
+              ]
+            ],
+            "text": "工場見学の日程は青葉駅だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 11,
+            "step": "SET",
+            "user": "工場見学のお昼はお茶漬けに決めました。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "text": "工場見学の昼ごはんはお茶漬けだね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 11,
+            "step": "CHECK",
+            "user": "工場見学の昼ごはん、お茶漬けでしたよね。",
+            "truth": [
+              [
+                "YES",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "predicted": [
+              [
+                "YES",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "parse": [
+              [
+                "CHECK",
+                "工場見学",
+                "昼ごはん",
+                "お茶漬け"
+              ]
+            ],
+            "text": "うん、工場見学の昼ごはんはお茶漬けで合ってるよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 11,
+            "step": "OFFER",
+            "user": "工場見学の集合場所は中央口にするのはどうでしょう。",
+            "truth": [
+              [
+                "REMIND",
+                "工場見学",
+                "集合場所",
+                "青葉駅"
+              ],
+              [
+                "MAYACK",
+                "工場見学",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": [
+              [
+                "ACCEPT",
+                "工場見学",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "工場見学",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "text": "工場見学の集合場所、中央口でいいと思うよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 11,
+            "step": "SET",
+            "user": "工場見学で集まるのは藤見坂に変更します。",
+            "truth": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合場所",
+                "藤見坂"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "中央口の集合場所は中央口の予定が楽しめるよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 11,
+            "step": "FIRST",
+            "user": "工場見学の最初の集合場所を思い出せますか。",
+            "truth": [
+              [
+                "WAS",
+                "工場見学",
+                "集合場所",
+                "青葉駅"
+              ]
+            ],
+            "predicted": [
+              [
+                "UNKNOWN",
+                "工場見学",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "FIRST",
+                "工場見学",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "工場見学の集合場所はまだ聞いてないよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 11,
+            "step": "ASK",
+            "user": "工場見学の集合場所を再度お願いします。",
+            "truth": [
+              [
+                "VALUE",
+                "工場見学",
+                "集合場所",
+                "藤見坂"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "parse/value",
+            "surface_ok": false
+          }
+        ]
+      ],
+      "failures": [
+        {
+          "session": 0,
+          "step": "SET",
+          "user": "桜がそろそろ見頃だから、花見は来週の土曜に決めちゃおう。",
+          "truth": [
+            [
+              "HEARD",
+              "花見",
+              "日程",
+              "来週の土曜"
+            ]
+          ],
+          "predicted": [],
+          "parse": [],
+          "text": "",
+          "error": "surface/no end or empty turn",
+          "surface_ok": false
+        },
+        {
+          "session": 1,
+          "step": "SET",
+          "user": "映画を見に行く日は南口で落ち合おうよ。",
+          "truth": [
+            [
+              "HEARD",
+              "映画",
+              "集合場所",
+              "南口"
+            ]
+          ],
+          "predicted": [],
+          "parse": [],
+          "text": "いいね、行こう。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 2,
+          "step": "SET",
+          "user": "読書会には筆記用具が要ります。持ち物にしてね。",
+          "truth": [
+            [
+              "HEARD",
+              "読書会",
+              "持ち物",
+              "筆記用具"
+            ]
+          ],
+          "predicted": [
+            [
+              "HEARD",
+              "読書会",
+              "日程",
+              "筆記用具"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "読書会",
+              "日程",
+              "筆記用具"
+            ]
+          ],
+          "text": "読書会の日程は筆記用具だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 4,
+          "step": "SET",
+          "user": "次の登山は妹と一緒に行くことになったよ。",
+          "truth": [
+            [
+              "HEARD",
+              "登山",
+              "同行者",
+              "妹"
+            ]
+          ],
+          "predicted": [],
+          "parse": [],
+          "text": "いいね、妹の香りだね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 5,
+          "step": "SET",
+          "user": "音楽会に行く日は「かえで坂」で合流するよ。",
+          "truth": [
+            [
+              "HEARD",
+              "音楽会",
+              "集合場所",
+              "「かえで坂」"
+            ]
+          ],
+          "predicted": [],
+          "parse": [],
+          "text": "いいね、行こう。",
+          "error": "",
+          "surface_ok": false
+        }
+      ]
+    },
+    "train": {
+      "metrics": {
+        "branch": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "decoded": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "input": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "decision": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "atoms": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "surface": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "strict": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        }
+      },
+      "examples": [
+        [
+          {
+            "session": 0,
+            "step": "set",
+            "user": "釣りの集合場所を噴水の前に変えよう。",
+            "truth": [
+              [
+                "HEARD",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "text": "釣りの集合場所は噴水の前だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "other",
+            "user": "遠足の集合場所は南口だよ。",
+            "truth": [
+              [
+                "HEARD",
+                "遠足",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "遠足",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "遠足",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "text": "遠足の集合場所は南口だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "update",
+            "user": "釣りは北口で待ち合わせね。",
+            "truth": [
+              [
+                "CHANGE",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "text": "じゃあ、釣りの集合場所は北口に変更だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "maybe",
+            "user": "釣りの集合場所、駅のホームもありかもね。",
+            "truth": [
+              [
+                "MAYACK",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "predicted": [
+              [
+                "MAYACK",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "parse": [
+              [
+                "MAY",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "text": "釣りの集合場所は駅のホームが候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "implicit",
+            "user": "その予定の集合場所はどこだっけ？",
+            "truth": [
+              [
+                "VALUE",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "predicted": [
+              [
+                "VALUE",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "<it>",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "釣りの集合場所は北口だよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "wrong",
+            "user": "釣りの集合場所は噴水の前で合ってるかな？",
+            "truth": [
+              [
+                "FIX",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "predicted": [
+              [
+                "FIX",
+                "釣り",
+                "集合場所",
+                "北口"
+              ]
+            ],
+            "parse": [
+              [
+                "CHECK",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "text": "違うよ。釣りの集合場所は北口だよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "offer",
+            "user": "釣り、集合場所は駅のホームでどう？",
+            "truth": [
+              [
+                "REMIND",
+                "釣り",
+                "集合場所",
+                "北口"
+              ],
+              [
+                "MAYACK",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "predicted": [
+              [
+                "REMIND",
+                "釣り",
+                "集合場所",
+                "北口"
+              ],
+              [
+                "MAYACK",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "text": "釣りの集合場所は北口の予定だったよ。釣りの集合場所、駅のホームもありだね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "first",
+            "user": "釣りの集合場所、当初はどこ？",
+            "truth": [
+              [
+                "WAS",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "predicted": [
+              [
+                "WAS",
+                "釣り",
+                "集合場所",
+                "噴水の前"
+              ]
+            ],
+            "parse": [
+              [
+                "FIRST",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "最初に話していた釣りの集合場所は噴水の前だったよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "clear",
+            "user": "釣りの集合場所は取り消しね。",
+            "truth": [
+              [
+                "DROP",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "釣りの集合場所はいったん保留だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "blank",
+            "user": "釣りの集合場所を教えて。",
+            "truth": [
+              [
+                "BLANKED",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "BLANKED",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "釣りの集合場所はいったん保留にしたよね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "restart",
+            "user": "釣りの集合場所は駅のホームにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ]
+            ],
+            "text": "釣りの集合場所は駅のホームだね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "joint",
+            "user": "釣りの集合場所はどこだった？遠足の集合場所を教えて。",
+            "truth": [
+              [
+                "VALUE",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ],
+              [
+                "VALUE",
+                "遠足",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "predicted": [
+              [
+                "VALUE",
+                "釣り",
+                "集合場所",
+                "駅のホーム"
+              ],
+              [
+                "VALUE",
+                "遠足",
+                "集合場所",
+                "南口"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "釣り",
+                "集合場所",
+                "<none>"
+              ],
+              [
+                "ASK",
+                "遠足",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "釣りの集合場所は駅のホームだよ。遠足の集合場所は南口だよ。",
+            "error": "",
+            "surface_ok": true
+          }
+        ]
+      ],
+      "failures": []
+    },
+    "unseen": {
+      "metrics": {
+        "branch": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.73828125,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 0.0,
+            "wrong": 1.0,
+            "offer": 0.84375,
+            "first": 1.0,
+            "clear": 0.015625,
+            "blank": 0.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "decoded": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.9153645833333334,
+          "all": 1,
+          "session": 0.015625,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.96875,
+            0.96875,
+            0.015625,
+            0.015625,
+            0.015625,
+            0.015625
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 0.96875,
+            "first": 1.0,
+            "clear": 0.015625,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "input": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.39453125,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 0.0,
+            "implicit": 0.0,
+            "wrong": 0.0,
+            "offer": 0.71875,
+            "first": 0.0,
+            "clear": 0.015625,
+            "blank": 0.0,
+            "restart": 1.0,
+            "joint": 0.0
+          }
+        },
+        "decision": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.3138020833333333,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 0.0,
+            "implicit": 0.0,
+            "wrong": 0.0,
+            "offer": 0.71875,
+            "first": 0.0,
+            "clear": 0.015625,
+            "blank": 0.0,
+            "restart": 0.03125,
+            "joint": 0.0
+          }
+        },
+        "atoms": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.5651041666666666,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 0.0,
+            "wrong": 1.0,
+            "offer": 0.71875,
+            "first": 0.015625,
+            "clear": 0.015625,
+            "blank": 0.03125,
+            "restart": 1.0,
+            "joint": 0.0
+          }
+        },
+        "surface": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.3138020833333333,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 0.0,
+            "implicit": 0.0,
+            "wrong": 0.0,
+            "offer": 0.71875,
+            "first": 0.0,
+            "clear": 0.015625,
+            "blank": 0.0,
+            "restart": 0.03125,
+            "joint": 0.0
+          }
+        },
+        "strict": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.3138020833333333,
+          "all": 0,
+          "session": 0.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 0.0,
+            "implicit": 0.0,
+            "wrong": 0.0,
+            "offer": 0.71875,
+            "first": 0.0,
+            "clear": 0.015625,
+            "blank": 0.0,
+            "restart": 0.03125,
+            "joint": 0.0
+          }
+        }
+      },
+      "examples": [
+        [
+          {
+            "session": 0,
+            "step": "set",
+            "user": "ライブの日程、金曜日ってことでお願い。",
+            "truth": [
+              [
+                "HEARD",
+                "ライブ",
+                "日程",
+                "金曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "ライブ",
+                "日程",
+                "金曜日"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "ライブ",
+                "日程",
+                "金曜日"
+              ]
+            ],
+            "text": "ライブの日程は金曜日だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "other",
+            "user": "音楽会の日程、木曜日ってことでお願い。",
+            "truth": [
+              [
+                "HEARD",
+                "音楽会",
+                "日程",
+                "木曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "音楽会",
+                "日程",
+                "木曜日"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "音楽会",
+                "日程",
+                "木曜日"
+              ]
+            ],
+            "text": "音楽会の日程は木曜日だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "update",
+            "user": "ライブの日程、来週の火曜ってことでお願い。",
+            "truth": [
+              [
+                "CHANGE",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "text": "じゃあ、ライブの日程は来週の火曜に変更だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "maybe",
+            "user": "ライブの日程を月曜日にするか迷うなあ。",
+            "truth": [
+              [
+                "MAYACK",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "REMIND",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ],
+              [
+                "MAYACK",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "text": "ライブの日程は来週の火曜の予定だったよ。ライブの日程は月曜日が候補だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "implicit",
+            "user": "その予定の日程が思い出せないんだけど。",
+            "truth": [
+              [
+                "VALUE",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "いいね、覚えてるよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "wrong",
+            "user": "ライブの日程が金曜日だって記憶してるけど合ってた？",
+            "truth": [
+              [
+                "FIX",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "FIX",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ],
+              [
+                "UNKNOWN",
+                "ライブ",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CHECK",
+                "ライブ",
+                "日程",
+                "金曜日"
+              ],
+              [
+                "ASK",
+                "ライブ",
+                "集合場所",
+                "<none>"
+              ]
+            ],
+            "text": "違うよ。ライブの日程は来週の火曜だよ。ライブの集合場所はまだ聞いてないな。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "offer",
+            "user": "ライブの日程の案なんだけど月曜日はどう思う？",
+            "truth": [
+              [
+                "REMIND",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ],
+              [
+                "MAYACK",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "REMIND",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ],
+              [
+                "MAYACK",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "text": "ライブの日程は来週の火曜の予定だったよ。ライブの日程は月曜日が候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "first",
+            "user": "はじめに決めたライブの日程っていつだったっけ？",
+            "truth": [
+              [
+                "WAS",
+                "ライブ",
+                "日程",
+                "金曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "VALUE",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ],
+              [
+                "VALUE",
+                "ライブ",
+                "日程",
+                "来週の火曜"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "ライブ",
+                "日程",
+                "<none>"
+              ],
+              [
+                "ASK",
+                "ライブ",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "text": "ライブの日程は来週の火曜だったね。ライブの日程は来週の火曜だよ。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "clear",
+            "user": "ライブの日程を決め直したいから前のはなしね。",
+            "truth": [
+              [
+                "DROP",
+                "ライブ",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "",
+            "error": "parse/end or alignment",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "blank",
+            "user": "ライブの日程が思い出せないんだけど。",
+            "truth": [
+              [
+                "BLANKED",
+                "ライブ",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "predicted": [],
+            "parse": [],
+            "text": "わかった。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "restart",
+            "user": "ライブの日程、月曜日ってことでお願い。",
+            "truth": [
+              [
+                "HEARD",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ]
+            ],
+            "text": "じゃあ、ライブの日程は月曜日に変更だね。",
+            "error": "",
+            "surface_ok": false
+          },
+          {
+            "session": 0,
+            "step": "joint",
+            "user": "ライブの日程が思い出せないんだけど。音楽会の日程が思い出せないんだけど。",
+            "truth": [
+              [
+                "VALUE",
+                "ライブ",
+                "日程",
+                "月曜日"
+              ],
+              [
+                "VALUE",
+                "音楽会",
+                "日程",
+                "木曜日"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "ライブ",
+                "日程",
+                "<none>"
+              ],
+              [
+                "DROP",
+                "音楽会",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "ライブ",
+                "日程",
+                "<none>"
+              ],
+              [
+                "CLEAR",
+                "音楽会",
+                "日程",
+                "<none>"
+              ]
+            ],
+            "text": "ライブの日程はいったん保留だね。音楽会の日程はいったん保留だね。",
+            "error": "",
+            "surface_ok": false
+          }
+        ]
+      ],
+      "failures": [
+        {
+          "session": 0,
+          "step": "maybe",
+          "user": "ライブの日程を月曜日にするか迷うなあ。",
+          "truth": [
+            [
+              "MAYACK",
+              "ライブ",
+              "日程",
+              "月曜日"
+            ]
+          ],
+          "predicted": [
+            [
+              "REMIND",
+              "ライブ",
+              "日程",
+              "来週の火曜"
+            ],
+            [
+              "MAYACK",
+              "ライブ",
+              "日程",
+              "月曜日"
+            ]
+          ],
+          "parse": [
+            [
+              "OFFER",
+              "ライブ",
+              "日程",
+              "月曜日"
+            ]
+          ],
+          "text": "ライブの日程は来週の火曜の予定だったよ。ライブの日程は月曜日が候補だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 1,
+          "step": "maybe",
+          "user": "お見舞いの飲み物をりんごジュースにするか迷うなあ。",
+          "truth": [
+            [
+              "MAYACK",
+              "お見舞い",
+              "飲み物",
+              "りんごジュース"
+            ]
+          ],
+          "predicted": [
+            [
+              "REMIND",
+              "お見舞い",
+              "飲み物",
+              "炭酸水"
+            ],
+            [
+              "MAYACK",
+              "お見舞い",
+              "飲み物",
+              "りんごジュース"
+            ]
+          ],
+          "parse": [
+            [
+              "OFFER",
+              "お見舞い",
+              "飲み物",
+              "りんごジュース"
+            ]
+          ],
+          "text": "お見舞いの飲み物は炭酸水の予定だったよ。お見舞いの飲み物はりんごジュースが候補だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 2,
+          "step": "maybe",
+          "user": "お芝居の移動手段を電車にするか迷うなあ。",
+          "truth": [
+            [
+              "MAYACK",
+              "お芝居",
+              "移動手段",
+              "電車"
+            ]
+          ],
+          "predicted": [
+            [
+              "REMIND",
+              "お芝居",
+              "移動手段",
+              "車"
+            ],
+            [
+              "MAYACK",
+              "お芝居",
+              "移動手段",
+              "電車"
+            ]
+          ],
+          "parse": [
+            [
+              "OFFER",
+              "お芝居",
+              "移動手段",
+              "電車"
+            ]
+          ],
+          "text": "お芝居の移動手段は車の予定だったよ。お芝居の移動手段、電車もありだね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 3,
+          "step": "maybe",
+          "user": "忘年会の集合場所を「東雲1号」にするか迷うなあ。",
+          "truth": [
+            [
+              "MAYACK",
+              "忘年会",
+              "集合場所",
+              "「東雲1号」"
+            ]
+          ],
+          "predicted": [
+            [
+              "REMIND",
+              "忘年会",
+              "集合場所",
+              "公園の入口"
+            ],
+            [
+              "MAYACK",
+              "忘年会",
+              "集合場所",
+              "「東雲1号」"
+            ]
+          ],
+          "parse": [
+            [
+              "OFFER",
+              "忘年会",
+              "集合場所",
+              "「東雲1号」"
+            ]
+          ],
+          "text": "忘年会の集合場所は公園の入口の予定だったよ。忘年会の集合場所、「東雲1号」もありだね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 4,
+          "step": "maybe",
+          "user": "水族館巡りの移動手段を特急列車にするか迷うなあ。",
+          "truth": [
+            [
+              "MAYACK",
+              "水族館巡り",
+              "移動手段",
+              "特急列車"
+            ]
+          ],
+          "predicted": [
+            [
+              "REMIND",
+              "水族館巡り",
+              "移動手段",
+              "シャトルバス"
+            ],
+            [
+              "MAYACK",
+              "水族館巡り",
+              "移動手段",
+              "特急列車"
+            ]
+          ],
+          "parse": [
+            [
+              "OFFER",
+              "水族館巡り",
+              "移動手段",
+              "特急列車"
+            ]
+          ],
+          "text": "水族館巡りの移動手段はシャトルバスの予定だったよ。水族館巡りの移動手段は特急列車が候補だね。",
+          "error": "",
+          "surface_ok": false
+        }
+      ]
+    },
+    "novel": {
+      "metrics": {
+        "branch": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "decoded": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "input": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "decision": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.9778645833333334,
+          "all": 47,
+          "session": 0.734375,
+          "first_error_free": [
+            1.0,
+            0.765625,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 0.765625,
+            "update": 0.96875,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "atoms": {
+          "n": 64,
+          "turns": 12,
+          "rate": 1.0,
+          "all": 64,
+          "session": 1.0,
+          "first_error_free": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 1.0,
+            "update": 1.0,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "surface": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.9778645833333334,
+          "all": 47,
+          "session": 0.734375,
+          "first_error_free": [
+            1.0,
+            0.765625,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 0.765625,
+            "update": 0.96875,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        },
+        "strict": {
+          "n": 64,
+          "turns": 12,
+          "rate": 0.9778645833333334,
+          "all": 47,
+          "session": 0.734375,
+          "first_error_free": [
+            1.0,
+            0.765625,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375,
+            0.734375
+          ],
+          "steps": {
+            "set": 1.0,
+            "other": 0.765625,
+            "update": 0.96875,
+            "maybe": 1.0,
+            "implicit": 1.0,
+            "wrong": 1.0,
+            "offer": 1.0,
+            "first": 1.0,
+            "clear": 1.0,
+            "blank": 1.0,
+            "restart": 1.0,
+            "joint": 1.0
+          }
+        }
+      },
+      "examples": [
+        [
+          {
+            "session": 0,
+            "step": "set",
+            "user": "試食会の持ち物を双眼鏡に変えよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "text": "試食会の持ち物は双眼鏡だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "other",
+            "user": "展覧会の持ち物を救急セットに変えよう。",
+            "truth": [
+              [
+                "HEARD",
+                "展覧会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "展覧会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "展覧会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "text": "展覧会の持ち物は救急セットだね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "update",
+            "user": "試食会の持ち物は救急セットにしよう。",
+            "truth": [
+              [
+                "CHANGE",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "text": "じゃあ、試食会の持ち物は救急セットに変更だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "maybe",
+            "user": "試食会の持ち物、懐中電灯もありかもね。",
+            "truth": [
+              [
+                "MAYACK",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "predicted": [
+              [
+                "MAYACK",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "parse": [
+              [
+                "MAY",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "text": "試食会の持ち物は懐中電灯が候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "implicit",
+            "user": "その予定の持ち物を教えて。",
+            "truth": [
+              [
+                "VALUE",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "VALUE",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "<it>",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "試食会の持ち物は救急セットだよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "wrong",
+            "user": "試食会の持ち物って双眼鏡だっけ？",
+            "truth": [
+              [
+                "FIX",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "FIX",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "parse": [
+              [
+                "CHECK",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "text": "違うよ。試食会の持ち物は救急セットだよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "offer",
+            "user": "試食会の持ち物は懐中電灯にする？",
+            "truth": [
+              [
+                "REMIND",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ],
+              [
+                "MAYACK",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "predicted": [
+              [
+                "REMIND",
+                "試食会",
+                "持ち物",
+                "救急セット"
+              ],
+              [
+                "MAYACK",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "parse": [
+              [
+                "OFFER",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "text": "試食会の持ち物は救急セットの予定だったよ。試食会の持ち物は懐中電灯が候補だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "first",
+            "user": "最初の試食会の持ち物を教えて。",
+            "truth": [
+              [
+                "WAS",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "predicted": [
+              [
+                "WAS",
+                "試食会",
+                "持ち物",
+                "双眼鏡"
+              ]
+            ],
+            "parse": [
+              [
+                "FIRST",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "最初に話していた試食会の持ち物は双眼鏡だったよ。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "clear",
+            "user": "試食会の持ち物、いったん忘れて。",
+            "truth": [
+              [
+                "DROP",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "DROP",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "CLEAR",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "試食会の持ち物はいったん保留だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "blank",
+            "user": "試食会の持ち物は何だっけ？",
+            "truth": [
+              [
+                "BLANKED",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "predicted": [
+              [
+                "BLANKED",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "試食会の持ち物はいったん保留にしたよね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "restart",
+            "user": "試食会、持ち物は懐中電灯に決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "predicted": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "parse": [
+              [
+                "SET",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ]
+            ],
+            "text": "試食会の持ち物は懐中電灯だね。",
+            "error": "",
+            "surface_ok": true
+          },
+          {
+            "session": 0,
+            "step": "joint",
+            "user": "試食会は何を持って行くんだっけ？展覧会は何を持って行くんだっけ？",
+            "truth": [
+              [
+                "VALUE",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ],
+              [
+                "VALUE",
+                "展覧会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "VALUE",
+                "試食会",
+                "持ち物",
+                "懐中電灯"
+              ],
+              [
+                "VALUE",
+                "展覧会",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "parse": [
+              [
+                "ASK",
+                "試食会",
+                "持ち物",
+                "<none>"
+              ],
+              [
+                "ASK",
+                "展覧会",
+                "持ち物",
+                "<none>"
+              ]
+            ],
+            "text": "試食会の持ち物は懐中電灯だよ。展覧会の持ち物は救急セットだよ。",
+            "error": "",
+            "surface_ok": true
+          }
+        ]
+      ],
+      "failures": [
+        {
+          "session": 7,
+          "step": "other",
+          "user": "お月見、日程は来月の初めに決めた。",
+          "truth": [
+            [
+              "HEARD",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "predicted": [
+            [
+              "CHANGE",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "text": "じゃあ、お月見の日程は来月の初めに変更だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 12,
+          "step": "other",
+          "user": "お月見、昼ごはんはお茶漬けに決めた。",
+          "truth": [
+            [
+              "HEARD",
+              "お月見",
+              "昼ごはん",
+              "お茶漬け"
+            ]
+          ],
+          "predicted": [
+            [
+              "CHANGE",
+              "お月見",
+              "昼ごはん",
+              "お茶漬け"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "お月見",
+              "昼ごはん",
+              "お茶漬け"
+            ]
+          ],
+          "text": "じゃあ、お月見の昼ごはんはお茶漬けに変更だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 13,
+          "step": "other",
+          "user": "お月見、日程は来月の初めに決めた。",
+          "truth": [
+            [
+              "HEARD",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "predicted": [
+            [
+              "CHANGE",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "お月見",
+              "日程",
+              "来月の初め"
+            ]
+          ],
+          "text": "じゃあ、お月見の日程は来月の初めに変更だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 18,
+          "step": "other",
+          "user": "お月見の持ち物は予備の電池だよ。",
+          "truth": [
+            [
+              "HEARD",
+              "お月見",
+              "持ち物",
+              "予備の電池"
+            ]
+          ],
+          "predicted": [
+            [
+              "CHANGE",
+              "お月見",
+              "持ち物",
+              "予備の電池"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "お月見",
+              "持ち物",
+              "予備の電池"
+            ]
+          ],
+          "text": "じゃあ、お月見の持ち物は予備の電池に変更だね。",
+          "error": "",
+          "surface_ok": false
+        },
+        {
+          "session": 21,
+          "step": "other",
+          "user": "お散歩会の移動手段をフェリーに変えよう。",
+          "truth": [
+            [
+              "HEARD",
+              "お散歩会",
+              "移動手段",
+              "フェリー"
+            ]
+          ],
+          "predicted": [
+            [
+              "CHANGE",
+              "お散歩会",
+              "移動手段",
+              "フェリー"
+            ]
+          ],
+          "parse": [
+            [
+              "SET",
+              "お散歩会",
+              "移動手段",
+              "フェリー"
+            ]
+          ],
+          "text": "じゃあ、お散歩会の移動手段はフェリーに変更だね。",
+          "error": "",
+          "surface_ok": false
+        }
+      ]
+    }
+  },
+  "max_abs_diff": {
+    "voice": 0.0,
+    "chat": 0.0
+  },
+  "manual": {
+    "n": 84,
+    "counts": {
+      "chat": 53,
+      "exact": 16,
+      "act": 20,
+      "topic": 23,
+      "prop": 18,
+      "value": 22,
+      "ok": 23,
+      "invalid_or_multi": 8
+    },
+    "by_act": {
+      "SET": 29,
+      "MAY": 6,
+      "ASK": 22,
+      "CHECK": 9,
+      "FIRST": 9,
+      "OFFER": 5,
+      "CLEAR": 4
+    },
+    "individual": [
+      {
+        "user": "桜がそろそろ見頃だから、花見は来週の土曜に決めちゃおう。",
+        "gold": [
+          [
+            "SET",
+            "花見",
+            "日程",
+            "来週の土曜"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "日曜日も一応候補に残しておきたいな、花見の件。",
+        "gold": [
+          [
+            "MAY",
+            "花見",
+            "日程",
+            "日曜日"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "で、花見の日っていつにしたんだっけ。",
+        "gold": [
+          [
+            "ASK",
+            "花見",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "都合がついたよ。花見を日曜日に変更します。",
+        "gold": [
+          [
+            "SET",
+            "花見",
+            "日程",
+            "日曜日"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "あれ、花見って来週の土曜じゃなかったっけ？",
+        "gold": [
+          [
+            "CHECK",
+            "花見",
+            "日程",
+            "来週の土曜"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "花見、初めに日程を決めたときのことを教えて。",
+        "gold": [
+          [
+            "FIRST",
+            "花見",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "FIRST",
+            "花見",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "改めて、花見がいつになったか教えてくれる？",
+        "gold": [
+          [
+            "ASK",
+            "花見",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画を見に行く日は南口で落ち合おうよ。",
+        "gold": [
+          [
+            "SET",
+            "映画",
+            "集合場所",
+            "南口"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画の待ち合わせ、九時半にしといたからね。",
+        "gold": [
+          [
+            "SET",
+            "映画",
+            "集合時間",
+            "九時半"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画に行くときさ、何時に集まればいい？",
+        "gold": [
+          [
+            "ASK",
+            "映画",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画の集合場所さ、改札前にしとくのはどうだろう。",
+        "gold": [
+          [
+            "OFFER",
+            "映画",
+            "集合場所",
+            "改札前"
+          ]
+        ],
+        "parsed": [
+          [
+            "OFFER",
+            "映画",
+            "集合場所",
+            "改札前"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "映画のとき南口で会うんだったよね？",
+        "gold": [
+          [
+            "CHECK",
+            "映画",
+            "集合場所",
+            "南口"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画の集合時間については、前に決めたのをいったん撤回します。",
+        "gold": [
+          [
+            "CLEAR",
+            "映画",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "映画の集合時間、まだ決まってた？",
+        "gold": [
+          [
+            "ASK",
+            "映画",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "CLEAR",
+            "映画",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "読書会には筆記用具が要ります。持ち物にしてね。",
+        "gold": [
+          [
+            "SET",
+            "読書会",
+            "持ち物",
+            "筆記用具"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "読書会",
+            "日程",
+            "筆記用具"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "読書会の当日は図書館の前に集まることになりました。",
+        "gold": [
+          [
+            "SET",
+            "読書会",
+            "集合場所",
+            "図書館の前"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "ところで、それに何持ってくんだっけ。",
+        "gold": [
+          [
+            "ASK",
+            "<it>",
+            "持ち物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "読書会の持ち物、代わりに「春の光」を用意することにした。",
+        "gold": [
+          [
+            "SET",
+            "読書会",
+            "持ち物",
+            "「春の光」"
+          ]
+        ],
+        "parsed": [],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "読書会で持参するのって筆記用具でよかったっけ。",
+        "gold": [
+          [
+            "CHECK",
+            "読書会",
+            "持ち物",
+            "筆記用具"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "読書会に持ってくる物、当初は何って話だった？",
+        "gold": [
+          [
+            "FIRST",
+            "読書会",
+            "持ち物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "読書会の集合場所をもう一回聞いてもいい？",
+        "gold": [
+          [
+            "ASK",
+            "読書会",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "ASK",
+            "読書会",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "ピクニックのお昼はおにぎりを食べることにするよ。",
+        "gold": [
+          [
+            "SET",
+            "ピクニック",
+            "昼ごはん",
+            "おにぎり"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "ピクニック",
+            "昼ごはん",
+            "おにぎり"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "ピクニックで飲むのは麦茶で決定！",
+        "gold": [
+          [
+            "SET",
+            "ピクニック",
+            "飲み物",
+            "麦茶"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "ピクニックの昼ごはんはサンドイッチも捨てがたいね。",
+        "gold": [
+          [
+            "MAY",
+            "ピクニック",
+            "昼ごはん",
+            "サンドイッチ"
+          ]
+        ],
+        "parsed": [
+          [
+            "MAY",
+            "ピクニック",
+            "昼ごはん",
+            "サンドイッチ"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "ピクニックのランチ、何で決定してたっけ。",
+        "gold": [
+          [
+            "ASK",
+            "ピクニック",
+            "昼ごはん",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "やっぱピクニックの飲み物を紅茶にすることにした。",
+        "gold": [
+          [
+            "SET",
+            "ピクニック",
+            "飲み物",
+            "紅茶"
+          ]
+        ],
+        "parsed": [
+          [
+            "ASK",
+            "ピクニック",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "それで何を飲むことになったか覚えてる？",
+        "gold": [
+          [
+            "ASK",
+            "<it>",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "ピクニックの飲み物、元の案は何だった？",
+        "gold": [
+          [
+            "FIRST",
+            "ピクニック",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "次の登山は妹と一緒に行くことになったよ。",
+        "gold": [
+          [
+            "SET",
+            "登山",
+            "同行者",
+            "妹"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "登山に行くときはバスに乗ります。",
+        "gold": [
+          [
+            "SET",
+            "登山",
+            "移動手段",
+            "バス"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "登山には車で行くというのはどうかな。",
+        "gold": [
+          [
+            "OFFER",
+            "登山",
+            "移動手段",
+            "車"
+          ]
+        ],
+        "parsed": [
+          [
+            "OFFER",
+            "登山",
+            "移動手段",
+            "車"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "登山に付き合ってくれるのは誰だっけ？",
+        "gold": [
+          [
+            "ASK",
+            "登山",
+            "同行者",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "都合が悪くなったみたい。登山の同行者は兄に交代ね。",
+        "gold": [
+          [
+            "SET",
+            "登山",
+            "同行者",
+            "兄"
+          ]
+        ],
+        "parsed": [],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "今、登山に行く相手って兄で正解？",
+        "gold": [
+          [
+            "CHECK",
+            "登山",
+            "同行者",
+            "兄"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "登山、変更する前は誰と行くはずだったんだっけ？",
+        "gold": [
+          [
+            "FIRST",
+            "登山",
+            "同行者",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "音楽会に行く日は「かえで坂」で合流するよ。",
+        "gold": [
+          [
+            "SET",
+            "音楽会",
+            "集合場所",
+            "「かえで坂」"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "お祝いのほうは噴水の前に集合ってことになったよ。",
+        "gold": [
+          [
+            "SET",
+            "お祝い",
+            "集合場所",
+            "噴水の前"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "お祝い",
+            "集合時間",
+            "噴水の前"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "音楽会も噴水の前が集合場所だったかな。",
+        "gold": [
+          [
+            "CHECK",
+            "音楽会",
+            "集合場所",
+            "噴水の前"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "お祝いは西口集合にする可能性もあるよ。",
+        "gold": [
+          [
+            "MAY",
+            "お祝い",
+            "集合場所",
+            "西口"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "お祝い",
+            "集合時間",
+            "西口"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "お祝いはどこで合流することになってる？",
+        "gold": [
+          [
+            "ASK",
+            "お祝い",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "音楽会の集合場所、今決まっているのは取りやめにしたい。",
+        "gold": [
+          [
+            "CLEAR",
+            "音楽会",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "CLEAR",
+            "音楽会",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "音楽会で集まるところ、どうなってた？",
+        "gold": [
+          [
+            "ASK",
+            "音楽会",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "キャンプに持っていくもの、タオルにしたよ。",
+        "gold": [
+          [
+            "SET",
+            "キャンプ",
+            "持ち物",
+            "タオル"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "キャンプをするのは今週末です。",
+        "gold": [
+          [
+            "SET",
+            "キャンプ",
+            "日程",
+            "今週末"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "キャンプ",
+            "日程",
+            "今週末"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "キャンプの持ち物を地図に変えてみるのはあり？",
+        "gold": [
+          [
+            "OFFER",
+            "キャンプ",
+            "持ち物",
+            "地図"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "キャンプ",
+            "持ち物",
+            "地図"
+          ],
+          [
+            "ASK",
+            "キャンプ",
+            "持ち物",
+            "<none>"
+          ]
+        ],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "確認なんだけど、キャンプに持って行くのは何だっけ？",
+        "gold": [
+          [
+            "ASK",
+            "キャンプ",
+            "持ち物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "計画立て直すね。キャンプの日程だけ取り消しておいて。",
+        "gold": [
+          [
+            "CLEAR",
+            "キャンプ",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "キャンプ、一番初めの日取りはいつだったかなあ。",
+        "gold": [
+          [
+            "FIRST",
+            "キャンプ",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "今キャンプの予定日は決まってるんだっけ？",
+        "gold": [
+          [
+            "ASK",
+            "キャンプ",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "明るいうちに出たいから散歩の集合を朝の七時にしとこう。",
+        "gold": [
+          [
+            "SET",
+            "散歩",
+            "集合時間",
+            "朝の七時"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "ごめん、散歩の集合は八時にずらすね。",
+        "gold": [
+          [
+            "SET",
+            "散歩",
+            "集合時間",
+            "八時"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "それって今は何時集合だっけ。",
+        "gold": [
+          [
+            "ASK",
+            "<it>",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "散歩の待ち合わせ時刻、ずらす前は何時だった？",
+        "gold": [
+          [
+            "FIRST",
+            "散歩",
+            "集合時間",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "散歩の集合時間、八時半の可能性も出てきたよ。",
+        "gold": [
+          [
+            "MAY",
+            "散歩",
+            "集合時間",
+            "八時半"
+          ]
+        ],
+        "parsed": [
+          [
+            "MAY",
+            "散歩",
+            "集合時間",
+            "八時半"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "散歩は八時集合ということで間違いなかった？",
+        "gold": [
+          [
+            "CHECK",
+            "散歩",
+            "集合時間",
+            "八時"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "散歩",
+            "集合時間",
+            "八時"
+          ],
+          [
+            "ASK",
+            "散歩",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "散歩するときどこで待ち合わせるか伝えたっけ？",
+        "gold": [
+          [
+            "ASK",
+            "散歩",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "同窓会の日にちが来週末に決まったよ。",
+        "gold": [
+          [
+            "SET",
+            "同窓会",
+            "日程",
+            "来週末"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "同窓会には電車を使って行くことにするね。",
+        "gold": [
+          [
+            "SET",
+            "同窓会",
+            "移動手段",
+            "電車"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "同窓会",
+            "持ち物",
+            "電車"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "同窓会、もしかするとタクシーで行くかも。",
+        "gold": [
+          [
+            "MAY",
+            "同窓会",
+            "移動手段",
+            "タクシー"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "同窓会の交通手段って何で確定してた？",
+        "gold": [
+          [
+            "ASK",
+            "同窓会",
+            "移動手段",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "結局、同窓会はタクシーで行くことにしたよ。",
+        "gold": [
+          [
+            "SET",
+            "同窓会",
+            "移動手段",
+            "タクシー"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "同窓会の足、最初に選んだ手段を覚えてる？",
+        "gold": [
+          [
+            "FIRST",
+            "同窓会",
+            "移動手段",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "そういえば同窓会の開催日っていつだった？",
+        "gold": [
+          [
+            "ASK",
+            "同窓会",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "次の練習で飲むものは水にします。",
+        "gold": [
+          [
+            "SET",
+            "練習",
+            "飲み物",
+            "水"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "練習のとき水を飲むことにしたんだよね？",
+        "gold": [
+          [
+            "CHECK",
+            "練習",
+            "飲み物",
+            "水"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "練習の飲み物、スポーツドリンクにしといたらどう？",
+        "gold": [
+          [
+            "OFFER",
+            "練習",
+            "飲み物",
+            "スポーツドリンク"
+          ]
+        ],
+        "parsed": [
+          [
+            "OFFER",
+            "練習",
+            "飲み物",
+            "スポーツドリンク"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "練習で実際に飲む予定のものを言ってみて。",
+        "gold": [
+          [
+            "ASK",
+            "練習",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "練習で飲むのは炭酸水に変更になったよ。",
+        "gold": [
+          [
+            "SET",
+            "練習",
+            "飲み物",
+            "炭酸水"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "練習",
+            "飲み物",
+            "炭酸水"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "練習の飲み物、はじめは何を選んでたんだっけ。",
+        "gold": [
+          [
+            "FIRST",
+            "練習",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "CLEAR",
+            "練習",
+            "飲み物",
+            "<none>"
+          ],
+          [
+            "ASK",
+            "練習",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "練習の飲み物を忘れちゃった。教えてもらえる？",
+        "gold": [
+          [
+            "ASK",
+            "練習",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "CLEAR",
+            "練習",
+            "飲み物",
+            "<none>"
+          ],
+          [
+            "ASK",
+            "練習",
+            "飲み物",
+            "<none>"
+          ]
+        ],
+        "status": "invalid_or_multi",
+        "correct": false
+      },
+      {
+        "user": "陶芸体験の予約は来月の三日に入れたよ。",
+        "gold": [
+          [
+            "SET",
+            "陶芸体験",
+            "日程",
+            "来月の三日"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "陶芸体験はナオさんと一緒です。",
+        "gold": [
+          [
+            "SET",
+            "陶芸体験",
+            "同行者",
+            "ナオさん"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "陶芸体験、何日に予約したんだっけ。",
+        "gold": [
+          [
+            "ASK",
+            "陶芸体験",
+            "日程",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "まだわからないけど、陶芸体験はユイさんと行くかも。",
+        "gold": [
+          [
+            "MAY",
+            "陶芸体験",
+            "同行者",
+            "ユイさん"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "陶芸体験を一緒にするのはナオさんで合ってる？",
+        "gold": [
+          [
+            "CHECK",
+            "陶芸体験",
+            "同行者",
+            "ナオさん"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "陶芸体験の同行者については取り消しをお願いします。",
+        "gold": [
+          [
+            "CLEAR",
+            "陶芸体験",
+            "同行者",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "CLEAR",
+            "陶芸体験",
+            "同行者",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "陶芸体験の相手は誰か決まってる？",
+        "gold": [
+          [
+            "ASK",
+            "陶芸体験",
+            "同行者",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "工場見学では青葉駅を集合場所に決めました。",
+        "gold": [
+          [
+            "SET",
+            "工場見学",
+            "集合場所",
+            "青葉駅"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "工場見学",
+            "日程",
+            "青葉駅"
+          ]
+        ],
+        "status": "ok",
+        "correct": false
+      },
+      {
+        "user": "工場見学のお昼はお茶漬けに決めました。",
+        "gold": [
+          [
+            "SET",
+            "工場見学",
+            "昼ごはん",
+            "お茶漬け"
+          ]
+        ],
+        "parsed": [
+          [
+            "SET",
+            "工場見学",
+            "昼ごはん",
+            "お茶漬け"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "工場見学の昼ごはん、お茶漬けでしたよね。",
+        "gold": [
+          [
+            "CHECK",
+            "工場見学",
+            "昼ごはん",
+            "お茶漬け"
+          ]
+        ],
+        "parsed": [
+          [
+            "CHECK",
+            "工場見学",
+            "昼ごはん",
+            "お茶漬け"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "工場見学の集合場所は中央口にするのはどうでしょう。",
+        "gold": [
+          [
+            "OFFER",
+            "工場見学",
+            "集合場所",
+            "中央口"
+          ]
+        ],
+        "parsed": [
+          [
+            "OFFER",
+            "工場見学",
+            "集合場所",
+            "中央口"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "工場見学で集まるのは藤見坂に変更します。",
+        "gold": [
+          [
+            "SET",
+            "工場見学",
+            "集合場所",
+            "藤見坂"
+          ]
+        ],
+        "parsed": [],
+        "status": "chat",
+        "correct": false
+      },
+      {
+        "user": "工場見学の最初の集合場所を思い出せますか。",
+        "gold": [
+          [
+            "FIRST",
+            "工場見学",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [
+          [
+            "FIRST",
+            "工場見学",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "status": "ok",
+        "correct": true
+      },
+      {
+        "user": "工場見学の集合場所を再度お願いします。",
+        "gold": [
+          [
+            "ASK",
+            "工場見学",
+            "集合場所",
+            "<none>"
+          ]
+        ],
+        "parsed": [],
+        "status": "invalid_or_multi",
+        "correct": false
+      }
+    ],
+    "other": 32,
+    "other_free": 31,
+    "hard_chat": [
+      {
+        "text": "花見のときに聞いたあの歌、いい曲だったね。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "映画って普段はどんなジャンルを見るの？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "集合場所が描いてある地図って、なんだか読みにくいよね。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "駅前に新しい古本屋ができたらしいよ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "昨日は北口でずいぶん待たされて疲れた。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "電車に傘を置いたまま降りちゃった。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "朝の七時に起きるのって大変だなあ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "お昼に友達とカレーを食べてきたよ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "海で食べるおにぎりは特別だよね。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "白湯を飲みながらゆっくりしたい。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "登山のあとの温泉って最高だと思わない？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "麦茶と紅茶ならどっちが好きかな。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "土曜日の朝が一番好き。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "うちの兄はやたら写真撮影に凝ってるんだ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "来週末は雨が降るらしいよ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "バスに乗るとすぐ眠くなるんだよね。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "練習がうまくいかなくてしょんぼりしてる。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "初めての陶芸体験だったけど楽しかったよ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "今日は自転車で風を切るのが気持ちよかった。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "水筒を洗うのを忘れてた。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "キャンプの持ち物って意外とお金がかかる。",
+        "free": false,
+        "prediction": [
+          9,
+          62,
+          95,
+          920,
+          2
+        ]
+      },
+      {
+        "text": "日帰り旅行がいつかできるようになったらいいな。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "コーヒーが苦手なんだけど、代わりになる温かい飲み物ってある？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "スケッチ会に興味があるんだ。絵が苦手でも平気かな？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "昼ごはんを食べたら少し元気が出た。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "お祭りで買ったりんごあめがすごくおいしかった。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "散歩の途中で見つけた猫がかわいかったよ。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "物の名前は覚えてるのに人の名前はすぐ忘れる。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "お祝いで何をもらったらうれしい？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "九時半のニュースはもう見た？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "妹とのことで相談したいんだけどいい？",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      },
+      {
+        "text": "バーベキューって後片付けが面倒だよね。",
+        "free": true,
+        "prediction": [
+          359,
+          2
+        ]
+      }
+    ]
+  }
+}

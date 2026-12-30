@@ -1,0 +1,157 @@
+{
+  "cfg": {
+    "kind": "repeat",
+    "grammar": "ASRV-ASRV",
+    "size": "small",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 42,
+  "stream_seed": 215042,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 1400,
+  "batch": 24,
+  "peak": 0.0018,
+  "warmup": 140,
+  "proxy": false,
+  "params": {
+    "learned": 253413,
+    "frozen": 3199,
+    "buffers": 14,
+    "total": 256626
+  },
+  "decoder_positions": 334656,
+  "targets": 293720,
+  "reply_clauses": 65030,
+  "train_seconds": 302.41808508600025,
+  "curve": [
+    {
+      "step": 700,
+      "train_nll_token": 0.7309699885060041,
+      "elapsed": 169.21697136000012,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.890625,
+          "first": 0.890625,
+          "nats_per_clause": 0.6465509010083748,
+          "nats_per_reply": 0.6667556166648865
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.8125,
+          "first": 0.9375,
+          "nats_per_clause": 0.45249174038569134,
+          "nats_per_reply": 1.357475221157074
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.90625,
+          "first": 0.90625,
+          "nats_per_clause": 0.4400737615732046,
+          "nats_per_reply": 0.44694991409778595
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.65625,
+          "first": 0.65625,
+          "nats_per_clause": 1.5050128102302551,
+          "nats_per_reply": 1.5050128102302551
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.43671372532844543,
+          "nats_per_reply": 0.43671372532844543
+        },
+        "first": {
+          "n": 128,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.8110769838094711,
+          "nats_per_reply": 0.8110769838094711
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.90625,
+          "first": 0.90625,
+          "nats_per_clause": 0.49630293735238007,
+          "nats_per_reply": 0.6669070720672607
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.53125,
+          "first": 0.9375,
+          "nats_per_clause": 0.44972822070121765,
+          "nats_per_reply": 3.597825765609741
+        }
+      }
+    },
+    {
+      "step": 1400,
+      "train_nll_token": 0.04872766328322322,
+      "elapsed": 301.22196694600007,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.25102118289831915,
+          "nats_per_reply": 0.2588655948638916
+        },
+        "multi": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.08719398081302643,
+          "nats_per_reply": 0.2615819424390793
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.09141417283278246,
+          "nats_per_reply": 0.09284251928329468
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.890625,
+          "first": 0.890625,
+          "nats_per_clause": 0.6125659048557281,
+          "nats_per_reply": 0.6125659048557281
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.1473131701350212,
+          "nats_per_reply": 0.1473131701350212
+        },
+        "first": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.4206501469016075,
+          "nats_per_reply": 0.4206501469016075
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.06401967447857525,
+          "nats_per_reply": 0.08602643758058548
+        },
+        "list8": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.10257486626505852,
+          "nats_per_reply": 0.8205989301204681
+        }
+      }
+    }
+  ]
+}

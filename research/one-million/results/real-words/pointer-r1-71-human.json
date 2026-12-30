@@ -1,0 +1,37 @@
+{
+  "n": 139,
+  "distance": {
+    "3": 103,
+    "5": 36
+  },
+  "forced_both": 1.0,
+  "forced_margin": 20.68635456352796,
+  "original": {
+    "valid": 0.9280575539568345,
+    "contains": 0.07194244604316546,
+    "bare": 0.0,
+    "matched": 0.07194244604316546
+  },
+  "changed": {
+    "valid": 0.9244604316546763,
+    "contains": 0.04316546762589928,
+    "bare": 0.0,
+    "matched": 0.04316546762589928
+  },
+  "paired": {
+    "valid": 0.9064748201438849,
+    "contains": 0.014388489208633094,
+    "bare": 0.0,
+    "matched": 0.014388489208633094
+  },
+  "median_lead": 6.0,
+  "seed": 990872,
+  "file": "pointer-r1-71-human.pt",
+  "split": "test",
+  "params": {
+    "learned": 935169,
+    "frozen": 0,
+    "buffers": 16,
+    "total": 935185
+  }
+}

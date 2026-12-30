@@ -1,0 +1,1431 @@
+{
+  "initial": "varspan-s95.pt",
+  "mode": "text",
+  "steps": 3584,
+  "seed": 109,
+  "lr": 0.00065,
+  "warmup": 128,
+  "span_weight": 0.18,
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "weights": {
+    "first": [
+      14,
+      12
+    ],
+    "concern": [
+      13,
+      9
+    ],
+    "hear": [
+      6,
+      7
+    ],
+    "ask": [
+      10,
+      6
+    ],
+    "other": [
+      7,
+      5
+    ],
+    "recap": [
+      8,
+      5
+    ],
+    "thanks": [
+      2,
+      5
+    ],
+    "hroute": [
+      6,
+      16
+    ],
+    "start": [
+      4,
+      12
+    ],
+    "emotion": [
+      3,
+      10
+    ],
+    "recall": [
+      4,
+      9
+    ],
+    "router": [
+      2,
+      16
+    ],
+    "summary": [
+      4,
+      5
+    ],
+    "change": [
+      3,
+      8
+    ],
+    "reject": [
+      2,
+      8
+    ],
+    "detail": [
+      1,
+      6
+    ],
+    "free": [
+      2,
+      18
+    ],
+    "encode": [
+      3,
+      16
+    ],
+    "voice": [
+      3,
+      16
+    ],
+    "chat": [
+      3,
+      10
+    ]
+  },
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "curve": [
+    {
+      "step": 256,
+      "train": 1.6376772491088265,
+      "sec": 451.4055983470025,
+      "dev": {
+        "first": {
+          "text": 0.2416791021823883,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.5869278311729431,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.3244628608226776,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.7351083755493164,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.8902148008346558,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 1.1018389463424683,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 3.067338705062866,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 6.484067853307351e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.085074283182621,
+          "prefix": 0.029956279322504997,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.001260668388567865,
+          "prefix": 0.00023630693613085896,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.19829440116882324,
+          "prefix": 0.02399345487356186
+        },
+        "encode": {
+          "text": 0.00017482518160250038,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 20,
+        "hear": 112,
+        "recap": 130,
+        "detail": 18,
+        "encode": 128,
+        "concern": 243,
+        "ask": 186,
+        "recall": 108,
+        "other": 100,
+        "start": 60,
+        "reject": 56,
+        "free": 126,
+        "first": 396,
+        "hroute": 256,
+        "emotion": 90,
+        "summary": 40,
+        "change": 48,
+        "voice": 112,
+        "chat": 40,
+        "router": 112
+      },
+      "positions": 182416,
+      "scored": 41157,
+      "codes": 2334,
+      "spans": 1597,
+      "padded": 233493,
+      "signature": "9830c0da7a050486e72e83a409efd5a49f737d4d281d39afedf11045237822a2",
+      "targets": "61de19fc16ce2f0a943f193ab25105c4ecc8ccabfd7d83a6c9ede8b9c02304cb",
+      "stream": "dce810d07b08a76d165acede519d6c4f7d79cd135e546bed44cfc418dc7e7815",
+      "unique": 4260
+    },
+    {
+      "step": 512,
+      "train": 0.4441042794704662,
+      "sec": 801.2190988090006,
+      "dev": {
+        "first": {
+          "text": 0.16745591163635254,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.19707703590393066,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.21981775760650635,
+          "prefix": null,
+          "boundary": 0.8333333134651184
+        },
+        "ask": {
+          "text": 0.33943048119544983,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.3659362196922302,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.22397664189338684,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 1.8663873672485352,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 3.0590188544010743e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.11469117552042007,
+          "prefix": 0.002555628539994359,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0009725817362777889,
+          "prefix": 0.001006445731036365,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.1893470734357834,
+          "prefix": 0.0004489784478209913
+        },
+        "encode": {
+          "text": 0.0001639050169615075,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 35,
+        "hear": 245,
+        "recap": 260,
+        "detail": 24,
+        "encode": 224,
+        "concern": 621,
+        "ask": 318,
+        "recall": 216,
+        "other": 195,
+        "start": 108,
+        "reject": 96,
+        "free": 216,
+        "first": 792,
+        "hroute": 384,
+        "emotion": 130,
+        "summary": 135,
+        "change": 120,
+        "voice": 176,
+        "chat": 130,
+        "router": 208
+      },
+      "positions": 367355,
+      "scored": 84353,
+      "codes": 4765,
+      "spans": 3220,
+      "padded": 469046,
+      "signature": "c68a762900186ec3b64124c89f9f31dcebb1d260cdfa7f33a1215505f160b927",
+      "targets": "ed2ce3c240ed640575a644f3241aa99ae6aed9f7bf64ad5246792b0e933ff4c7",
+      "stream": "6cfde7af14ae92cea21176f554f25f5a061f0b92b1fbe83c07d6011a2f343573",
+      "unique": 7704
+    },
+    {
+      "step": 768,
+      "train": 0.2690523026697721,
+      "sec": 1122.137674550002,
+      "dev": {
+        "first": {
+          "text": 0.1311577707529068,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.12112212926149368,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.1875208169221878,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.19243639707565308,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.21899254620075226,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.4129878282546997,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.8353838920593262,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 4.076850018464029e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.11803767085075378,
+          "prefix": 0.013336964882910252,
+          "boundary": 0.8999999761581421
+        },
+        "recall": {
+          "text": 0.03717944025993347,
+          "prefix": 0.00023323461937252432,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.1979321390390396,
+          "prefix": 0.0004903283552266657
+        },
+        "encode": {
+          "text": 0.00015912037633825094,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 55,
+        "hear": 343,
+        "recap": 330,
+        "detail": 36,
+        "encode": 368,
+        "concern": 972,
+        "ask": 480,
+        "recall": 315,
+        "other": 305,
+        "start": 180,
+        "reject": 152,
+        "free": 288,
+        "first": 1200,
+        "hroute": 608,
+        "emotion": 220,
+        "summary": 195,
+        "change": 152,
+        "voice": 384,
+        "chat": 190,
+        "router": 288
+      },
+      "positions": 544042,
+      "scored": 128160,
+      "codes": 7100,
+      "spans": 4860,
+      "padded": 691705,
+      "signature": "74cf87f7ef010bd8a29a4ccfc21d449a8838a945c49264426257655548de6ffa",
+      "targets": "e4c67ec375fad112675dfca4b783d98dcea4403a83d4eb8045bac3cf3021b644",
+      "stream": "873acfd8d325f3b3c6cbf7d4b98d2f491dd22ad3a6d789038c22e415385c74eb",
+      "unique": 11076
+    },
+    {
+      "step": 1024,
+      "train": 0.2494570848022775,
+      "sec": 1490.936227061,
+      "dev": {
+        "first": {
+          "text": 0.11175234615802765,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.17216993868350983,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.19205524027347565,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.19055378437042236,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.19547569751739502,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.14770883321762085,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.412847638130188,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.847306702984497e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.10073483735322952,
+          "prefix": 0.0010857224697247148,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0008153029484674335,
+          "prefix": 0.00046794911031611264,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.1903035044670105,
+          "prefix": 0.0025217195507138968
+        },
+        "encode": {
+          "text": 0.00018378670210950077,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 80,
+        "hear": 469,
+        "recap": 440,
+        "detail": 42,
+        "encode": 512,
+        "concern": 1224,
+        "ask": 630,
+        "recall": 423,
+        "other": 425,
+        "start": 372,
+        "reject": 208,
+        "free": 378,
+        "first": 1620,
+        "hroute": 768,
+        "emotion": 250,
+        "summary": 225,
+        "change": 184,
+        "voice": 512,
+        "chat": 270,
+        "router": 448
+      },
+      "positions": 724142,
+      "scored": 168993,
+      "codes": 9588,
+      "spans": 6597,
+      "padded": 922265,
+      "signature": "bb700b2d3f0701592a2e2020dca4dd144003b83054143cdc252b1ef1a2f79c5a",
+      "targets": "0132847f603c94ae4bd90204e7a9ac604fa8295b40a40c2d2209949b9fe5868b",
+      "stream": "446a9fa3577f5512e5645aeacb7fa0c5087165e920de0bcc601e0f8df12c0f26",
+      "unique": 14316
+    },
+    {
+      "step": 1280,
+      "train": 0.28082331153238016,
+      "sec": 1860.6590529410023,
+      "dev": {
+        "first": {
+          "text": 0.10827723145484924,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.10200000554323196,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.11290587484836578,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.23019003868103027,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.23613205552101135,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.1829022914171219,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.17451155185699463,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.0525292054808233e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.08593891561031342,
+          "prefix": 0.01635323092341423,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0011812380980700254,
+          "prefix": 0.0003921888710465282,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.20505477488040924,
+          "prefix": 0.000284080917481333
+        },
+        "encode": {
+          "text": 0.00035693219979293644,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 125,
+        "hear": 588,
+        "recap": 550,
+        "detail": 78,
+        "encode": 592,
+        "concern": 1458,
+        "ask": 762,
+        "recall": 540,
+        "other": 490,
+        "start": 468,
+        "reject": 264,
+        "free": 486,
+        "first": 2064,
+        "hroute": 912,
+        "emotion": 360,
+        "summary": 305,
+        "change": 272,
+        "voice": 576,
+        "chat": 380,
+        "router": 496
+      },
+      "positions": 904870,
+      "scored": 212282,
+      "codes": 12913,
+      "spans": 8249,
+      "padded": 1152852,
+      "signature": "6fdc23f050e5391b5cacb2b31c68f77124eadd8c80324b395d537ae704917e55",
+      "targets": "f8f38253e987184340affb67731d4ac33cbdc3992162dd3f2360cc352d8ee80e",
+      "stream": "19a8ad9f1ac43ae94d329961167f7c9a4838f08c4165d049e026b3ed03a607eb",
+      "unique": 17211
+    },
+    {
+      "step": 1536,
+      "train": 0.2546799209556426,
+      "sec": 2081.6958494400023,
+      "dev": {
+        "first": {
+          "text": 0.11345963925123215,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.10990573465824127,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.16270285844802856,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.200675830245018,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.19116851687431335,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.09108045697212219,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.10489251464605331,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 8.62785327626625e-06,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.08556246757507324,
+          "prefix": 0.0007267429027706385,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0008635269477963448,
+          "prefix": 0.00019580437219701707,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.176731675863266,
+          "prefix": 0.0003316911170259118
+        },
+        "encode": {
+          "text": 0.00031736583332531154,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 160,
+        "hear": 728,
+        "recap": 665,
+        "detail": 114,
+        "encode": 720,
+        "concern": 1764,
+        "ask": 912,
+        "recall": 639,
+        "other": 560,
+        "start": 636,
+        "reject": 296,
+        "free": 612,
+        "first": 2316,
+        "hroute": 1104,
+        "emotion": 440,
+        "summary": 345,
+        "change": 352,
+        "voice": 672,
+        "chat": 500,
+        "router": 592
+      },
+      "positions": 1084984,
+      "scored": 252673,
+      "codes": 15884,
+      "spans": 9804,
+      "padded": 1387946,
+      "signature": "c37a8afd9dd78ab5bff6aa6c4c450d7ca6451548f261039bff4b9ff5a1f91e22",
+      "targets": "b26be7e64581967fe3e0ff99e395aaaad423f2f7e4d055061916847791e20f11",
+      "stream": "41ad38d1947784e1935c1400a2409865cf30baf35f94c0a13091b8dc685b40b5",
+      "unique": 20098
+    },
+    {
+      "step": 1792,
+      "train": 0.19756525860918628,
+      "sec": 2279.340974298,
+      "dev": {
+        "first": {
+          "text": 0.1047968789935112,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.10205841809511185,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.10132283717393875,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.17609062790870667,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.16104656457901,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.11789897084236145,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.06883212924003601,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 4.2521340219536796e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.07908352464437485,
+          "prefix": 0.0008053360506892204,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0007660919800400734,
+          "prefix": 0.00016570044681429863,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.200118750333786,
+          "prefix": 0.0004439139738678932
+        },
+        "encode": {
+          "text": 0.0001516376796644181,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 185,
+        "hear": 938,
+        "recap": 730,
+        "detail": 126,
+        "encode": 800,
+        "concern": 2097,
+        "ask": 1086,
+        "recall": 720,
+        "other": 655,
+        "start": 732,
+        "reject": 336,
+        "free": 738,
+        "first": 2616,
+        "hroute": 1360,
+        "emotion": 490,
+        "summary": 390,
+        "change": 416,
+        "voice": 848,
+        "chat": 560,
+        "router": 704
+      },
+      "positions": 1268031,
+      "scored": 293757,
+      "codes": 18096,
+      "spans": 11365,
+      "padded": 1630745,
+      "signature": "c91a619c66ec1fc5c64f5c9f0a69a525089b85b29296caa19e029a129ca076e7",
+      "targets": "2122fee2f1ea9c1ddf87945aa3ffce19539913d5366b6ff650b111b474cd37b7",
+      "stream": "dfa8267cb4f520ab3177bb6eb2a29b7a3ecaa0f3f3ad9bb55df66cc5c4681628",
+      "unique": 23169
+    },
+    {
+      "step": 2048,
+      "train": 0.14486931882437246,
+      "sec": 2450.195800189991,
+      "dev": {
+        "first": {
+          "text": 0.10181435197591782,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.12318065017461777,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.132924884557724,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.18347011506557465,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.1962023377418518,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.08257009088993073,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.16236861050128937,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.4727615962328855e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.09908707439899445,
+          "prefix": 0.000690691580530256,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0007712422520853579,
+          "prefix": 0.0001401048939442262,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.17622336745262146,
+          "prefix": 0.0003955732681788504
+        },
+        "encode": {
+          "text": 8.458844240522012e-05,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 205,
+        "hear": 1050,
+        "recap": 830,
+        "detail": 132,
+        "encode": 1008,
+        "concern": 2394,
+        "ask": 1194,
+        "recall": 828,
+        "other": 745,
+        "start": 828,
+        "reject": 344,
+        "free": 864,
+        "first": 3108,
+        "hroute": 1696,
+        "emotion": 560,
+        "summary": 435,
+        "change": 496,
+        "voice": 1008,
+        "chat": 590,
+        "router": 768
+      },
+      "positions": 1439107,
+      "scored": 334042,
+      "codes": 20369,
+      "spans": 13054,
+      "padded": 1849161,
+      "signature": "1cf28ba9072a112334dc3ac620c0c77e1fe7643cf68c82c0f15dbbe15df29829",
+      "targets": "2eee022281c6dc736470a1a32f503bb96dd812fcf00280d50ac714d7e38dcaf1",
+      "stream": "abc5d613dcfc0d5cc00b46b9ce6f40036b9b8cd3e2a645148ecdf55457ab4a64",
+      "unique": 26394
+    },
+    {
+      "step": 2304,
+      "train": 0.20486391137372542,
+      "sec": 2637.5102461969946,
+      "dev": {
+        "first": {
+          "text": 0.09851127862930298,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.09048230201005936,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.09624817967414856,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.14612779021263123,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.1727229654788971,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.10417155921459198,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.109932079911232,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.3326746739039663e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.07161390781402588,
+          "prefix": 0.0006501527968794107,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0005426306743174791,
+          "prefix": 0.00014146250032354146,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.1774066537618637,
+          "prefix": 0.0007391757681034505
+        },
+        "encode": {
+          "text": 0.00014913383347447962,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 225,
+        "hear": 1134,
+        "recap": 950,
+        "detail": 132,
+        "encode": 1120,
+        "concern": 2682,
+        "ask": 1338,
+        "recall": 954,
+        "other": 825,
+        "start": 948,
+        "reject": 392,
+        "free": 918,
+        "first": 3600,
+        "hroute": 2000,
+        "emotion": 610,
+        "summary": 490,
+        "change": 544,
+        "voice": 1152,
+        "chat": 690,
+        "router": 816
+      },
+      "positions": 1615283,
+      "scored": 375889,
+      "codes": 22856,
+      "spans": 14782,
+      "padded": 2071791,
+      "signature": "3f4fc0a440c734b90823f5e6ba88cb9ab6f8dcb93f218a37e6d847a2b0cf9a9b",
+      "targets": "e751a250643602ac61f3223ac5d39a7981e6d834da0e8cf9ae8cc3174ec4db87",
+      "stream": "3522d26f189f412d5470ef6bcf1bcb4fe2a55a550d82c74419e2c1fd777e7435",
+      "unique": 29524
+    },
+    {
+      "step": 2560,
+      "train": 0.1766905282044424,
+      "sec": 2818.0061884809984,
+      "dev": {
+        "first": {
+          "text": 0.10707221925258636,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.08638833463191986,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.09607678651809692,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.13455218076705933,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.15742391347885132,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.05448085069656372,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.08942189812660217,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 9.263620086130686e-06,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.05424490571022034,
+          "prefix": 0.0005835049669258296,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0005286092637106776,
+          "prefix": 8.234575943788514e-05,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.18200336396694183,
+          "prefix": 0.0007611985784024
+        },
+        "encode": {
+          "text": 0.00012050627992721274,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 255,
+        "hear": 1239,
+        "recap": 1060,
+        "detail": 156,
+        "encode": 1248,
+        "concern": 2871,
+        "ask": 1494,
+        "recall": 1062,
+        "other": 915,
+        "start": 1164,
+        "reject": 432,
+        "free": 990,
+        "first": 4044,
+        "hroute": 2320,
+        "emotion": 700,
+        "summary": 540,
+        "change": 600,
+        "voice": 1216,
+        "chat": 750,
+        "router": 880
+      },
+      "positions": 1788539,
+      "scored": 416985,
+      "codes": 26026,
+      "spans": 16540,
+      "padded": 2290367,
+      "signature": "98fa54c56261ff5b37de3b79ae2338c680fc399664efa2f7d2eb222a0aef6562",
+      "targets": "2f9d662034f223b9216d6243f3310d981281e3160d61e94219ee1aa592d7d50c",
+      "stream": "30496a3ff28f99ba7e5ec95d066ca923831fafd51f1cab801b6551f6877b4b11",
+      "unique": 32560
+    },
+    {
+      "step": 2816,
+      "train": 0.15808309532905473,
+      "sec": 3030.142670164001,
+      "dev": {
+        "first": {
+          "text": 0.09876400977373123,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.10167285054922104,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.10367195308208466,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.13505831360816956,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.1475207507610321,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.08361145108938217,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.08529911935329437,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.117600822908571e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.08380107581615448,
+          "prefix": 0.0003430800570640713,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0005545106250792742,
+          "prefix": 8.731202251510695e-05,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.1698223203420639,
+          "prefix": 0.0003417919797357172
+        },
+        "encode": {
+          "text": 0.00015541883476544172,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 275,
+        "hear": 1302,
+        "recap": 1190,
+        "detail": 156,
+        "encode": 1344,
+        "concern": 3141,
+        "ask": 1674,
+        "recall": 1143,
+        "other": 995,
+        "start": 1356,
+        "reject": 480,
+        "free": 1080,
+        "first": 4404,
+        "hroute": 2544,
+        "emotion": 810,
+        "summary": 610,
+        "change": 672,
+        "voice": 1376,
+        "chat": 800,
+        "router": 976
+      },
+      "positions": 1965423,
+      "scored": 459260,
+      "codes": 29161,
+      "spans": 18210,
+      "padded": 2511177,
+      "signature": "5bae1189efc2b8a92b93bea8334739e9b4c3a08bf0fb87f858043209953dd0cc",
+      "targets": "6fc937857f10d3043a641b61694936aaad9cc5427ec192f9a311e68bc3794d97",
+      "stream": "8a4430166101bbf447281c961606fc38962025594de97a35a029d508921c63dc",
+      "unique": 35347
+    },
+    {
+      "step": 3072,
+      "train": 0.15497065108025115,
+      "sec": 3233.7375097409968,
+      "dev": {
+        "first": {
+          "text": 0.1104956567287445,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.09595927596092224,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.10680563747882843,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.14077909290790558,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.14163939654827118,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.05553117394447327,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.08223140984773636,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.313802658842178e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.05918475612998009,
+          "prefix": 0.00032976927468553185,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0004438866744749248,
+          "prefix": 6.932879477972165e-05,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.17734555900096893,
+          "prefix": 0.0002544081362430006
+        },
+        "encode": {
+          "text": 0.00010085470421472564,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 305,
+        "hear": 1407,
+        "recap": 1285,
+        "detail": 162,
+        "encode": 1440,
+        "concern": 3447,
+        "ask": 1842,
+        "recall": 1269,
+        "other": 1085,
+        "start": 1416,
+        "reject": 552,
+        "free": 1116,
+        "first": 4824,
+        "hroute": 2816,
+        "emotion": 950,
+        "summary": 660,
+        "change": 712,
+        "voice": 1520,
+        "chat": 860,
+        "router": 1024
+      },
+      "positions": 2144254,
+      "scored": 501284,
+      "codes": 31827,
+      "spans": 19910,
+      "padded": 2740633,
+      "signature": "744d7a6507ea32b148314138c1b9e9e1e7fdc7dcf00875143d7caa69b8392203",
+      "targets": "59ec5ece46f3f7b4ae64a6cf5269ec06375bf5963e30704f373f9f06d1f89f16",
+      "stream": "87417dc7c61759c71412b864a4d4bab667075d46419b85677ac145e677a67b50",
+      "unique": 38265
+    },
+    {
+      "step": 3328,
+      "train": 0.18106520609732044,
+      "sec": 3413.2932130909903,
+      "dev": {
+        "first": {
+          "text": 0.10564801096916199,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.09338396042585373,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.10279909521341324,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.13272714614868164,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.13530097901821136,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.045469362288713455,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.06594788283109665,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 2.0380563000799157e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.0441998727619648,
+          "prefix": 0.0003059571608901024,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.00042251480044797063,
+          "prefix": 6.571728590643033e-05,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.17111776769161224,
+          "prefix": 0.00022615461784880608
+        },
+        "encode": {
+          "text": 9.330332250101492e-05,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 320,
+        "hear": 1596,
+        "recap": 1375,
+        "detail": 186,
+        "encode": 1552,
+        "concern": 3699,
+        "ask": 1986,
+        "recall": 1431,
+        "other": 1170,
+        "start": 1512,
+        "reject": 576,
+        "free": 1206,
+        "first": 5292,
+        "hroute": 2976,
+        "emotion": 1050,
+        "summary": 710,
+        "change": 768,
+        "voice": 1600,
+        "chat": 960,
+        "router": 1072
+      },
+      "positions": 2322552,
+      "scored": 542668,
+      "codes": 34595,
+      "spans": 21699,
+      "padded": 2970223,
+      "signature": "a80ea2a75b46d6da7053f7c908aa8f1f2cb74afd62f2831b43731f27a39bd851",
+      "targets": "13237483f50fc7c6d84764118696c0936506897ff42dd6f1d730d9fed5fddb01",
+      "stream": "1242f7ddbf9c73816198d941ec4dc0cc223292e86e103e33e2c022217a40c65b",
+      "unique": 41050
+    },
+    {
+      "step": 3584,
+      "train": 0.18205378232176123,
+      "sec": 3607.329755023995,
+      "dev": {
+        "first": {
+          "text": 0.09538403898477554,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "concern": {
+          "text": 0.09138660877943039,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hear": {
+          "text": 0.1035843938589096,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "ask": {
+          "text": 0.12412481009960175,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "other": {
+          "text": 0.13521359860897064,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "recap": {
+          "text": 0.05759396776556969,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "thanks": {
+          "text": 0.06561475992202759,
+          "prefix": null,
+          "boundary": 1.0
+        },
+        "hroute": {
+          "text": 1.3768873031949624e-05,
+          "prefix": null
+        },
+        "start": {
+          "text": 0.05469143018126488,
+          "prefix": 0.00027067732298746705,
+          "boundary": 1.0
+        },
+        "recall": {
+          "text": 0.0003628022677730769,
+          "prefix": 7.171298784669489e-05,
+          "boundary": 1.0
+        },
+        "summary": {
+          "text": 0.16769063472747803,
+          "prefix": 0.00020212413801345974
+        },
+        "encode": {
+          "text": 0.00010315849795006216,
+          "prefix": null
+        }
+      },
+      "examples": {
+        "thanks": 355,
+        "hear": 1694,
+        "recap": 1495,
+        "detail": 192,
+        "encode": 1664,
+        "concern": 4014,
+        "ask": 2100,
+        "recall": 1557,
+        "other": 1280,
+        "start": 1632,
+        "reject": 608,
+        "free": 1242,
+        "first": 5700,
+        "hroute": 3264,
+        "emotion": 1100,
+        "summary": 755,
+        "change": 864,
+        "voice": 1664,
+        "chat": 1050,
+        "router": 1168
+      },
+      "positions": 2504133,
+      "scored": 582748,
+      "codes": 37278,
+      "spans": 23371,
+      "padded": 3200565,
+      "signature": "31bf6d06b0f2bc6307b7a925e494b2b2ac47b0b943e06f970dccb793f8069480",
+      "targets": "91e90ecde4c7e25fb5658e37c4e1675a56158d7c86bce4c7e9a4c39d785d9631",
+      "stream": "94aa15db84fcba8fcae72a8205d0f368147bd4667d6afe910358be786b48bfe3",
+      "unique": 44004
+    }
+  ]
+}

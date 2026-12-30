@@ -1,0 +1,30 @@
+{
+  "path": "rename-r1-71.pt",
+  "split": "dev",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "torch": "2.16.0+cpu",
+  "real": {
+    "n": 872,
+    "dialogs": 218,
+    "chars": 19915,
+    "bits_per_char": 4.579510200740622,
+    "advantage_nats": 7.939319476165249,
+    "retrieval4": 0.698394495412844
+  },
+  "delayed": {
+    "n": 781,
+    "valid_original": 0.9859154929577465,
+    "recall_original": 0.615877080665813,
+    "bare_repeat": 0.03201024327784891,
+    "valid_swap": 0.9833546734955185,
+    "recall_swap": 0.6959026888604354,
+    "both_swap": 0.5710627400768246,
+    "forced_prefix_both": 1.0,
+    "forced_prefix_margin": 34.21629653428032
+  }
+}

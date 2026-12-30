@@ -1,0 +1,347 @@
+{
+  "seed": 10873,
+  "draws": 5000,
+  "direction": "first minus second",
+  "comparisons": {
+    "shift-post_vs_pointer-post": {
+      "real_delta_bits_per_char": {
+        "estimate": 0.025722367616657055,
+        "interval": [
+          0.0023550327146382283,
+          0.04979836258631316
+        ],
+        "omit_each_speaker_range": [
+          0.009011707046780388,
+          0.04213112401186963
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": -0.017857142857142856,
+        "interval": [
+          -0.04974489795918367,
+          0.014062499999999535
+        ],
+        "omit_each_speaker_range": [
+          -0.025602409638554216,
+          -0.01056338028169014
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.15501905972045743,
+        "interval": [
+          0.1181702668360864,
+          0.19186785260482847
+        ],
+        "gains": 176,
+        "losses": 54
+      }
+    },
+    "shift-post_vs_base-post": {
+      "real_delta_bits_per_char": {
+        "estimate": -0.2823610207803615,
+        "interval": [
+          -0.3278374667949283,
+          -0.23770989000580994
+        ],
+        "omit_each_speaker_range": [
+          -0.2946537236822449,
+          -0.26961963838729625
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": 0.12244897959183673,
+        "interval": [
+          0.08163265306122448,
+          0.16454081632653061
+        ],
+        "omit_each_speaker_range": [
+          0.09939759036144578,
+          0.13922155688622753
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.820838627700127,
+        "interval": [
+          0.7941550190597204,
+          0.8462515883100381
+        ],
+        "gains": 646,
+        "losses": 0
+      }
+    },
+    "pointer-post_vs_base-post": {
+      "real_delta_bits_per_char": {
+        "estimate": -0.3080833883970185,
+        "interval": [
+          -0.35377708606283054,
+          -0.2658867114783682
+        ],
+        "omit_each_speaker_range": [
+          -0.3178895198866773,
+          -0.29881931187541466
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": 0.14030612244897958,
+        "interval": [
+          0.10204081632653061,
+          0.18112244897959184
+        ],
+        "omit_each_speaker_range": [
+          0.125,
+          0.15119760479041916
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.6658195679796697,
+        "interval": [
+          0.6327827191867853,
+          0.6988564167725541
+        ],
+        "gains": 524,
+        "losses": 0
+      }
+    },
+    "base-post_vs_base-human": {
+      "real_delta_bits_per_char": {
+        "estimate": 1.1954388800282871,
+        "interval": [
+          1.1504186909063563,
+          1.2417186679296073
+        ],
+        "omit_each_speaker_range": [
+          1.162367135002316,
+          1.2231051133571968
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": -0.1951530612244898,
+        "interval": [
+          -0.23596938775510204,
+          -0.1568877551020408
+        ],
+        "omit_each_speaker_range": [
+          -0.20930232558139536,
+          -0.16725352112676056
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "pointer-post_vs_pointer-human": {
+      "real_delta_bits_per_char": {
+        "estimate": 1.0085814281958883,
+        "interval": [
+          0.9711349401386038,
+          1.0474719955273113
+        ],
+        "omit_each_speaker_range": [
+          0.9754867594624465,
+          1.0382698761634888
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": -0.10714285714285714,
+        "interval": [
+          -0.1377551020408163,
+          -0.07777423469387802
+        ],
+        "omit_each_speaker_range": [
+          -0.11918604651162791,
+          -0.09431137724550898
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.662007623888183,
+        "interval": [
+          0.6302096569250317,
+          0.6950444726810674
+        ],
+        "gains": 521,
+        "losses": 0
+      }
+    },
+    "shift-post_vs_shift-human": {
+      "real_delta_bits_per_char": {
+        "estimate": 1.0337438428424732,
+        "interval": [
+          0.9934037591216338,
+          1.0748285029478941
+        ],
+        "omit_each_speaker_range": [
+          1.004949961282037,
+          1.0667432032331758
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": -0.11862244897959184,
+        "interval": [
+          -0.15433673469387754,
+          -0.08418367346938775
+        ],
+        "omit_each_speaker_range": [
+          -0.1301169590643275,
+          -0.09968354430379747
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.8055908513341804,
+        "interval": [
+          0.7763659466327827,
+          0.8335451080050826
+        ],
+        "gains": 637,
+        "losses": 3
+      }
+    },
+    "rename_vs_shift-post": {
+      "real_delta_bits_per_char": {
+        "estimate": -0.009045680163503185,
+        "interval": [
+          -0.019866324091111144,
+          0.0014873092221520728
+        ],
+        "omit_each_speaker_range": [
+          -0.013844468294542915,
+          -0.004244876888076867
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": 0.030612244897959183,
+        "interval": [
+          0.007653061224489796,
+          0.05357142857142857
+        ],
+        "omit_each_speaker_range": [
+          0.023255813953488372,
+          0.03765060240963856
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": -0.24015247776365947,
+        "interval": [
+          -0.2795425667090216,
+          -0.20076238881829733
+        ],
+        "gains": 54,
+        "losses": 243
+      }
+    },
+    "replay_vs_shift-post": {
+      "real_delta_bits_per_char": {
+        "estimate": -0.9081606616417641,
+        "interval": [
+          -0.9437426309075707,
+          -0.8737843656324251
+        ],
+        "omit_each_speaker_range": [
+          -0.9385347867452157,
+          -0.8830683108628875
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": 0.08545918367346939,
+        "interval": [
+          0.05229591836734694,
+          0.11862244897959184
+        ],
+        "omit_each_speaker_range": [
+          0.06487341772151899,
+          0.09939759036144578
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": 0.0012706480304955528,
+        "interval": [
+          -0.021632782719186776,
+          0.025412960609911054
+        ],
+        "gains": 46,
+        "losses": 45
+      }
+    },
+    "both_vs_shift-post": {
+      "real_delta_bits_per_char": {
+        "estimate": -0.907354963835723,
+        "interval": [
+          -0.9429615095312721,
+          -0.872648441189779
+        ],
+        "omit_each_speaker_range": [
+          -0.9379541148058435,
+          -0.8838447699571509
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": 0.08928571428571429,
+        "interval": [
+          0.05739795918367347,
+          0.12244897959183673
+        ],
+        "omit_each_speaker_range": [
+          0.06962025316455696,
+          0.10391566265060241
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": -0.28589580686149935,
+        "interval": [
+          -0.32655654383735705,
+          -0.24650571791613723
+        ],
+        "gains": 50,
+        "losses": 275
+      }
+    },
+    "without-gain_vs_shift-post": {
+      "real_delta_bits_per_char": {
+        "estimate": 0.11035110339118125,
+        "interval": [
+          0.09270879233873143,
+          0.12992704888617534
+        ],
+        "omit_each_speaker_range": [
+          0.09972643691412832,
+          0.12347190178153304
+        ]
+      },
+      "real_delta_retrieval": {
+        "estimate": -0.04974489795918367,
+        "interval": [
+          -0.07270408163265306,
+          -0.02806122448979592
+        ],
+        "omit_each_speaker_range": [
+          -0.056338028169014086,
+          -0.04491017964071856
+        ]
+      },
+      "delayed_delta_both": {
+        "n": 787,
+        "estimate": -0.820838627700127,
+        "interval": [
+          -0.8462515883100381,
+          -0.7941550190597204
+        ],
+        "gains": 0,
+        "losses": 646
+      }
+    }
+  }
+}

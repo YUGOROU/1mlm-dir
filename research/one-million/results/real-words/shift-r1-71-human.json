@@ -1,0 +1,37 @@
+{
+  "n": 139,
+  "distance": {
+    "3": 103,
+    "5": 36
+  },
+  "forced_both": 1.0,
+  "forced_margin": 20.019884806015803,
+  "original": {
+    "valid": 0.9928057553956835,
+    "contains": 0.09352517985611511,
+    "bare": 0.0,
+    "matched": 0.09352517985611511
+  },
+  "changed": {
+    "valid": 0.9856115107913669,
+    "contains": 0.08633093525179857,
+    "bare": 0.0,
+    "matched": 0.08633093525179857
+  },
+  "paired": {
+    "valid": 0.9784172661870504,
+    "contains": 0.05755395683453238,
+    "bare": 0.0,
+    "matched": 0.05755395683453238
+  },
+  "median_lead": 6.0,
+  "seed": 990872,
+  "file": "shift-r1-71-human.pt",
+  "split": "test",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  }
+}

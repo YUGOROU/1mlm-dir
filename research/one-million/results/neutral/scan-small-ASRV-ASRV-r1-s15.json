@@ -1,0 +1,605 @@
+{
+  "path": "scan-small-ASRV-ASRV-r1-s15.pt",
+  "n": 128,
+  "seed": 861145,
+  "metrics": {
+    "none": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9772135416666666,
+        "all": 99,
+        "session": 0.7734375,
+        "first_error_free": [
+          1.0,
+          0.796875,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.7734375
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 0.796875,
+          "update": 0.984375,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.9453125
+        },
+        "failures": [
+          {
+            "session": 12,
+            "step": "other",
+            "user": "お散歩会、集合場所は中央口に決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "集合場所",
+                "中央口"
+              ]
+            ]
+          },
+          {
+            "session": 15,
+            "step": "other",
+            "user": "お月見の移動手段はケーブルカーにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "お月見",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お月見",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ]
+          },
+          {
+            "session": 16,
+            "step": "other",
+            "user": "お散歩会の日程は再来週の火曜だよ。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ]
+          },
+          {
+            "session": 17,
+            "step": "other",
+            "user": "お月見、飲み物はぶどうジュースに決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "お月見",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お月見",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ]
+          },
+          {
+            "session": 24,
+            "step": "other",
+            "user": "お散歩会は再来週の火曜にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ]
+          },
+          {
+            "session": 26,
+            "step": "other",
+            "user": "工場見学の集合時間は十時十五分にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "十時十五分"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "十時十五分"
+              ]
+            ]
+          },
+          {
+            "session": 34,
+            "step": "other",
+            "user": "陶芸体験の集合時間を午後一時半に変えよう。",
+            "truth": [
+              [
+                "HEARD",
+                "陶芸体験",
+                "集合時間",
+                "午後一時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "陶芸体験",
+                "集合時間",
+                "午後一時半"
+              ]
+            ]
+          },
+          {
+            "session": 38,
+            "step": "other",
+            "user": "リハーサルの同行者はユイさんで決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "リハーサル",
+                "同行者",
+                "ユイさん"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "リハーサル",
+                "同行者",
+                "ユイさん"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.90625,
+        "quote": 1.0,
+        "list16": 0.921875,
+        "ellipsis": 0.9140625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "fields": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 0.921875,
+        "ellipsis": 0.9140625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "output": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9772135416666666,
+        "all": 99,
+        "session": 0.7734375,
+        "first_error_free": [
+          1.0,
+          0.796875,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.78125,
+          0.7734375
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 0.796875,
+          "update": 0.984375,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.9453125
+        },
+        "failures": [
+          {
+            "session": 12,
+            "step": "other",
+            "user": "お散歩会、集合場所は中央口に決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "集合場所",
+                "中央口"
+              ]
+            ]
+          },
+          {
+            "session": 15,
+            "step": "other",
+            "user": "お月見の移動手段はケーブルカーにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "お月見",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お月見",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ]
+          },
+          {
+            "session": 16,
+            "step": "other",
+            "user": "お散歩会の日程は再来週の火曜だよ。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ]
+          },
+          {
+            "session": 17,
+            "step": "other",
+            "user": "お月見、飲み物はぶどうジュースに決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "お月見",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お月見",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ]
+          },
+          {
+            "session": 24,
+            "step": "other",
+            "user": "お散歩会は再来週の火曜にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "お散歩会",
+                "日程",
+                "再来週の火曜"
+              ]
+            ]
+          },
+          {
+            "session": 26,
+            "step": "other",
+            "user": "工場見学の集合時間は十時十五分にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "十時十五分"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "十時十五分"
+              ]
+            ]
+          },
+          {
+            "session": 34,
+            "step": "other",
+            "user": "陶芸体験の集合時間を午後一時半に変えよう。",
+            "truth": [
+              [
+                "HEARD",
+                "陶芸体験",
+                "集合時間",
+                "午後一時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "陶芸体験",
+                "集合時間",
+                "午後一時半"
+              ]
+            ]
+          },
+          {
+            "session": 38,
+            "step": "other",
+            "user": "リハーサルの同行者はユイさんで決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "リハーサル",
+                "同行者",
+                "ユイさん"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "リハーサル",
+                "同行者",
+                "ユイさん"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.90625,
+        "quote": 1.0,
+        "list16": 0.921875,
+        "ellipsis": 0.9140625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "both": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 0.921875,
+        "ellipsis": 0.9140625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "shared": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.9921875,
+        "quote": 1.0,
+        "list16": 0.921875,
+        "ellipsis": 0.9140625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    }
+  }
+}

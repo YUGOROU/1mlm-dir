@@ -1,0 +1,102 @@
+{
+  "stage": "pre",
+  "seed": 81,
+  "stream": 421,
+  "steps": 1536,
+  "peak": 0.002,
+  "warmup": 153,
+  "sampling": {
+    "pre": [
+      1,
+      12
+    ]
+  },
+  "speech": {
+    "learned": 739764,
+    "frozen": 39,
+    "buffers": 14,
+    "total": 739817
+  },
+  "joint": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "lex_hash": "904b9cb0d65d68ccc5deb4c5cc827d6104f5441808d47a986ac2e2e6d8bc1973",
+  "records": "work/replicate/scan-small-ASRV-ASRV-r1-s15.pt",
+  "scale": 1.5,
+  "modes": [
+    "shift",
+    "scan"
+  ],
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "lex_size": 1368,
+  "curve": [
+    {
+      "step": 384,
+      "train": {
+        "pre": 3.7562361145993313
+      },
+      "dev": {
+        "pre": 2.7601525217441503
+      },
+      "sec": 358.97370037300016,
+      "rows": {
+        "pre": 4608
+      },
+      "tokens": 318984,
+      "padded": 359712,
+      "scored": 310258
+    },
+    {
+      "step": 768,
+      "train": {
+        "pre": 2.5057972033464186
+      },
+      "dev": {
+        "pre": 2.224992723887777
+      },
+      "sec": 677.0830490839999,
+      "rows": {
+        "pre": 9216
+      },
+      "tokens": 642792,
+      "padded": 724800,
+      "scored": 625343
+    },
+    {
+      "step": 1152,
+      "train": {
+        "pre": 2.1456805400229073
+      },
+      "dev": {
+        "pre": 2.0311576354679803
+      },
+      "sec": 1047.7863752869998,
+      "rows": {
+        "pre": 13824
+      },
+      "tokens": 953390,
+      "padded": 1075752,
+      "scored": 927221
+    },
+    {
+      "step": 1536,
+      "train": {
+        "pre": 1.9792357695097746
+      },
+      "dev": {
+        "pre": 1.9120633731334669
+      },
+      "sec": 1379.7513596959998,
+      "rows": {
+        "pre": 18432
+      },
+      "tokens": 1280252,
+      "padded": 1444236,
+      "scored": 1245353
+    }
+  ]
+}

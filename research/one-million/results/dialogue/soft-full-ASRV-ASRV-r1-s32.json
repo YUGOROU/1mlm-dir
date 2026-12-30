@@ -1,0 +1,283 @@
+{
+  "cfg": {
+    "kind": "soft",
+    "grammar": "ASRV-ASRV",
+    "size": "full",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 32,
+  "stream_seed": 215032,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 2400,
+  "batch": 24,
+  "peak": 0.0018,
+  "warmup": 160,
+  "proxy": false,
+  "params": {
+    "learned": 970165,
+    "frozen": 3199,
+    "buffers": 16,
+    "total": 973380
+  },
+  "decoder_positions": 574176,
+  "targets": 504252,
+  "reply_clauses": 111663,
+  "train_seconds": 827.8888614419993,
+  "curve": [
+    {
+      "step": 600,
+      "train_nll_token": 0.5161708557740915,
+      "elapsed": 255.99192815100105,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.875,
+          "first": 0.875,
+          "nats_per_clause": 0.45683420065677527,
+          "nats_per_reply": 0.4711102694272995
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.625,
+          "first": 0.84375,
+          "nats_per_clause": 0.4672190546989441,
+          "nats_per_reply": 1.4016571640968323
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.890625,
+          "first": 0.890625,
+          "nats_per_clause": 0.3710365442129282,
+          "nats_per_reply": 0.3768339902162552
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.765625,
+          "first": 0.765625,
+          "nats_per_clause": 1.0004210472106934,
+          "nats_per_reply": 1.0004210472106934
+        },
+        "now": {
+          "n": 128,
+          "em": 0.8359375,
+          "first": 0.8359375,
+          "nats_per_clause": 0.7953569740056992,
+          "nats_per_reply": 0.7953569740056992
+        },
+        "first": {
+          "n": 128,
+          "em": 0.125,
+          "first": 0.125,
+          "nats_per_clause": 1.0390555560588837,
+          "nats_per_reply": 1.0390555560588837
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.671875,
+          "first": 0.84375,
+          "nats_per_clause": 1.0309397675270258,
+          "nats_per_reply": 1.385325312614441
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.34375,
+          "first": 0.9375,
+          "nats_per_clause": 0.5042669624090195,
+          "nats_per_reply": 4.034135699272156
+        }
+      }
+    },
+    {
+      "step": 1200,
+      "train_nll_token": 0.06036258526051718,
+      "elapsed": 467.976208650005,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.14487108678528757,
+          "nats_per_reply": 0.1493983082473278
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.71875,
+          "first": 0.84375,
+          "nats_per_clause": 0.35346442461013794,
+          "nats_per_reply": 1.0603932738304138
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.921875,
+          "first": 0.921875,
+          "nats_per_clause": 0.3263597928560697,
+          "nats_per_reply": 0.3314591646194458
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.859375,
+          "first": 0.859375,
+          "nats_per_clause": 0.5114509761333466,
+          "nats_per_reply": 0.5114509761333466
+        },
+        "now": {
+          "n": 128,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.5395781099796295,
+          "nats_per_reply": 0.5395781099796295
+        },
+        "first": {
+          "n": 128,
+          "em": 0.0078125,
+          "first": 0.0078125,
+          "nats_per_clause": 1.0533745884895325,
+          "nats_per_reply": 1.0533745884895325
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.25580049115558,
+          "nats_per_reply": 0.34373190999031067
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.46875,
+          "first": 0.9375,
+          "nats_per_clause": 0.4399854987859726,
+          "nats_per_reply": 3.5198839902877808
+        }
+      }
+    },
+    {
+      "step": 1800,
+      "train_nll_token": 0.041224275622182324,
+      "elapsed": 661.6741335580009,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.921875,
+          "first": 0.921875,
+          "nats_per_clause": 0.15139805909359094,
+          "nats_per_reply": 0.15612924844026566
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.890625,
+          "first": 0.9375,
+          "nats_per_clause": 0.16976883014043173,
+          "nats_per_reply": 0.5093064904212952
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.921875,
+          "first": 0.921875,
+          "nats_per_clause": 0.23308749565711387,
+          "nats_per_reply": 0.2367294877767563
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.84375,
+          "first": 0.84375,
+          "nats_per_clause": 0.4968148171901703,
+          "nats_per_reply": 0.4968148171901703
+        },
+        "now": {
+          "n": 128,
+          "em": 0.9609375,
+          "first": 0.9609375,
+          "nats_per_clause": 0.5191046446561813,
+          "nats_per_reply": 0.5191046446561813
+        },
+        "first": {
+          "n": 128,
+          "em": 0.0,
+          "first": 0.0,
+          "nats_per_clause": 1.0921838581562042,
+          "nats_per_reply": 1.0921838581562042
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.9375,
+          "first": 0.9375,
+          "nats_per_clause": 0.1857064491094545,
+          "nats_per_reply": 0.24954304099082947
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.578125,
+          "first": 0.9375,
+          "nats_per_clause": 0.2591232433915138,
+          "nats_per_reply": 2.0729859471321106
+        }
+      }
+    },
+    {
+      "step": 2400,
+      "train_nll_token": 0.03444791499916298,
+      "elapsed": 825.7817836620015,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.9375,
+          "first": 0.9375,
+          "nats_per_clause": 0.1110643076174187,
+          "nats_per_reply": 0.11453506723046303
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.890625,
+          "first": 0.9375,
+          "nats_per_clause": 0.16790865858395895,
+          "nats_per_reply": 0.5037259757518768
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.25326201365544243,
+          "nats_per_reply": 0.25721923261880875
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.06489828787744045,
+          "nats_per_reply": 0.06489828787744045
+        },
+        "now": {
+          "n": 128,
+          "em": 0.9765625,
+          "first": 0.9765625,
+          "nats_per_clause": 0.5065979659557343,
+          "nats_per_reply": 0.5065979659557343
+        },
+        "first": {
+          "n": 128,
+          "em": 0.0,
+          "first": 0.0,
+          "nats_per_clause": 1.0992046892642975,
+          "nats_per_reply": 1.0992046892642975
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.10063473568406216,
+          "nats_per_reply": 0.13522792607545853
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.640625,
+          "first": 0.953125,
+          "nats_per_clause": 0.2104525938630104,
+          "nats_per_reply": 1.6836207509040833
+        }
+      }
+    }
+  ]
+}

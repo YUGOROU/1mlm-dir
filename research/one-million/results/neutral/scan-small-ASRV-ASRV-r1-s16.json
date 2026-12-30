@@ -1,0 +1,521 @@
+{
+  "path": "scan-small-ASRV-ASRV-r1-s16.pt",
+  "n": 128,
+  "seed": 861145,
+  "metrics": {
+    "none": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9876302083333334,
+        "all": 112,
+        "session": 0.875,
+        "first_error_free": [
+          0.953125,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ],
+        "steps": {
+          "set": 0.953125,
+          "other": 0.921875,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.9765625
+        },
+        "failures": [
+          {
+            "session": 8,
+            "step": "set",
+            "user": "試食会、飲み物は白湯に決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "飲み物",
+                "白湯"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 19,
+            "step": "set",
+            "user": "試食会の集合場所は中央口にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 27,
+            "step": "set",
+            "user": "試食会の集合場所は藤見坂にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "藤見坂"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 83,
+            "step": "set",
+            "user": "試食会は中央口で待ち合わせね。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 123,
+            "step": "set",
+            "user": "試食会にはユイさんと行くよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "同行者",
+                "ユイさん"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 127,
+            "step": "set",
+            "user": "やっぱり試食会、持ち物は予備の電池にするね。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "予備の電池"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 14,
+            "step": "other",
+            "user": "試食会の同行者はマキさんだよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "同行者",
+                "マキさん"
+              ]
+            ],
+            "predicted": [
+              [
+                "ALREADY",
+                "試食会",
+                "同行者",
+                "マキさん"
+              ]
+            ]
+          },
+          {
+            "session": 25,
+            "step": "other",
+            "user": "試食会の日程は再来週の金曜で決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "日程",
+                "再来週の金曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "ALREADY",
+                "試食会",
+                "日程",
+                "再来週の金曜"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.9453125,
+        "quote": 1.0,
+        "list16": 0.984375,
+        "ellipsis": 0.90625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "fields": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 0.984375,
+        "ellipsis": 0.90625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "output": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9876302083333334,
+        "all": 112,
+        "session": 0.875,
+        "first_error_free": [
+          0.953125,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ],
+        "steps": {
+          "set": 0.953125,
+          "other": 0.921875,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.9765625
+        },
+        "failures": [
+          {
+            "session": 8,
+            "step": "set",
+            "user": "試食会、飲み物は白湯に決めた。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "飲み物",
+                "白湯"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 19,
+            "step": "set",
+            "user": "試食会の集合場所は中央口にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 27,
+            "step": "set",
+            "user": "試食会の集合場所は藤見坂にしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "藤見坂"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 83,
+            "step": "set",
+            "user": "試食会は中央口で待ち合わせね。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 123,
+            "step": "set",
+            "user": "試食会にはユイさんと行くよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "同行者",
+                "ユイさん"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 127,
+            "step": "set",
+            "user": "やっぱり試食会、持ち物は予備の電池にするね。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "持ち物",
+                "予備の電池"
+              ]
+            ],
+            "predicted": []
+          },
+          {
+            "session": 14,
+            "step": "other",
+            "user": "試食会の同行者はマキさんだよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "同行者",
+                "マキさん"
+              ]
+            ],
+            "predicted": [
+              [
+                "ALREADY",
+                "試食会",
+                "同行者",
+                "マキさん"
+              ]
+            ]
+          },
+          {
+            "session": 25,
+            "step": "other",
+            "user": "試食会の日程は再来週の金曜で決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "日程",
+                "再来週の金曜"
+              ]
+            ],
+            "predicted": [
+              [
+                "ALREADY",
+                "試食会",
+                "日程",
+                "再来週の金曜"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.9453125,
+        "quote": 1.0,
+        "list16": 0.984375,
+        "ellipsis": 0.90625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "both": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 0.984375,
+        "ellipsis": 0.90625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "shared": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 0.984375,
+        "ellipsis": 0.90625
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    }
+  }
+}

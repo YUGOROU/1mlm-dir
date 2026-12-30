@@ -1,0 +1,47 @@
+{
+  "path": "replay-r1-71.pt",
+  "split": "test",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "torch": "2.16.0+cpu",
+  "real": {
+    "n": 784,
+    "dialogs": 196,
+    "chars": 16144,
+    "bits_per_char": 3.413836716042798,
+    "advantage_nats": 5.399191811480606,
+    "retrieval4": 0.7346938775510204
+  },
+  "short": {
+    "n": 944,
+    "dialogs": 944,
+    "chars": 13683,
+    "bits_per_char": 3.23810059512461,
+    "advantage_nats": 9.251955796941466,
+    "retrieval4": 0.8951271186440678
+  },
+  "long": {
+    "n": 1001,
+    "dialogs": 1001,
+    "chars": 8869,
+    "bits_per_char": 1.1913897726280305,
+    "advantage_nats": 37.91630607378341,
+    "retrieval4": 0.998001998001998,
+    "old_context_advantage_nats": 36.49449392857867
+  },
+  "delayed": {
+    "n": 787,
+    "valid_original": 0.9974587039390089,
+    "recall_original": 0.9034307496823379,
+    "bare_repeat": 0.054637865311308764,
+    "valid_swap": 0.974587039390089,
+    "recall_swap": 0.8843710292249047,
+    "both_swap": 0.8221092757306226,
+    "forced_prefix_both": 1.0,
+    "forced_prefix_margin": 34.97708980830705
+  }
+}

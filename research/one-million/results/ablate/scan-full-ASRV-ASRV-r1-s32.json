@@ -1,0 +1,337 @@
+{
+  "model": "scan-full-ASRV-ASRV-r1-s32.pt",
+  "cfg": {
+    "kind": "scan",
+    "grammar": "ASRV-ASRV",
+    "size": "full",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 97221,
+  "params": {
+    "base": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "no_pointer": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "no_order": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "no_scan": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "no_codes": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    },
+    "no_recent": {
+      "learned": 970161,
+      "frozen": 3199,
+      "buffers": 20,
+      "total": 973380
+    }
+  },
+  "n": 128,
+  "scores": {
+    "common": {
+      "base": {
+        "em": 0.953125
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.5
+      },
+      "no_scan": {
+        "em": 0.828125
+      },
+      "no_codes": {
+        "em": 0.5078125
+      },
+      "no_recent": {
+        "em": 0.859375
+      }
+    },
+    "multi": {
+      "base": {
+        "em": 0.90625
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.0
+      },
+      "no_scan": {
+        "em": 0.5703125
+      },
+      "no_codes": {
+        "em": 0.0390625
+      },
+      "no_recent": {
+        "em": 0.90625
+      }
+    },
+    "cross": {
+      "base": {
+        "em": 0.953125
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.4765625
+      },
+      "no_scan": {
+        "em": 0.7890625
+      },
+      "no_codes": {
+        "em": 0.375
+      },
+      "no_recent": {
+        "em": 0.953125
+      }
+    },
+    "novel": {
+      "base": {
+        "em": 0.8828125
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.21875
+      },
+      "no_scan": {
+        "em": 0.8203125
+      },
+      "no_codes": {
+        "em": 0.3984375
+      },
+      "no_recent": {
+        "em": 0.875
+      }
+    },
+    "quote": {
+      "base": {
+        "em": 0.9296875
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.296875
+      },
+      "no_scan": {
+        "em": 0.78125
+      },
+      "no_codes": {
+        "em": 0.3671875
+      },
+      "no_recent": {
+        "em": 0.9296875
+      }
+    },
+    "ellipsis": {
+      "base": {
+        "em": 0.9296875
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.5546875
+      },
+      "no_scan": {
+        "em": 0.7734375
+      },
+      "no_codes": {
+        "em": 0.4375
+      },
+      "no_recent": {
+        "em": 0.0
+      }
+    },
+    "list8": {
+      "base": {
+        "em": 0.7109375
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.0
+      },
+      "no_scan": {
+        "em": 0.1875
+      },
+      "no_codes": {
+        "em": 0.0
+      },
+      "no_recent": {
+        "em": 0.7265625
+      }
+    },
+    "list16": {
+      "base": {
+        "em": 0.4921875
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.0
+      },
+      "no_scan": {
+        "em": 0.0390625
+      },
+      "no_codes": {
+        "em": 0.0
+      },
+      "no_recent": {
+        "em": 0.484375
+      }
+    },
+    "long_context": {
+      "base": {
+        "em": 0.9609375
+      },
+      "no_pointer": {
+        "em": 0.0
+      },
+      "no_order": {
+        "em": 0.4609375
+      },
+      "no_scan": {
+        "em": 0.78125
+      },
+      "no_codes": {
+        "em": 0.4375
+      },
+      "no_recent": {
+        "em": 0.9296875
+      }
+    },
+    "first": {
+      "base": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_pointer": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_order": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_scan": {
+        "em": 0.50390625,
+        "pair": 0.359375
+      },
+      "no_codes": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_recent": {
+        "em": 0.0,
+        "pair": 0.0
+      }
+    },
+    "now": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "no_pointer": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_order": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_scan": {
+        "em": 0.47265625,
+        "pair": 0.3359375
+      },
+      "no_codes": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_recent": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "inert": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "no_pointer": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_order": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_scan": {
+        "em": 0.5,
+        "pair": 0.5
+      },
+      "no_codes": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_recent": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "distant": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "no_pointer": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_order": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_scan": {
+        "em": 0.4765625,
+        "pair": 0.296875
+      },
+      "no_codes": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "no_recent": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    }
+  }
+}

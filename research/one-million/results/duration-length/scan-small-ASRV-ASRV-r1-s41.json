@@ -1,0 +1,199 @@
+{
+  "model": "scan-small-ASRV-ASRV-r1-s41.pt",
+  "cfg": {
+    "kind": "scan",
+    "grammar": "ASRV-ASRV",
+    "size": "small",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 98221,
+  "params": {
+    "base": {
+      "learned": 253413,
+      "frozen": 3199,
+      "buffers": 14,
+      "total": 256626
+    },
+    "scale1.5": {
+      "learned": 253413,
+      "frozen": 3199,
+      "buffers": 14,
+      "total": 256626
+    },
+    "length": {
+      "learned": 253413,
+      "frozen": 3199,
+      "buffers": 14,
+      "total": 256626
+    }
+  },
+  "n": 128,
+  "scores": {
+    "common": {
+      "base": {
+        "em": 0.9921875
+      },
+      "scale1.5": {
+        "em": 0.984375
+      },
+      "length": {
+        "em": 0.9921875
+      }
+    },
+    "cross": {
+      "base": {
+        "em": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0
+      },
+      "length": {
+        "em": 1.0
+      }
+    },
+    "ellipsis": {
+      "base": {
+        "em": 0.8984375
+      },
+      "scale1.5": {
+        "em": 0.765625
+      },
+      "length": {
+        "em": 0.8984375
+      }
+    },
+    "offer": {
+      "base": {
+        "em": 1.0
+      },
+      "scale1.5": {
+        "em": 0.9921875
+      },
+      "length": {
+        "em": 1.0
+      }
+    },
+    "first": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "inert": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "list16": {
+      "base": {
+        "em": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0
+      },
+      "length": {
+        "em": 1.0
+      }
+    },
+    "long_context": {
+      "base": {
+        "em": 0.859375
+      },
+      "scale1.5": {
+        "em": 0.9921875
+      },
+      "length": {
+        "em": 0.9921875
+      }
+    },
+    "gap0": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap12": {
+      "base": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap60": {
+      "base": {
+        "em": 0.61328125,
+        "pair": 0.5703125
+      },
+      "scale1.5": {
+        "em": 1.0,
+        "pair": 1.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap252": {
+      "base": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "scale1.5": {
+        "em": 0.98046875,
+        "pair": 0.9765625
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    },
+    "gap1020": {
+      "base": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "scale1.5": {
+        "em": 0.0,
+        "pair": 0.0
+      },
+      "length": {
+        "em": 1.0,
+        "pair": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "path": "scan-small-ASRV-ASRV-r1-s17.pt",
+  "n": 128,
+  "seed": 861145,
+  "metrics": {
+    "none": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9778645833333334,
+        "all": 104,
+        "session": 0.8125,
+        "first_error_free": [
+          1.0,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.8125
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 0.90625,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.828125
+        },
+        "failures": [
+          {
+            "session": 8,
+            "step": "other",
+            "user": "試食会の集合場所は中央口で決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ]
+          },
+          {
+            "session": 13,
+            "step": "other",
+            "user": "やっぱり工場見学、集合時間は午後三時半にするね。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "午後三時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "午後三時半"
+              ]
+            ]
+          },
+          {
+            "session": 19,
+            "step": "other",
+            "user": "試食会のお昼はタコスにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "昼ごはん",
+                "タコス"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "昼ごはん",
+                "タコス"
+              ]
+            ]
+          },
+          {
+            "session": 22,
+            "step": "other",
+            "user": "工場見学の集合時間は朝の六時半だよ。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "朝の六時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "朝の六時半"
+              ]
+            ]
+          },
+          {
+            "session": 28,
+            "step": "other",
+            "user": "やっぱり工場見学、持ち物は救急セットにするね。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "持ち物",
+                "救急セット"
+              ]
+            ]
+          },
+          {
+            "session": 48,
+            "step": "other",
+            "user": "工場見学にはケーブルカーで行くよ。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ]
+          },
+          {
+            "session": 80,
+            "step": "other",
+            "user": "試食会の飲み物はぶどうジュースだよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ]
+          },
+          {
+            "session": 93,
+            "step": "other",
+            "user": "工場見学の昼ごはんはタコスにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "昼ごはん",
+                "タコス"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "昼ごはん",
+                "タコス"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.9140625,
+        "quote": 1.0,
+        "list16": 1.0,
+        "ellipsis": 0.9375
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "fields": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 1.0,
+        "ellipsis": 0.9375
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "output": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 0.9778645833333334,
+        "all": 104,
+        "session": 0.8125,
+        "first_error_free": [
+          1.0,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.90625,
+          0.8125
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 0.90625,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 0.828125
+        },
+        "failures": [
+          {
+            "session": 8,
+            "step": "other",
+            "user": "試食会の集合場所は中央口で決まり。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "集合場所",
+                "中央口"
+              ]
+            ]
+          },
+          {
+            "session": 13,
+            "step": "other",
+            "user": "やっぱり工場見学、集合時間は午後三時半にするね。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "午後三時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "午後三時半"
+              ]
+            ]
+          },
+          {
+            "session": 19,
+            "step": "other",
+            "user": "試食会のお昼はタコスにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "昼ごはん",
+                "タコス"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "昼ごはん",
+                "タコス"
+              ]
+            ]
+          },
+          {
+            "session": 22,
+            "step": "other",
+            "user": "工場見学の集合時間は朝の六時半だよ。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "集合時間",
+                "朝の六時半"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "集合時間",
+                "朝の六時半"
+              ]
+            ]
+          },
+          {
+            "session": 28,
+            "step": "other",
+            "user": "やっぱり工場見学、持ち物は救急セットにするね。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "持ち物",
+                "救急セット"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "持ち物",
+                "救急セット"
+              ]
+            ]
+          },
+          {
+            "session": 48,
+            "step": "other",
+            "user": "工場見学にはケーブルカーで行くよ。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "移動手段",
+                "ケーブルカー"
+              ]
+            ]
+          },
+          {
+            "session": 80,
+            "step": "other",
+            "user": "試食会の飲み物はぶどうジュースだよ。",
+            "truth": [
+              [
+                "HEARD",
+                "試食会",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "試食会",
+                "飲み物",
+                "ぶどうジュース"
+              ]
+            ]
+          },
+          {
+            "session": 93,
+            "step": "other",
+            "user": "工場見学の昼ごはんはタコスにしよう。",
+            "truth": [
+              [
+                "HEARD",
+                "工場見学",
+                "昼ごはん",
+                "タコス"
+              ]
+            ],
+            "predicted": [
+              [
+                "CHANGE",
+                "工場見学",
+                "昼ごはん",
+                "タコス"
+              ]
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 0.9140625,
+        "quote": 1.0,
+        "list16": 1.0,
+        "ellipsis": 0.9375
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "both": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 1.0,
+        "ellipsis": 0.9375
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    },
+    "shared": {
+      "session": {
+        "n": 128,
+        "turns": 12,
+        "rate": 1.0,
+        "all": 128,
+        "session": 1.0,
+        "first_error_free": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": {
+          "set": 1.0,
+          "other": 1.0,
+          "update": 1.0,
+          "maybe": 1.0,
+          "implicit": 1.0,
+          "wrong": 1.0,
+          "offer": 1.0,
+          "first": 1.0,
+          "clear": 1.0,
+          "blank": 1.0,
+          "restart": 1.0,
+          "joint": 1.0
+        },
+        "failures": []
+      },
+      "tests": {
+        "common": 1.0,
+        "cross": 1.0,
+        "novel": 1.0,
+        "quote": 1.0,
+        "list16": 1.0,
+        "ellipsis": 0.9375
+      },
+      "params": {
+        "learned": 253413,
+        "frozen": 3199,
+        "buffers": 2854,
+        "total": 259466
+      }
+    }
+  }
+}

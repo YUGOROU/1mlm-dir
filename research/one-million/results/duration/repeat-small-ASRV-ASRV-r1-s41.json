@@ -1,0 +1,157 @@
+{
+  "cfg": {
+    "kind": "repeat",
+    "grammar": "ASRV-ASRV",
+    "size": "small",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 41,
+  "stream_seed": 215041,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 1400,
+  "batch": 24,
+  "peak": 0.0018,
+  "warmup": 140,
+  "proxy": false,
+  "params": {
+    "learned": 253413,
+    "frozen": 3199,
+    "buffers": 14,
+    "total": 256626
+  },
+  "decoder_positions": 335232,
+  "targets": 295972,
+  "reply_clauses": 65593,
+  "train_seconds": 179.94005065600004,
+  "curve": [
+    {
+      "step": 700,
+      "train_nll_token": 0.7664323154814859,
+      "elapsed": 55.165084147000016,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.796875,
+          "first": 0.8125,
+          "nats_per_clause": 0.5983483285614939,
+          "nats_per_reply": 0.6170467138290405
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.78125,
+          "first": 0.921875,
+          "nats_per_clause": 0.44788922866185504,
+          "nats_per_reply": 1.3436676859855652
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.78125,
+          "first": 0.78125,
+          "nats_per_clause": 0.5670314788818359,
+          "nats_per_reply": 0.5758913457393646
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.46875,
+          "first": 0.46875,
+          "nats_per_clause": 1.8204504251480103,
+          "nats_per_reply": 1.8204504251480103
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.3068481683731079,
+          "nats_per_reply": 0.3068481683731079
+        },
+        "first": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.5152928978204727,
+          "nats_per_reply": 0.5152928978204727
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.328125,
+          "first": 0.34375,
+          "nats_per_clause": 0.9006301525027253,
+          "nats_per_reply": 1.210221767425537
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.4375,
+          "first": 0.890625,
+          "nats_per_clause": 0.4435320347547531,
+          "nats_per_reply": 3.548256278038025
+        }
+      }
+    },
+    {
+      "step": 1400,
+      "train_nll_token": 0.05352011986620553,
+      "elapsed": 179.04568102200028,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.96875,
+          "first": 0.96875,
+          "nats_per_clause": 0.16158707214124274,
+          "nats_per_reply": 0.16663666814565659
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 0.953125,
+          "nats_per_clause": 0.12416742245356242,
+          "nats_per_reply": 0.37250226736068726
+        },
+        "cross": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.10025308682368352,
+          "nats_per_reply": 0.10181954130530357
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.671875,
+          "first": 0.671875,
+          "nats_per_clause": 1.105889767408371,
+          "nats_per_reply": 1.105889767408371
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.15899766236543655,
+          "nats_per_reply": 0.15899766236543655
+        },
+        "first": {
+          "n": 128,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.5061568468809128,
+          "nats_per_reply": 0.5061568468809128
+        },
+        "offer": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.05852915519891783,
+          "nats_per_reply": 0.07864855229854584
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.12154718488454819,
+          "nats_per_reply": 0.9723774790763855
+        }
+      }
+    }
+  ]
+}

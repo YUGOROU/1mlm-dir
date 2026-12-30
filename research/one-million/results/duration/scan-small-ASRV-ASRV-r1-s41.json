@@ -1,0 +1,157 @@
+{
+  "cfg": {
+    "kind": "scan",
+    "grammar": "ASRV-ASRV",
+    "size": "small",
+    "loops": 1,
+    "dropout": 0.025,
+    "heads": 4
+  },
+  "seed": 41,
+  "stream_seed": 215041,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "steps": 1400,
+  "batch": 24,
+  "peak": 0.0018,
+  "warmup": 140,
+  "proxy": false,
+  "params": {
+    "learned": 253413,
+    "frozen": 3199,
+    "buffers": 14,
+    "total": 256626
+  },
+  "decoder_positions": 335232,
+  "targets": 295972,
+  "reply_clauses": 65593,
+  "train_seconds": 263.0913245649999,
+  "curve": [
+    {
+      "step": 700,
+      "train_nll_token": 0.5232341920650622,
+      "elapsed": 118.98567132900007,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 0.90625,
+          "first": 0.921875,
+          "nats_per_clause": 0.4416899392099092,
+          "nats_per_reply": 0.4554927498102188
+        },
+        "multi": {
+          "n": 64,
+          "em": 0.984375,
+          "first": 0.984375,
+          "nats_per_clause": 0.10515431811412175,
+          "nats_per_reply": 0.31546295434236526
+        },
+        "cross": {
+          "n": 64,
+          "em": 0.953125,
+          "first": 1.0,
+          "nats_per_clause": 0.2412610200735239,
+          "nats_per_reply": 0.2450307235121727
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.765625,
+          "first": 0.765625,
+          "nats_per_clause": 1.183256208896637,
+          "nats_per_reply": 1.183256208896637
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.4450049176812172,
+          "nats_per_reply": 0.4450049176812172
+        },
+        "first": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.3904518336057663,
+          "nats_per_reply": 0.3904518336057663
+        },
+        "offer": {
+          "n": 64,
+          "em": 0.421875,
+          "first": 0.84375,
+          "nats_per_clause": 1.8175271499988646,
+          "nats_per_reply": 2.442302107810974
+        },
+        "list8": {
+          "n": 64,
+          "em": 0.96875,
+          "first": 0.984375,
+          "nats_per_clause": 0.12413414567708969,
+          "nats_per_reply": 0.9930731654167175
+        }
+      }
+    },
+    {
+      "step": 1400,
+      "train_nll_token": 0.020073352317107957,
+      "elapsed": 262.72211003799976,
+      "dev": {
+        "common": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.06785081733356822,
+          "nats_per_reply": 0.06997115537524223
+        },
+        "multi": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.04836746429403623,
+          "nats_per_reply": 0.1451023928821087
+        },
+        "cross": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.039557227721581094,
+          "nats_per_reply": 0.0401753094047308
+        },
+        "ellipsis": {
+          "n": 64,
+          "em": 0.96875,
+          "first": 0.96875,
+          "nats_per_clause": 0.18274139612913132,
+          "nats_per_reply": 0.18274139612913132
+        },
+        "now": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.1685693822801113,
+          "nats_per_reply": 0.1685693822801113
+        },
+        "first": {
+          "n": 128,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.1715506985783577,
+          "nats_per_reply": 0.1715506985783577
+        },
+        "offer": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.0715389279432075,
+          "nats_per_reply": 0.09613043442368507
+        },
+        "list8": {
+          "n": 64,
+          "em": 1.0,
+          "first": 1.0,
+          "nats_per_clause": 0.06256429851055145,
+          "nats_per_reply": 0.5005143880844116
+        }
+      }
+    }
+  ]
+}

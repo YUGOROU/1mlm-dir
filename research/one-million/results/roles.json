@@ -1,0 +1,243 @@
+{
+  "n": 979239,
+  "panels": {
+    "time": {
+      "base": {
+        "n": 22,
+        "held_pairs": 84,
+        "held_fillers": 22,
+        "legal_mass": 0.9994729425619003,
+        "sampler_held_mass": 0.10118775696665146,
+        "generated_held_mass": 0.0026169893753264293,
+        "held_nats": 7.356054692041306,
+        "kl": 0.2912537096915103
+      },
+      "share": {
+        "n": 22,
+        "held_pairs": 84,
+        "held_fillers": 22,
+        "legal_mass": 0.9997460053657785,
+        "sampler_held_mass": 0.10118775696665146,
+        "generated_held_mass": 0.09463150899159949,
+        "held_nats": 3.8280376394589744,
+        "kl": 0.048819256892685244
+      },
+      "min4": {
+        "n": 22,
+        "held_pairs": 84,
+        "held_fillers": 22,
+        "legal_mass": 0.9997460053657785,
+        "sampler_held_mass": 0.10118775696665146,
+        "generated_held_mass": 0.09463150899159949,
+        "held_nats": 3.8280376394589744,
+        "kl": 0.048819256892685244
+      }
+    },
+    "location": {
+      "base": {
+        "n": 19,
+        "held_pairs": 59,
+        "held_fillers": 18,
+        "legal_mass": 0.999258107140995,
+        "sampler_held_mass": 0.10651096956829441,
+        "generated_held_mass": 0.0033409458451920423,
+        "held_nats": 6.963907847970219,
+        "kl": 0.27574948981845004
+      },
+      "share": {
+        "n": 19,
+        "held_pairs": 59,
+        "held_fillers": 18,
+        "legal_mass": 0.999712908914121,
+        "sampler_held_mass": 0.10651096956829441,
+        "generated_held_mass": 0.1028769420239558,
+        "held_nats": 3.523482876308894,
+        "kl": 0.00995411700479979
+      },
+      "min4": {
+        "n": 19,
+        "held_pairs": 59,
+        "held_fillers": 18,
+        "legal_mass": 0.999712908914121,
+        "sampler_held_mass": 0.10651096956829441,
+        "generated_held_mass": 0.1028769420239558,
+        "held_nats": 3.523482876308894,
+        "kl": 0.00995411700479979
+      }
+    },
+    "goal": {
+      "base": {
+        "n": 19,
+        "held_pairs": 13,
+        "held_fillers": 10,
+        "legal_mass": 0.9989860252219378,
+        "sampler_held_mass": 0.18571428571428572,
+        "generated_held_mass": 0.0019403131096350852,
+        "held_nats": 6.658171286949744,
+        "kl": 0.38535818031408126
+      },
+      "share": {
+        "n": 19,
+        "held_pairs": 13,
+        "held_fillers": 10,
+        "legal_mass": 0.9993224764206591,
+        "sampler_held_mass": 0.18571428571428572,
+        "generated_held_mass": 0.18201275232961933,
+        "held_nats": 1.9707446281726544,
+        "kl": 0.006702747555606461
+      },
+      "min4": {
+        "n": 19,
+        "held_pairs": 13,
+        "held_fillers": 10,
+        "legal_mass": 0.9993224764206591,
+        "sampler_held_mass": 0.18571428571428572,
+        "generated_held_mass": 0.18201275232961933,
+        "held_nats": 1.9707446281726544,
+        "kl": 0.006702747555606461
+      }
+    },
+    "partner": {
+      "base": {
+        "n": 12,
+        "held_pairs": 22,
+        "held_fillers": 11,
+        "legal_mass": 0.9989397947279671,
+        "sampler_held_mass": 0.11845730027548207,
+        "generated_held_mass": 0.0026613143386924037,
+        "held_nats": 6.728022575378418,
+        "kl": 0.33525632023376845
+      },
+      "share": {
+        "n": 12,
+        "held_pairs": 22,
+        "held_fillers": 11,
+        "legal_mass": 0.9994415627120982,
+        "sampler_held_mass": 0.11845730027548207,
+        "generated_held_mass": 0.11712173111568344,
+        "held_nats": 2.8501355973157017,
+        "kl": 0.006508440256590374
+      },
+      "min4": {
+        "n": 12,
+        "held_pairs": 22,
+        "held_fillers": 11,
+        "legal_mass": 0.9994415627120982,
+        "sampler_held_mass": 0.11845730027548207,
+        "generated_held_mass": 0.11712173111568344,
+        "held_nats": 2.8501355973157017,
+        "kl": 0.006508440256590374
+      }
+    },
+    "object": {
+      "base": {
+        "n": 37,
+        "held_pairs": 12,
+        "held_fillers": 10,
+        "legal_mass": 0.9987072014711594,
+        "sampler_held_mass": 0.36306565797459744,
+        "generated_held_mass": 0.0008258339466741297,
+        "held_nats": 8.008718212445578,
+        "kl": 0.6600833853750434
+      },
+      "share": {
+        "n": 37,
+        "held_pairs": 12,
+        "held_fillers": 10,
+        "legal_mass": 0.9942280642411258,
+        "sampler_held_mass": 0.36306565797459744,
+        "generated_held_mass": 0.23905835923578705,
+        "held_nats": 1.8492099742094676,
+        "kl": 0.9250710140161721
+      },
+      "min4": {
+        "n": 37,
+        "held_pairs": 12,
+        "held_fillers": 10,
+        "legal_mass": 0.9968610068209882,
+        "sampler_held_mass": 0.36306565797459744,
+        "generated_held_mass": 0.22399302848608432,
+        "held_nats": 3.225495845079422,
+        "kl": 0.4668650293060501
+      }
+    },
+    "verb_adverb": {
+      "base": {
+        "n": 10,
+        "held_pairs": 38,
+        "held_fillers": 10,
+        "legal_mass": 0.9995701025186247,
+        "sampler_held_mass": 0.09999999999999998,
+        "generated_held_mass": 0.0029669947355757923,
+        "held_nats": 7.227135997069509,
+        "kl": 0.2778597383825189
+      },
+      "share": {
+        "n": 10,
+        "held_pairs": 38,
+        "held_fillers": 10,
+        "legal_mass": 0.9997526621770776,
+        "sampler_held_mass": 0.09999999999999998,
+        "generated_held_mass": 0.087935809959467,
+        "held_nats": 3.839643032927262,
+        "kl": 0.037257792141226376
+      },
+      "min4": {
+        "n": 10,
+        "held_pairs": 38,
+        "held_fillers": 10,
+        "legal_mass": 0.9997526621770776,
+        "sampler_held_mass": 0.09999999999999998,
+        "generated_held_mass": 0.087935809959467,
+        "held_nats": 3.839643032927262,
+        "kl": 0.037257792141226376
+      }
+    }
+  },
+  "total": {
+    "valid": {
+      "base": {
+        "n": 1024,
+        "n_tokens": 8875,
+        "nll": 1.3498539675011652
+      },
+      "share": {
+        "n": 1024,
+        "n_tokens": 8875,
+        "nll": 1.3964113050637035
+      },
+      "min4": {
+        "n": 1024,
+        "n_tokens": 8875,
+        "nll": 1.3734124195280053
+      },
+      "topic": {
+        "n": 1024,
+        "n_tokens": 8875,
+        "nll": 1.3519976378172867
+      }
+    },
+    "holdout": {
+      "base": {
+        "n": 1024,
+        "n_tokens": 10333,
+        "nll": 1.9334431369869833
+      },
+      "share": {
+        "n": 1024,
+        "n_tokens": 10333,
+        "nll": 1.6292170739900849
+      },
+      "min4": {
+        "n": 1024,
+        "n_tokens": 10333,
+        "nll": 1.616927570757914
+      },
+      "topic": {
+        "n": 1024,
+        "n_tokens": 10333,
+        "nll": 1.8884956315001917
+      }
+    }
+  }
+}

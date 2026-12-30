@@ -1,0 +1,30 @@
+{
+  "path": "shift-r1-71-post.pt",
+  "split": "dev",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "torch": "2.16.0+cpu",
+  "real": {
+    "n": 872,
+    "dialogs": 218,
+    "chars": 19915,
+    "bits_per_char": 4.583031652377122,
+    "advantage_nats": 7.936929602600427,
+    "retrieval4": 0.7052752293577982
+  },
+  "delayed": {
+    "n": 781,
+    "valid_original": 0.9974391805377721,
+    "recall_original": 0.9295774647887324,
+    "bare_repeat": 0.03329065300896287,
+    "valid_swap": 0.9763124199743918,
+    "recall_swap": 0.8879641485275288,
+    "both_swap": 0.8130601792573624,
+    "forced_prefix_both": 1.0,
+    "forced_prefix_margin": 37.8415770591581
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "model": "s552-SAVR-VRSA.pt",
+  "seed": 97137,
+  "n": 64,
+  "batches": 64,
+  "batch": 16,
+  "fit_positions": 8916,
+  "fit_source": 215552,
+  "penalty": 0.5,
+  "metrics": {
+    "base": {
+      "params": {
+        "learned": 970161,
+        "frozen": 3199,
+        "buffers": 20,
+        "total": 973380
+      },
+      "calibration": {},
+      "tasks": {
+        "first": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.12776122242212296
+        },
+        "now": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.06754164677113295
+        },
+        "multi": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.0399727796514829
+        },
+        "list8": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.07071499899029732
+        },
+        "list16": {
+          "n": 64,
+          "score": 0.9375,
+          "nll": 0.1413343921303749
+        }
+      }
+    },
+    "shared": {
+      "params": {
+        "learned": 970161,
+        "frozen": 3199,
+        "buffers": 55,
+        "total": 973415
+      },
+      "calibration": {
+        "nll_before": 110.55466218860232,
+        "nll_after": 110.55466218860232,
+        "penalty": 0.0,
+        "passes": 1,
+        "reverse": {}
+      },
+      "tasks": {
+        "first": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.12776122242212296
+        },
+        "now": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.06754164677113295
+        },
+        "multi": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.0399727796514829
+        },
+        "list8": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.07071499899029732
+        },
+        "list16": {
+          "n": 64,
+          "score": 0.9375,
+          "nll": 0.1413343921303749
+        }
+      }
+    },
+    "per_act": {
+      "params": {
+        "learned": 970161,
+        "frozen": 3199,
+        "buffers": 55,
+        "total": 973415
+      },
+      "calibration": {
+        "nll_before": 110.55466218860232,
+        "nll_after": 110.55466218860232,
+        "penalty": 0.0,
+        "passes": 1,
+        "reverse": {}
+      },
+      "tasks": {
+        "first": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.12776122242212296
+        },
+        "now": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.06754164677113295
+        },
+        "multi": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.0399727796514829
+        },
+        "list8": {
+          "n": 64,
+          "score": 1.0,
+          "nll": 0.07071499899029732
+        },
+        "list16": {
+          "n": 64,
+          "score": 0.9375,
+          "nll": 0.1413343921303749
+        }
+      }
+    }
+  },
+  "elapsed": 177.78869345500425
+}

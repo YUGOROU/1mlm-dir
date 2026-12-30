@@ -1,0 +1,37 @@
+{
+  "n": 139,
+  "distance": {
+    "3": 103,
+    "5": 36
+  },
+  "forced_both": 0.07194244604316546,
+  "forced_margin": 0.4937995167452467,
+  "original": {
+    "valid": 1.0,
+    "contains": 0.02158273381294964,
+    "bare": 0.0,
+    "matched": 0.02158273381294964
+  },
+  "changed": {
+    "valid": 0.9928057553956835,
+    "contains": 0.0,
+    "bare": 0.0,
+    "matched": 0.0
+  },
+  "paired": {
+    "valid": 0.9928057553956835,
+    "contains": 0.0,
+    "bare": 0.0,
+    "matched": 0.0
+  },
+  "median_lead": 6.0,
+  "seed": 990872,
+  "file": "base-r1-71-post.pt",
+  "split": "test",
+  "params": {
+    "learned": 918656,
+    "frozen": 0,
+    "buffers": 16,
+    "total": 918672
+  }
+}

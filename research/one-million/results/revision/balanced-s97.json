@@ -1,0 +1,304 @@
+{
+  "initial": "agenda-s92.pt",
+  "method": "balanced",
+  "seed": 97,
+  "steps": 1536,
+  "lr": 0.00045,
+  "weight": 8.0,
+  "warmup": 96,
+  "weights": {
+    "reject": [
+      25,
+      9
+    ],
+    "change": [
+      20,
+      9
+    ],
+    "flow": [
+      5,
+      5
+    ],
+    "detail": [
+      4,
+      6
+    ],
+    "summary": [
+      7,
+      5
+    ],
+    "proposal": [
+      6,
+      7
+    ],
+    "initial": [
+      2,
+      10
+    ],
+    "multi": [
+      3,
+      10
+    ],
+    "start": [
+      2,
+      14
+    ],
+    "half": [
+      2,
+      12
+    ],
+    "encode": [
+      5,
+      16
+    ],
+    "voice": [
+      5,
+      16
+    ],
+    "free": [
+      4,
+      16
+    ],
+    "social": [
+      3,
+      16
+    ],
+    "chat": [
+      7,
+      10
+    ]
+  },
+  "memo": false,
+  "context": 320,
+  "coefficients": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "curve": [
+    {
+      "step": 256,
+      "ce": 0.25036752015823743,
+      "dev": {
+        "reject": 0.22110919654369354,
+        "legal_mass": 0.6594817638397217,
+        "legal_best": 0.6666666865348816,
+        "change": 0.23320236802101135,
+        "summary": 0.16020835936069489,
+        "encode": 0.00010345294867875054,
+        "chat": 2.7132296562194824
+      },
+      "sec": 473.6411738359966,
+      "examples": {
+        "free": 160,
+        "reject": 513,
+        "change": 522,
+        "flow": 50,
+        "chat": 180,
+        "proposal": 105,
+        "summary": 105,
+        "multi": 80,
+        "encode": 160,
+        "voice": 304,
+        "social": 128,
+        "detail": 72,
+        "start": 98,
+        "half": 36
+      },
+      "positions": 142291,
+      "padded": 173409,
+      "scored": 57261,
+      "inputs": "9b2628befd4bc5126053cf75564e999a152440b9a3fd6609b45d2e62940c91c9",
+      "targets": "4b2723a92d7381c94b8d0e112baa9ad2e4ee756f8f51a0023ff6d211a3b3b823",
+      "template": "6778d9d0101bf6aa4397377666a1c0a263f35e6ed3b222ccc155bc573cf35317"
+    },
+    {
+      "step": 512,
+      "ce": 0.24862449007371548,
+      "dev": {
+        "reject": 0.21974916756153107,
+        "legal_mass": 0.7299940586090088,
+        "legal_best": 0.6666666865348816,
+        "change": 0.23965615034103394,
+        "summary": 0.16277551651000977,
+        "encode": 0.00011621791054494679,
+        "chat": 2.734121799468994
+      },
+      "sec": 947.4695319480015,
+      "examples": {
+        "free": 400,
+        "reject": 1098,
+        "change": 918,
+        "flow": 110,
+        "chat": 320,
+        "proposal": 252,
+        "summary": 185,
+        "multi": 180,
+        "encode": 448,
+        "voice": 496,
+        "social": 224,
+        "detail": 132,
+        "start": 140,
+        "half": 60,
+        "initial": 80
+      },
+      "positions": 280596,
+      "padded": 343036,
+      "scored": 112141,
+      "inputs": "d54fb945599efa91d170f1db380bbf0a9c149fd693ed3fe720b379ff8b826462",
+      "targets": "c0831c0635abacc6e153e140e29cc78063507f1377c6ab6ba8878a89abb189e7",
+      "template": "bbb63fba8e4142d410270fc4e9d021378ebae4d513a4570691fe58f79d52bf96"
+    },
+    {
+      "step": 768,
+      "ce": 0.25902704463012605,
+      "dev": {
+        "reject": 0.21655391156673431,
+        "legal_mass": 0.8225986361503601,
+        "legal_best": 0.9166666865348816,
+        "change": 0.242204949259758,
+        "summary": 0.15752528607845306,
+        "encode": 0.00011732498387573287,
+        "chat": 2.6763594150543213
+      },
+      "sec": 1480.6037372369974,
+      "examples": {
+        "free": 592,
+        "reject": 1683,
+        "change": 1413,
+        "flow": 160,
+        "chat": 480,
+        "proposal": 385,
+        "summary": 285,
+        "multi": 220,
+        "encode": 624,
+        "voice": 720,
+        "social": 304,
+        "detail": 162,
+        "start": 196,
+        "half": 144,
+        "initial": 170
+      },
+      "positions": 422351,
+      "padded": 516390,
+      "scored": 167957,
+      "inputs": "d5aacc70a7ee59c8b8618b4b50ea2d2380c0c1f1480d8f1b2634fa33d095bf34",
+      "targets": "0f15a3c174a93f1b39567861ee5f47144b8e688efb5bc02046b1d2b793573c55",
+      "template": "9d28bf6771f2dd59625842a07ce4d6460b2d6d9498d6cec74a5e14c183a2f46d"
+    },
+    {
+      "step": 1024,
+      "ce": 0.24282762557897192,
+      "dev": {
+        "reject": 0.20700231194496155,
+        "legal_mass": 0.8905653953552246,
+        "legal_best": 1.0,
+        "change": 0.24037419259548187,
+        "summary": 0.151326522231102,
+        "encode": 0.0001070840735337697,
+        "chat": 2.7176902294158936
+      },
+      "sec": 2018.885796718001,
+      "examples": {
+        "free": 736,
+        "reject": 2286,
+        "change": 1854,
+        "flow": 200,
+        "chat": 640,
+        "proposal": 532,
+        "summary": 375,
+        "multi": 300,
+        "encode": 848,
+        "voice": 944,
+        "social": 416,
+        "detail": 234,
+        "start": 238,
+        "half": 192,
+        "initial": 230
+      },
+      "positions": 564003,
+      "padded": 689937,
+      "scored": 224217,
+      "inputs": "ee58fd67d9ffc8811f91d2ba15ea5252c44e19262c548364c1ae9a7c312c4ee1",
+      "targets": "4ef2c2a72af6aad9db7925e9311d91124b414591ad6b8ae2ddf943a2c3519d51",
+      "template": "8a38e8ed0efa6869813fc92fdaf0ef00b7998ee190a0a0ce563b3958def0d6a5"
+    },
+    {
+      "step": 1280,
+      "ce": 0.23573318797150294,
+      "dev": {
+        "reject": 0.20046252012252808,
+        "legal_mass": 0.908334493637085,
+        "legal_best": 1.0,
+        "change": 0.23708952963352203,
+        "summary": 0.15268443524837494,
+        "encode": 9.821730782277882e-05,
+        "chat": 2.6710970401763916
+      },
+      "sec": 2522.573749736999,
+      "examples": {
+        "free": 880,
+        "reject": 2925,
+        "change": 2277,
+        "flow": 270,
+        "chat": 830,
+        "proposal": 609,
+        "summary": 435,
+        "multi": 380,
+        "encode": 1072,
+        "voice": 1184,
+        "social": 544,
+        "detail": 342,
+        "start": 266,
+        "half": 252,
+        "initial": 260
+      },
+      "positions": 705956,
+      "padded": 864424,
+      "scored": 280879,
+      "inputs": "ec3621d8d2567e41a3dbd92bef598fdcd8eb56c327f520b7d844853445bc540b",
+      "targets": "87ec6fc5ae13af086d416f5b9141ed487f04a2bffa9885e2001e93e786cce7e5",
+      "template": "5689f16ef78b484c627f02568b5fded2227203540ae653e07d555f8571071160"
+    },
+    {
+      "step": 1536,
+      "ce": 0.23180038111958653,
+      "dev": {
+        "reject": 0.20415866374969482,
+        "legal_mass": 0.9132217764854431,
+        "legal_best": 1.0,
+        "change": 0.234465554356575,
+        "summary": 0.15207964181900024,
+        "encode": 0.00011037944204872474,
+        "chat": 2.6644601821899414
+      },
+      "sec": 2940.6620788380023,
+      "examples": {
+        "free": 1168,
+        "reject": 3447,
+        "change": 2709,
+        "flow": 300,
+        "chat": 1000,
+        "proposal": 700,
+        "summary": 590,
+        "multi": 460,
+        "encode": 1264,
+        "voice": 1392,
+        "social": 688,
+        "detail": 390,
+        "start": 378,
+        "half": 324,
+        "initial": 270
+      },
+      "positions": 844617,
+      "padded": 1033701,
+      "scored": 335672,
+      "inputs": "f0220a1db8d980dc0a4406420c933d6cad9bf50dcc568ef809a61de6001f5710",
+      "targets": "453aac0167e3ef542d6793370e3c3a49510194e417859b98ef867a350d9ce7ed",
+      "template": "683efb2d0585dd1bbd623244c4054fca1e41624a85cde05441b9d7c196bcc975"
+    }
+  ]
+}

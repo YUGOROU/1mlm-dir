@@ -1,0 +1,37 @@
+{
+  "n": 139,
+  "distance": {
+    "3": 103,
+    "5": 36
+  },
+  "forced_both": 1.0,
+  "forced_margin": 20.646076415883204,
+  "original": {
+    "valid": 1.0,
+    "contains": 0.12949640287769784,
+    "bare": 0.0,
+    "matched": 0.12949640287769784
+  },
+  "changed": {
+    "valid": 0.9820143884892086,
+    "contains": 0.11151079136690648,
+    "bare": 0.0,
+    "matched": 0.11151079136690648
+  },
+  "paired": {
+    "valid": 0.9712230215827338,
+    "contains": 0.07913669064748201,
+    "bare": 0.0,
+    "matched": 0.07913669064748201
+  },
+  "median_lead": 6.0,
+  "seed": 990872,
+  "file": "replay-r1-71.pt",
+  "split": "test",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  }
+}

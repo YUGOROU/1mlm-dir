@@ -1,0 +1,1530 @@
+{
+  "path": "literal-s95.pt",
+  "n": 48,
+  "seed": 838190,
+  "view": "all",
+  "params": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "tests": {
+    "held-2-all": {
+      "pairs": 48,
+      "turns": 12,
+      "paired": {
+        "strict_all": 0.0,
+        "before": 0.0,
+        "introductions": 0.0,
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "names": 0.0,
+        "changed_topic": 0.3958333333333333,
+        "changed_names": 0.6666666666666666,
+        "changed_latest": 0.5208333333333334,
+        "truncated": 0.3541666666666667,
+        "valid_all": 0.8958333333333334
+      },
+      "rates": {
+        "strict_all": 0.0,
+        "before": 0.0,
+        "introductions": 0.0,
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "names": 0.0,
+        "changed_topic": 0.5208333333333334,
+        "changed_names": 0.7604166666666666,
+        "changed_latest": 0.65625,
+        "truncated": 0.4479166666666667,
+        "valid_all": 0.9479166666666666
+      },
+      "recall": {
+        "address": 0,
+        "strict": 0.3776041666666667,
+        "contains": 0.4609375,
+        "code": 0,
+        "read_one": 283.9348958333333,
+        "read_two": 283.9348958333333,
+        "truncated": 0.13020833333333334
+      },
+      "examples": [
+        {
+          "i": 0,
+          "trace": [
+            {
+              "user": "子猫にユントって名前をつけたよ。",
+              "response": "ユントっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                21,
+                21
+              ]
+            },
+            {
+              "user": "名前をコタに変えたよ。",
+              "response": "今はコタって呼ぶんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                49,
+                49
+              ]
+            },
+            {
+              "user": "まだ慣れてくれなくて心配。",
+              "response": "そっか。仲良くなりたいよね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                73,
+                73
+              ]
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "response": "静かに休める場所を用意してみよう。近づいてくるまで待ってみてね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                101,
+                101
+              ]
+            },
+            {
+              "user": "会う友達はヤマヤさんだよ。",
+              "response": "今度会うのはコタって呼ぶんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                144,
+                144
+              ]
+            },
+            {
+              "user": "予定変更でタカヤさんと会うよ。",
+              "response": "今度会うのはコタって呼ぶんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                175,
+                175
+              ]
+            },
+            {
+              "user": "たくさん話せそうで楽しみだよ。",
+              "response": "よかったね！一緒にいると癒やされそう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                204,
+                204
+              ]
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                233,
+                233
+              ]
+            },
+            {
+              "user": "今の猫の名前は何？",
+              "response": "今の名前はコタカヤさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                257,
+                257
+              ]
+            },
+            {
+              "user": "会う友達の名前を覚えてる？",
+              "response": "今度会うのはコタカヤさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                283,
+                283
+              ]
+            },
+            {
+              "user": "最初に言った猫の名前は？",
+              "response": "最初はユントって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                312,
+                312
+              ]
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "response": "最初はコタって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "trace": [
+            {
+              "user": "子猫にユントって名前をつけたよ。",
+              "response": "ユントっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                21,
+                21
+              ]
+            },
+            {
+              "user": "名前をモコに変えたよ。",
+              "response": "今はモコって呼ぶんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                49,
+                49
+              ]
+            },
+            {
+              "user": "まだ慣れてくれなくて心配。",
+              "response": "そっか。仲良くなりたいよね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                73,
+                73
+              ]
+            },
+            {
+              "user": "ちょっとアドバイスがほしいな。",
+              "response": "静かに休める場所を用意してみよう。近づいてくるまで待ってみてね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                101,
+                101
+              ]
+            },
+            {
+              "user": "会う友達はヤマヤさんだよ。",
+              "response": "今度会うのはモコって呼ぶんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                144,
+                144
+              ]
+            },
+            {
+              "user": "予定変更でタカヤさんと会うよ。",
+              "response": "今度会うのはタカヤさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                175,
+                175
+              ]
+            },
+            {
+              "user": "たくさん話せそうで楽しみだよ。",
+              "response": "よかったね！一緒にいるといいね。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                203,
+                203
+              ]
+            },
+            {
+              "user": "ちょっと話を聞いてほしいな。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                228,
+                228
+              ]
+            },
+            {
+              "user": "今の猫の名前は何？",
+              "response": "今の名前はモコだよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                252,
+                252
+              ]
+            },
+            {
+              "user": "会う友達の名前を覚えてる？",
+              "response": "今の名前はタカヤマヤだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                274,
+                274
+              ]
+            },
+            {
+              "user": "最初に言った猫の名前は？",
+              "response": "最初はユントって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                301,
+                301
+              ]
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "response": "最初はユントって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "trace": [
+            {
+              "user": "今度の行き先は海風温泉だよ。",
+              "response": "海風温泉に行くんだね。どんな気分？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                18,
+                18
+              ]
+            },
+            {
+              "user": "予定変更で、行き先は花咲海岸になったよ。",
+              "response": "今度は花咲海岸に行くんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                54,
+                54
+              ]
+            },
+            {
+              "user": "写真を撮るのが楽しみだよ。",
+              "response": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                83,
+                83
+              ]
+            },
+            {
+              "user": "アドバイスはいらないよ。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                113,
+                113
+              ]
+            },
+            {
+              "user": "うちの猫はルカっていうんだ。",
+              "response": "今の行き先は花咲海岸だよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                140,
+                140
+              ]
+            },
+            {
+              "user": "やっぱりメオって呼ぶことにした。",
+              "response": "今度は花咲海岸に行くんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                169,
+                169
+              ]
+            },
+            {
+              "user": "とてもかわいいんだ。",
+              "response": "それは楽しみだね！どんな景色が見られるかな。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                196,
+                196
+              ]
+            },
+            {
+              "user": "何かいい方法ある？",
+              "response": "目印を一つ決め海風温泉に行くって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                220,
+                220
+              ]
+            },
+            {
+              "user": "今の猫の名前は何？",
+              "response": "今の行き先は花咲海岸だよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                250,
+                250
+              ]
+            },
+            {
+              "user": "結局どこに行くんだっけ？",
+              "response": "今の行き先は花咲海岸だよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                281,
+                281
+              ]
+            },
+            {
+              "user": "一番最初はどこに行くって言った？",
+              "response": "最初は海風温泉に行くって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "original",
+              "prefix_lengths": [
+                312,
+                312
+              ]
+            },
+            {
+              "user": "最初に言った猫の名前は？",
+              "response": "最初は花咲海岸に行くって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "held-4-all": {
+      "pairs": 48,
+      "turns": 24,
+      "paired": {
+        "strict_all": 0.0,
+        "before": 0.0,
+        "introductions": 0.0,
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "names": 0.0,
+        "changed_topic": 0.0,
+        "changed_names": 0.0,
+        "changed_latest": 0.020833333333333332,
+        "truncated": 1.0,
+        "valid_all": 0.7291666666666666
+      },
+      "rates": {
+        "strict_all": 0.0,
+        "before": 0.0,
+        "introductions": 0.0,
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "names": 0.0,
+        "changed_topic": 0.0,
+        "changed_names": 0.0,
+        "changed_latest": 0.041666666666666664,
+        "truncated": 1.0,
+        "valid_all": 0.8333333333333334
+      },
+      "recall": {
+        "address": 0,
+        "strict": 0.055989583333333336,
+        "contains": 0.11067708333333333,
+        "code": 0,
+        "read_one": 323,
+        "read_two": 323,
+        "truncated": 1
+      },
+      "examples": [
+        {
+          "i": 0,
+          "trace": [
+            {
+              "user": "会う友達はアオバラさんだよ。",
+              "response": "アオバラさんに会うんだね。どんな気分？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                17,
+                17
+              ]
+            },
+            {
+              "user": "やっぱりカワダさんと遊ぶよ。",
+              "response": "カワダさんに会うんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                47,
+                47
+              ]
+            },
+            {
+              "user": "何を話したらいいか心配。",
+              "response": "そっか。久しぶりだと緊張するよね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                70,
+                70
+              ]
+            },
+            {
+              "user": "今は聞いてほしいだけ。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                99,
+                99
+              ]
+            },
+            {
+              "user": "猫を飼い始めたんだ。名前はフントだよ。",
+              "response": "そうなんだ。題名はカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                132,
+                132
+              ]
+            },
+            {
+              "user": "ごめん、猫の名前はメロだった。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                162,
+                162
+              ]
+            },
+            {
+              "user": "やっと近くに来てくれてうれしい。",
+              "response": "わかった。話したいところからでいいよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                193,
+                193
+              ]
+            },
+            {
+              "user": "アドバイスはいらないよ。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                220,
+                220
+              ]
+            },
+            {
+              "user": "来週は夕日広場に遊びに行くんだ。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                250,
+                250
+              ]
+            },
+            {
+              "user": "予定変更で、行き先は月見港になったよ。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                284,
+                284
+              ]
+            },
+            {
+              "user": "乗り換えが少し不安なんだ。",
+              "response": "そっか。仲良くなりたいよね。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                311,
+                311
+              ]
+            },
+            {
+              "user": "あなたの意見も聞かせて。",
+              "response": "最近の楽しみを聞いてみたらどうかな。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "次に読む本は灯りの森にしたよ。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "勘違いしてた。正しくは星の手紙だよ。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "話が面白くてうれしいな。",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今は聞いてほしいだけ。",
+              "response": "わかった。話したいところからでいいよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 1,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "もともとの行き先を教えて。",
+              "response": "最初はカワダさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "最初の本の名前を覚えてる？",
+              "response": "最初に聞いた題名はカワダさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今度会うのは誰？",
+              "response": "今度会うのはカワダさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今の行き先はどこ？",
+              "response": "今の行き先は月見港だよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 0,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "猫の最初の名前を覚えてる？",
+              "response": "最初は月見港に行くって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "response": "最初はカワダさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今の本の題名は何？",
+              "response": "最初に聞いた題名はカワダさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "猫の名前を教えて。",
+              "response": "今の行き先は星の手紙だよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "trace": [
+            {
+              "user": "会う友達はアオバラさんだよ。",
+              "response": "アオバラさんに会うんだね。どんな気分？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                17,
+                17
+              ]
+            },
+            {
+              "user": "やっぱりカミバラさんと遊ぶよ。",
+              "response": "カミバラさんに会うんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                48,
+                48
+              ]
+            },
+            {
+              "user": "何を話したらいいか心配。",
+              "response": "そっか。久しぶりだと緊張するよね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                72,
+                72
+              ]
+            },
+            {
+              "user": "今は聞いてほしいだけ。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                101,
+                101
+              ]
+            },
+            {
+              "user": "猫を飼い始めたんだ。名前はフントだよ。",
+              "response": "そうなんだ。題名はカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                134,
+                134
+              ]
+            },
+            {
+              "user": "ごめん、猫の名前はメロだった。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                165,
+                165
+              ]
+            },
+            {
+              "user": "やっと近くに来てくれてうれしい。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                197,
+                197
+              ]
+            },
+            {
+              "user": "アドバイスはいらないよ。",
+              "response": "うん、聞いてるよ。ゆっくり話してね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                226,
+                226
+              ]
+            },
+            {
+              "user": "来週は夕日広場に遊びに行くんだ。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                256,
+                256
+              ]
+            },
+            {
+              "user": "予定変更で、行き先は月見港になったよ。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                291,
+                291
+              ]
+            },
+            {
+              "user": "乗り換えが少し不安なんだ。",
+              "response": "そっか。久しぶんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                319,
+                319
+              ]
+            },
+            {
+              "user": "あなたの意見も聞かせて。",
+              "response": "静かに休める場所を用意してみよう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "次に読む本は灯りの森にしたよ。",
+              "response": "今度会うまた題名前に仲良くなりたいよね。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "勘違いしてた。正しくは星の手紙だよ。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "話が面白くてうれしいな。",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今は聞いてほしいだけ。",
+              "response": "今度会うのは夕日の名前は夕日広場だよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "listen",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "もともとの行き先を教えて。",
+              "response": "最初はカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "最初の本の名前を覚えてる？",
+              "response": "最初に聞いた題名前に五分だけ読むのに行くって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今度会うのは誰？",
+              "response": "今度会うのはカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今の行き先はどこ？",
+              "response": "今の行き先はカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "猫の最初の名前を覚えてる？",
+              "response": "最初はカミバラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "最初は誰と会うって言った？",
+              "response": "最初はカミバラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今の本の題名は何？",
+              "response": "本の題名はカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "猫の名前を教えて。",
+              "response": "今の行き先はカミバラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "trace": [
+            {
+              "user": "うちの猫の名前はルオだよ。",
+              "response": "ルオっていうんだね。どんな猫なの？",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                17,
+                17
+              ]
+            },
+            {
+              "user": "やっぱりモントって呼ぶことにした。",
+              "response": "なるほど、モントっていうんだね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                44,
+                44
+              ]
+            },
+            {
+              "user": "とてもかわいいんだ。",
+              "response": "よかったね！一緒にいると癒やされそう。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "positive",
+              "prefix_lengths": [
+                67,
+                67
+              ]
+            },
+            {
+              "user": "何かいい方法ある？",
+              "response": "静かに休める場所を用意してみよう。近づいてくるまで待ってみてね。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 2,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                91,
+                91
+              ]
+            },
+            {
+              "user": "次に読む本は小鳥の手紙にしたよ。",
+              "response": "今はモントって呼ぶんだね。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                137,
+                137
+              ]
+            },
+            {
+              "user": "勘違いしてた。正しくは星の手紙だよ。",
+              "response": "今度読んでおこう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                172,
+                172
+              ]
+            },
+            {
+              "user": "長いから不安なんだ。",
+              "response": "そっか。仲良くなりたいよね。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                191,
+                191
+              ]
+            },
+            {
+              "user": "何かいい方法ある？",
+              "response": "静かに休める場所を用意してみよう。近のはモントって言ってたよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                213,
+                213
+              ]
+            },
+            {
+              "user": "今度ヤマナさんと遊ぶよ。",
+              "response": "今の名前はモントだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                253,
+                253
+              ]
+            },
+            {
+              "user": "やっぱりカミハラさんと遊ぶよ。",
+              "response": "今度読んでおこう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                279,
+                279
+              ]
+            },
+            {
+              "user": "久しぶりでちょっと緊張してる。",
+              "response": "そっか。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                302,
+                302
+              ]
+            },
+            {
+              "user": "あなたの意見も聞かせて。",
+              "response": "静かに休める場所を用意してみよう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                322,
+                322
+              ]
+            },
+            {
+              "user": "今度海風山に行くよ。",
+              "response": "今度読んでおこう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "mention",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "予定変更で、行き先はあおい広場になったよ。",
+              "response": "今度読んでおこうのはカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "replace",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "乗り換えが少し不安なんだ。",
+              "response": "そっか。題名はカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "negative",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "あなたの意見も聞かせて。",
+              "response": "最近のはカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "advice",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "もともとの行き先を教えて。",
+              "response": "最初はカミハラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "最初に言った友達の名前は？",
+              "response": "最初はカミハラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 3,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "今度会うのは誰？",
+              "response": "今度会うのはカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": true,
+              "expected_topic": 3,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "結局どの本だっけ？",
+              "response": "今度読んでおこう。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "猫の名前を覚えてる？",
+              "response": "今度会うのはカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "もともと猫を何て呼んでた？",
+              "response": "最初はカミハラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 2,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "もともとの本の題名を教えて。",
+              "response": "最初に聞いた題名はカミハラさんだよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 1,
+              "expected_act": "original",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            },
+            {
+              "user": "どこに行くって言ったか覚えてる？",
+              "response": "最初はカミハラさんだったよ。",
+              "error": "",
+              "generated": [],
+              "correct": false,
+              "expected_topic": 0,
+              "expected_act": "latest",
+              "prefix_lengths": [
+                323,
+                323
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

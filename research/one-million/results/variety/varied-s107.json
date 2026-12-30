@@ -1,0 +1,1049 @@
+{
+  "initial": "varspan-s95.pt",
+  "method": "varied",
+  "seed": 107,
+  "steps": 3072,
+  "lr": 0.00056,
+  "warmup": 112,
+  "decision_weight": 1.0,
+  "weights": {
+    "start": [
+      17,
+      14
+    ],
+    "emotion": [
+      12,
+      10
+    ],
+    "recall": [
+      13,
+      9
+    ],
+    "choice": [
+      20,
+      11
+    ],
+    "route": [
+      8,
+      16
+    ],
+    "summary": [
+      5,
+      5
+    ],
+    "reject": [
+      3,
+      8
+    ],
+    "change": [
+      4,
+      8
+    ],
+    "detail": [
+      2,
+      6
+    ],
+    "proposal": [
+      2,
+      7
+    ],
+    "encode": [
+      4,
+      16
+    ],
+    "voice": [
+      4,
+      16
+    ],
+    "free": [
+      3,
+      16
+    ],
+    "chat": [
+      3,
+      10
+    ]
+  },
+  "params": {
+    "learned": 993401,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996667
+  },
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "curve": [
+    {
+      "step": 256,
+      "ce": 0.23075273226570298,
+      "sec": 528.9679894680012,
+      "dev": {
+        "plain-start": {
+          "ce": 0.04873259365558624,
+          "decision": 0.0017429380677640438,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.06684711575508118,
+          "decision": 0.022649727761745453,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0016263865400105715,
+          "decision": 0.0031577572226524353,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.26887187361717224,
+          "decision": 0.1321849375963211,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 2.8703841962851584e-05
+        },
+        "plain-summary": {
+          "ce": 0.1715417206287384
+        },
+        "varied-start": {
+          "ce": 0.08905801922082901,
+          "decision": 0.24899417161941528,
+          "spans": 0.875
+        },
+        "varied-emotion": {
+          "ce": 0.14939925074577332,
+          "decision": 0.8223590850830078,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.013970446772873402,
+          "decision": 0.08200633525848389,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.29257145524024963,
+          "decision": 0.357880562543869,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 4.777922367793508e-05
+        },
+        "varied-summary": {
+          "ce": 0.1715417206287384
+        }
+      },
+      "targets": "3ed7461d7842e1e77e571bc3029817b6c009782b0bc8505a75a781af45b63222",
+      "stream": "547bf2c05e1f6c4bb4d50795977db8016c156091eb5903ffbd9b8b58ae9d6ae4",
+      "examples": {
+        "proposal": 70,
+        "choice": 539,
+        "recall": 324,
+        "start": 504,
+        "change": 104,
+        "free": 112,
+        "summary": 65,
+        "emotion": 360,
+        "voice": 144,
+        "reject": 64,
+        "route": 304,
+        "detail": 6,
+        "chat": 80,
+        "encode": 176
+      },
+      "labels": 50136,
+      "positions": 138313,
+      "padded": 168621,
+      "unique_input": 2316
+    },
+    {
+      "step": 512,
+      "ce": 0.18989045624024448,
+      "sec": 959.0232022060081,
+      "dev": {
+        "plain-start": {
+          "ce": 0.05095280706882477,
+          "decision": 0.00031848091748543084,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.05058766156435013,
+          "decision": 0.012645100243389606,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0008446185383945704,
+          "decision": 0.003216509008780122,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.23044510185718536,
+          "decision": 0.04072899371385574,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 9.456220868742093e-05
+        },
+        "plain-summary": {
+          "ce": 0.1679716408252716
+        },
+        "varied-start": {
+          "ce": 0.05926566943526268,
+          "decision": 0.05093755945563316,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.09855576604604721,
+          "decision": 0.5449525713920593,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.0037280023097991943,
+          "decision": 0.023263392969965935,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.252838671207428,
+          "decision": 0.24584558606147766,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 9.635036258259788e-05
+        },
+        "varied-summary": {
+          "ce": 0.1679716408252716
+        }
+      },
+      "targets": "9fb5349ff30eb28f373646c36e529054b0d39d97d1bfb7e92b46f9031309480b",
+      "stream": "c556f015090788723c87f9c951fe2407852fdc7536035c4fe5f1278048d263eb",
+      "examples": {
+        "proposal": 126,
+        "choice": 1177,
+        "recall": 603,
+        "start": 994,
+        "change": 208,
+        "free": 224,
+        "summary": 145,
+        "emotion": 650,
+        "voice": 352,
+        "reject": 104,
+        "route": 752,
+        "detail": 24,
+        "chat": 110,
+        "encode": 288
+      },
+      "labels": 102838,
+      "positions": 277520,
+      "padded": 338809,
+      "unique_input": 4665
+    },
+    {
+      "step": 768,
+      "ce": 0.2072108505300607,
+      "sec": 1291.898108334004,
+      "dev": {
+        "plain-start": {
+          "ce": 0.0540289580821991,
+          "decision": 0.0011346865212544799,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.0438670739531517,
+          "decision": 0.003108229488134384,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0013971008593216538,
+          "decision": 0.008887166157364845,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.251880407333374,
+          "decision": 0.02446984127163887,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 1.2117311598558445e-05
+        },
+        "plain-summary": {
+          "ce": 0.1669994443655014
+        },
+        "varied-start": {
+          "ce": 0.06765182316303253,
+          "decision": 0.12133412808179855,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.05571643263101578,
+          "decision": 0.06919700652360916,
+          "spans": 0.9166666865348816
+        },
+        "varied-recall": {
+          "ce": 0.004119678866118193,
+          "decision": 0.02191879414021969,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.26500093936920166,
+          "decision": 0.1688414216041565,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 1.3624831808556337e-05
+        },
+        "varied-summary": {
+          "ce": 0.1669994443655014
+        }
+      },
+      "targets": "2881651d107139d3f562137f7b5985a4689df52054d99eda0bae418611f0333d",
+      "stream": "7fa9884d2b516ad36d7c849de2bf8ee5dfaf76b48b5645706ebeb3c923de2632",
+      "examples": {
+        "proposal": 147,
+        "choice": 1881,
+        "recall": 900,
+        "start": 1498,
+        "change": 280,
+        "free": 320,
+        "summary": 225,
+        "emotion": 970,
+        "voice": 576,
+        "reject": 128,
+        "route": 1056,
+        "detail": 42,
+        "chat": 190,
+        "encode": 448
+      },
+      "labels": 156156,
+      "positions": 417965,
+      "padded": 508355,
+      "unique_input": 6998
+    },
+    {
+      "step": 1024,
+      "ce": 0.2019717492248731,
+      "sec": 1549.269619579005,
+      "dev": {
+        "plain-start": {
+          "ce": 0.043574731796979904,
+          "decision": 0.0002449206658639014,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.0528583861887455,
+          "decision": 0.0006507104844786227,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0004915104364044964,
+          "decision": 0.0019145449623465538,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.24260355532169342,
+          "decision": 0.03872807323932648,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 0.00179253239184618
+        },
+        "plain-summary": {
+          "ce": 0.1706983894109726
+        },
+        "varied-start": {
+          "ce": 0.043456558138132095,
+          "decision": 0.006548975128680468,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.06874936074018478,
+          "decision": 0.08645500987768173,
+          "spans": 0.9166666865348816
+        },
+        "varied-recall": {
+          "ce": 0.0031697950325906277,
+          "decision": 0.0221863966435194,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.26881396770477295,
+          "decision": 0.2699672281742096,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 0.0025477989111095667
+        },
+        "varied-summary": {
+          "ce": 0.1706983894109726
+        }
+      },
+      "targets": "7a8887f9aeee8ca2664456966a2e26789eaf70c6809ee4bc4e10797037b3e521",
+      "stream": "a21dc493b1020c963a8cacc09ce5ca277bbc8537d0ef3c80817b041c892569a5",
+      "examples": {
+        "proposal": 182,
+        "choice": 2431,
+        "recall": 1206,
+        "start": 2044,
+        "change": 384,
+        "free": 448,
+        "summary": 300,
+        "emotion": 1280,
+        "voice": 784,
+        "reject": 176,
+        "route": 1360,
+        "detail": 60,
+        "chat": 290,
+        "encode": 608
+      },
+      "labels": 208271,
+      "positions": 556573,
+      "padded": 674969,
+      "unique_input": 9249
+    },
+    {
+      "step": 1280,
+      "ce": 0.17941943777153394,
+      "sec": 1803.8667212320142,
+      "dev": {
+        "plain-start": {
+          "ce": 0.04509495943784714,
+          "decision": 0.0003280609380453825,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.059713851660490036,
+          "decision": 0.0007664270815439522,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0003495585697237402,
+          "decision": 0.0008489067549817264,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.22268365323543549,
+          "decision": 0.02694673091173172,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 8.509334293194115e-05
+        },
+        "plain-summary": {
+          "ce": 0.16383853554725647
+        },
+        "varied-start": {
+          "ce": 0.04388526454567909,
+          "decision": 0.0028021710459142923,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.06388688087463379,
+          "decision": 0.03254556283354759,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.00047218677354976535,
+          "decision": 0.001286770449951291,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.24300925433635712,
+          "decision": 0.24640199542045593,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 0.0002001466928049922
+        },
+        "varied-summary": {
+          "ce": 0.16383853554725647
+        }
+      },
+      "targets": "c710d74b7f402bb61de1abd27b55b0af6bcc583cbb33c583ed6ab5cb2d041283",
+      "stream": "c83eede00bb32000572e891cde1af2c72157ee81dc71f8dac3c022d25d7eb216",
+      "examples": {
+        "proposal": 231,
+        "choice": 2992,
+        "recall": 1557,
+        "start": 2632,
+        "change": 440,
+        "free": 512,
+        "summary": 355,
+        "emotion": 1660,
+        "voice": 896,
+        "reject": 264,
+        "route": 1648,
+        "detail": 90,
+        "chat": 350,
+        "encode": 768
+      },
+      "labels": 260965,
+      "positions": 699224,
+      "padded": 847638,
+      "unique_input": 11615
+    },
+    {
+      "step": 1536,
+      "ce": 0.15362812020586172,
+      "sec": 2042.4003291820118,
+      "dev": {
+        "plain-start": {
+          "ce": 0.04367879405617714,
+          "decision": 0.0003980891779065132,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.05012894794344902,
+          "decision": 0.0011910164030268788,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0002515728701837361,
+          "decision": 0.0004873549332842231,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.25123003125190735,
+          "decision": 0.015786468982696533,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 0.00014049811579752713
+        },
+        "plain-summary": {
+          "ce": 0.16952131688594818
+        },
+        "varied-start": {
+          "ce": 0.0437602698802948,
+          "decision": 0.0009285274427384138,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.051676951348781586,
+          "decision": 0.018174590542912483,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.0004707660700660199,
+          "decision": 0.0016384882619604468,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.2662647068500519,
+          "decision": 0.161300390958786,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 0.00021649444533977658
+        },
+        "varied-summary": {
+          "ce": 0.16952131688594818
+        }
+      },
+      "targets": "cd21103bca514c3f95715915349765f879d5ea92591dece4b742977cb519f442",
+      "stream": "e37770170d52754ff64cb8fd5e2695f1c49b9adf73852dc58c9de8e411164e5d",
+      "examples": {
+        "proposal": 259,
+        "choice": 3520,
+        "recall": 1980,
+        "start": 3248,
+        "change": 504,
+        "free": 704,
+        "summary": 415,
+        "emotion": 1940,
+        "voice": 1088,
+        "reject": 320,
+        "route": 1904,
+        "detail": 126,
+        "chat": 390,
+        "encode": 896
+      },
+      "labels": 313391,
+      "positions": 840141,
+      "padded": 1018221,
+      "unique_input": 13925
+    },
+    {
+      "step": 1792,
+      "ce": 0.18274574752076533,
+      "sec": 2315.685370858002,
+      "dev": {
+        "plain-start": {
+          "ce": 0.03685291111469269,
+          "decision": 0.00019086089741904289,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.05089737847447395,
+          "decision": 0.0006178022013045847,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.000244128008489497,
+          "decision": 0.0006504119955934584,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.24689984321594238,
+          "decision": 0.025847578421235085,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 2.724989280977752e-05
+        },
+        "plain-summary": {
+          "ce": 0.16084416210651398
+        },
+        "varied-start": {
+          "ce": 0.037968944758176804,
+          "decision": 0.0013499925844371319,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.05267908424139023,
+          "decision": 0.00491928867995739,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.00030085837352089584,
+          "decision": 0.0009445978212170303,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.2669462561607361,
+          "decision": 0.21487285196781158,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 2.146362567145843e-05
+        },
+        "varied-summary": {
+          "ce": 0.16084416210651398
+        }
+      },
+      "targets": "4e4f3226bd950d7e8edc5c79ef71c6cd08574d1f68687ad3bb2db32dc51b3041",
+      "stream": "70107fb85a6a2b419e50fb59cab58f8a4c3b3be2144f3fe53da10269cc32c3d1",
+      "examples": {
+        "proposal": 273,
+        "choice": 4048,
+        "recall": 2286,
+        "start": 3808,
+        "change": 576,
+        "free": 816,
+        "summary": 475,
+        "emotion": 2270,
+        "voice": 1280,
+        "reject": 392,
+        "route": 2272,
+        "detail": 150,
+        "chat": 490,
+        "encode": 1104
+      },
+      "labels": 364904,
+      "positions": 978846,
+      "padded": 1187265,
+      "unique_input": 16188
+    },
+    {
+      "step": 2048,
+      "ce": 0.17835955702218406,
+      "sec": 2564.7777489090076,
+      "dev": {
+        "plain-start": {
+          "ce": 0.03920487314462662,
+          "decision": 0.0007282625883817673,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.0443168580532074,
+          "decision": 0.0004561383102554828,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0002014498895732686,
+          "decision": 0.0001947567070601508,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.23609881103038788,
+          "decision": 0.016120759770274162,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 2.5797569833230227e-05
+        },
+        "plain-summary": {
+          "ce": 0.16091607511043549
+        },
+        "varied-start": {
+          "ce": 0.040609292685985565,
+          "decision": 0.0033892577048391104,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.04446659982204437,
+          "decision": 0.0018264548853039742,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.00029205885948613286,
+          "decision": 0.0005983479204587638,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.25686490535736084,
+          "decision": 0.2006092220544815,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 9.604964725440368e-05
+        },
+        "varied-summary": {
+          "ce": 0.16091607511043549
+        }
+      },
+      "targets": "b433fd0169af8764c88f0f9b2e90e1dbab6627a849c1e3e6a99540190cbb89e2",
+      "stream": "9bf7eedd64ced0e9dea95ff14184abdd662ebdba1861c07616d86885cf9dcc77",
+      "examples": {
+        "proposal": 322,
+        "choice": 4576,
+        "recall": 2628,
+        "start": 4396,
+        "change": 656,
+        "free": 1008,
+        "summary": 500,
+        "emotion": 2580,
+        "voice": 1520,
+        "reject": 432,
+        "route": 2528,
+        "detail": 198,
+        "chat": 580,
+        "encode": 1264
+      },
+      "labels": 415577,
+      "positions": 1115942,
+      "padded": 1354643,
+      "unique_input": 18378
+    },
+    {
+      "step": 2304,
+      "ce": 0.181525210851888,
+      "sec": 2829.4805185020086,
+      "dev": {
+        "plain-start": {
+          "ce": 0.049666956067085266,
+          "decision": 0.0002444320998620242,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.04493330046534538,
+          "decision": 0.0003831919748336077,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.00018013818771578372,
+          "decision": 0.0002411186578683555,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.23139794170856476,
+          "decision": 0.023039307445287704,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 1.437780065316474e-05
+        },
+        "plain-summary": {
+          "ce": 0.15931923687458038
+        },
+        "varied-start": {
+          "ce": 0.05087623372673988,
+          "decision": 0.0011402092641219497,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.04474063217639923,
+          "decision": 0.0028389254584908485,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.0002314997254870832,
+          "decision": 0.000367793400073424,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.27038514614105225,
+          "decision": 0.3577292859554291,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 6.299989763647318e-05
+        },
+        "varied-summary": {
+          "ce": 0.15931923687458038
+        }
+      },
+      "targets": "eb60dc958f3fac6aa9131f266d925064b2043b2532e91216d6a3e9da9dc8bd3f",
+      "stream": "ee93ab09bdaa2c76527c0a8dcc90931ddf3778d58902dc5c56a8b880998430e1",
+      "examples": {
+        "proposal": 357,
+        "choice": 5148,
+        "recall": 2961,
+        "start": 4984,
+        "change": 776,
+        "free": 1072,
+        "summary": 575,
+        "emotion": 2890,
+        "voice": 1632,
+        "reject": 488,
+        "route": 2816,
+        "detail": 216,
+        "chat": 690,
+        "encode": 1408
+      },
+      "labels": 467052,
+      "positions": 1255702,
+      "padded": 1523607,
+      "unique_input": 20668
+    },
+    {
+      "step": 2560,
+      "ce": 0.16641703403758512,
+      "sec": 2978.991026394011,
+      "dev": {
+        "plain-start": {
+          "ce": 0.045403964817523956,
+          "decision": 0.00018071237718686461,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.04771348461508751,
+          "decision": 0.0003349827602505684,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.0003006942570209503,
+          "decision": 0.001120415865443647,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.23600445687770844,
+          "decision": 0.011036377400159836,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 1.4747852219443303e-05
+        },
+        "plain-summary": {
+          "ce": 0.15721607208251953
+        },
+        "varied-start": {
+          "ce": 0.04637524113059044,
+          "decision": 0.0016418049344792962,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.047564417123794556,
+          "decision": 0.0016673140926286578,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.00034613371826708317,
+          "decision": 0.001238325610756874,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.25660330057144165,
+          "decision": 0.20070311427116394,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 7.588598964503035e-05
+        },
+        "varied-summary": {
+          "ce": 0.15721607208251953
+        }
+      },
+      "targets": "4dcec3a705004d05eba667b5e4db6686fcfacf9ea4fb815ad9fd14ff913623c5",
+      "stream": "302e3b10ff3ffa0b2bf3e7b3c27fe93b37775335184ea07059bfaf16db022cdb",
+      "examples": {
+        "proposal": 385,
+        "choice": 5720,
+        "recall": 3177,
+        "start": 5544,
+        "change": 840,
+        "free": 1232,
+        "summary": 690,
+        "emotion": 3140,
+        "voice": 1744,
+        "reject": 600,
+        "route": 3248,
+        "detail": 234,
+        "chat": 760,
+        "encode": 1600
+      },
+      "labels": 519231,
+      "positions": 1392680,
+      "padded": 1690780,
+      "unique_input": 22849
+    },
+    {
+      "step": 2816,
+      "ce": 0.15946614171622095,
+      "sec": 3109.409495387008,
+      "dev": {
+        "plain-start": {
+          "ce": 0.0446343868970871,
+          "decision": 0.0002300501218996942,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.03983291983604431,
+          "decision": 0.0002987045154441148,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.00017398952331859618,
+          "decision": 0.0003257928474340588,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.228476420044899,
+          "decision": 0.011436955071985722,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 8.637843166070525e-06
+        },
+        "plain-summary": {
+          "ce": 0.15825006365776062
+        },
+        "varied-start": {
+          "ce": 0.044628649950027466,
+          "decision": 0.003034795867279172,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.040106307715177536,
+          "decision": 0.0010018449975177646,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.00021111432579346,
+          "decision": 0.0004027790855616331,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.24954046308994293,
+          "decision": 0.2036305069923401,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 2.665454667294398e-05
+        },
+        "varied-summary": {
+          "ce": 0.15825006365776062
+        }
+      },
+      "targets": "6341e7d742a5da50548816febfaccf3eb6e8373070511426797c6fdec8528ecc",
+      "stream": "4f203dfd4c3f33c894e758ac3fdc26b8d91fdbee3b910b86e4517517a0743ae2",
+      "examples": {
+        "proposal": 427,
+        "choice": 6138,
+        "recall": 3456,
+        "start": 6146,
+        "change": 936,
+        "free": 1440,
+        "summary": 745,
+        "emotion": 3500,
+        "voice": 1904,
+        "reject": 672,
+        "route": 3584,
+        "detail": 270,
+        "chat": 830,
+        "encode": 1808
+      },
+      "labels": 569167,
+      "positions": 1526561,
+      "padded": 1854903,
+      "unique_input": 24996
+    },
+    {
+      "step": 3072,
+      "ce": 0.1663898408917104,
+      "sec": 3261.4059833920037,
+      "dev": {
+        "plain-start": {
+          "ce": 0.04308066889643669,
+          "decision": 0.00025968850241042674,
+          "spans": 1.0
+        },
+        "plain-emotion": {
+          "ce": 0.04619942605495453,
+          "decision": 0.0002686709922272712,
+          "spans": 1.0
+        },
+        "plain-recall": {
+          "ce": 0.00015841619460843503,
+          "decision": 0.00017959822434931993,
+          "spans": 1.0
+        },
+        "plain-choice": {
+          "ce": 0.2231951653957367,
+          "decision": 0.009207491762936115,
+          "spans": 1.0
+        },
+        "plain-route": {
+          "ce": 9.124621101364028e-06
+        },
+        "plain-summary": {
+          "ce": 0.157517209649086
+        },
+        "varied-start": {
+          "ce": 0.04341207072138786,
+          "decision": 0.0015737781068310142,
+          "spans": 1.0
+        },
+        "varied-emotion": {
+          "ce": 0.04665430635213852,
+          "decision": 0.0010037890169769526,
+          "spans": 1.0
+        },
+        "varied-recall": {
+          "ce": 0.0001975844643311575,
+          "decision": 0.000326559878885746,
+          "spans": 1.0
+        },
+        "varied-choice": {
+          "ce": 0.24179716408252716,
+          "decision": 0.18278835713863373,
+          "spans": 1.0
+        },
+        "varied-route": {
+          "ce": 2.5662671760073863e-05
+        },
+        "varied-summary": {
+          "ce": 0.157517209649086
+        }
+      },
+      "targets": "03af0849228f473c4ba484116a0d4e08f6f729e7e4de9cc1de04c45ac7215556",
+      "stream": "b05867e95dfa62ce4ad4e6879d613f43c95dd4c0e87bdd018b74da5e8f110545",
+      "examples": {
+        "proposal": 483,
+        "choice": 6754,
+        "recall": 3744,
+        "start": 6748,
+        "change": 1016,
+        "free": 1552,
+        "summary": 820,
+        "emotion": 3780,
+        "voice": 2080,
+        "reject": 728,
+        "route": 3872,
+        "detail": 312,
+        "chat": 900,
+        "encode": 1920
+      },
+      "labels": 623181,
+      "positions": 1665897,
+      "padded": 2023920,
+      "unique_input": 27238
+    }
+  ]
+}

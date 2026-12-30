@@ -1,0 +1,30 @@
+{
+  "path": "replay-r1-71.pt",
+  "split": "dev",
+  "params": {
+    "learned": 935556,
+    "frozen": 39,
+    "buffers": 16,
+    "total": 935611
+  },
+  "torch": "2.16.0+cpu",
+  "real": {
+    "n": 872,
+    "dialogs": 218,
+    "chars": 19915,
+    "bits_per_char": 3.6630656371238346,
+    "advantage_nats": 6.154191389185822,
+    "retrieval4": 0.7740825688073395
+  },
+  "delayed": {
+    "n": 781,
+    "valid_original": 0.9974391805377721,
+    "recall_original": 0.9039692701664532,
+    "bare_repeat": 0.04865556978233035,
+    "valid_swap": 0.9795134443021767,
+    "recall_swap": 0.8693982074263764,
+    "both_swap": 0.7912932138284251,
+    "forced_prefix_both": 1.0,
+    "forced_prefix_margin": 35.077310656877806
+  }
+}

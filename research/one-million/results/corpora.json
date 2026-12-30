@@ -1,0 +1,71 @@
+{
+  "real": {
+    "omitted": {
+      "cross_split": 5473,
+      "exact_copy": 6
+    },
+    "train": {
+      "dialogues": 7690,
+      "utterances": 231402,
+      "chars": 5353208,
+      "sha": "7c097c6bbf18b017187add7d2b6874840c5b3db32d0abe3e1ecfc6a3d204f94f",
+      "speakers": 173
+    },
+    "dev": {
+      "dialogues": 218,
+      "utterances": 6552,
+      "chars": 144929,
+      "sha": "5ffc5e04c32bb7cedfa132bc548e567b5409338861ad4eca8a8b9164f21b0208",
+      "speakers": 16
+    },
+    "test": {
+      "dialogues": 196,
+      "utterances": 5880,
+      "chars": 115282,
+      "sha": "ae7d28741095311772f376b9900c7288c87b59250fbbb0758df6024fee9ef64a",
+      "speakers": 16
+    }
+  },
+  "short": {
+    "omitted": {},
+    "train": {
+      "dialogues": 8036,
+      "utterances": 35836,
+      "chars": 512396,
+      "sha": "ac018f139d6c76effc18ee672dd31ca9aa8c505c93cf387b0fe48893c075f908"
+    },
+    "dev": {
+      "dialogues": 1020,
+      "utterances": 4530,
+      "chars": 64360,
+      "sha": "b18cab1dd9f3035a1fad149f9b336077850e7ba1dca4acd74e604a7e5da05a57"
+    },
+    "test": {
+      "dialogues": 944,
+      "utterances": 4182,
+      "chars": 60183,
+      "sha": "57d87733d6da872d4e0dc8c42355bc23608142914fb2606176743bdf0e3882eb"
+    }
+  },
+  "long": {
+    "omitted": {},
+    "train": {
+      "dialogues": 8020,
+      "utterances": 67286,
+      "chars": 650566,
+      "sha": "c02415abfc55a3418af94f5403a7194c54f243542c3750505e1795997974dcf1"
+    },
+    "dev": {
+      "dialogues": 979,
+      "utterances": 8214,
+      "chars": 80039,
+      "sha": "1c493c6bf49c929bb981155a8018c8a97f64a04d59bae98daff4db0f3622b1a9"
+    },
+    "test": {
+      "dialogues": 1001,
+      "utterances": 8376,
+      "chars": 81588,
+      "sha": "08d091b1bbc51b17e7aeac08e053ac96a5252f3a3afb4a90d406203f09aaa1d2"
+    }
+  }
+}

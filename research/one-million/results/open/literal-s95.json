@@ -1,0 +1,1381 @@
+{
+  "initial": "agenda-s92.pt",
+  "seed": 95,
+  "method": "literal",
+  "steps": 5120,
+  "lr": 0.00075,
+  "warmup": 144,
+  "context": 320,
+  "weights": {
+    "start": [
+      17,
+      14
+    ],
+    "emotion": [
+      17,
+      10
+    ],
+    "recall": [
+      27,
+      8
+    ],
+    "router": [
+      7,
+      18
+    ],
+    "summary": [
+      4,
+      5
+    ],
+    "proposal": [
+      2,
+      7
+    ],
+    "change": [
+      3,
+      8
+    ],
+    "reject": [
+      3,
+      8
+    ],
+    "detail": [
+      2,
+      6
+    ],
+    "half": [
+      2,
+      12
+    ],
+    "free": [
+      2,
+      20
+    ],
+    "encode": [
+      5,
+      16
+    ],
+    "voice": [
+      5,
+      16
+    ],
+    "social": [
+      2,
+      16
+    ],
+    "chat": [
+      2,
+      10
+    ]
+  },
+  "coefficients": {
+    "learned": 993177,
+    "frozen": 3238,
+    "buffers": 28,
+    "total": 996443
+  },
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "curve": [
+    {
+      "step": 256,
+      "train": 1.0055509985160804,
+      "dev": {
+        "start": {
+          "nll": 0.32139110565185547,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 1.0122679471969604,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.26697275042533875,
+          "prefix": null
+        },
+        "router": {
+          "nll": 2.267507261421997e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18849077820777893,
+          "prefix": 0.0017976363888010383
+        },
+        "change": {
+          "nll": 0.28383365273475647,
+          "prefix": 0.22161909937858582
+        },
+        "chat": {
+          "nll": 3.460498571395874,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.12135453522205353,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0006813068757764995,
+          "prefix": null
+        }
+      },
+      "sec": 573.1080280390015,
+      "examples": {
+        "router": 432,
+        "encode": 192,
+        "detail": 30,
+        "change": 72,
+        "recall": 512,
+        "start": 588,
+        "social": 64,
+        "free": 120,
+        "emotion": 430,
+        "summary": 60,
+        "reject": 56,
+        "chat": 50,
+        "voice": 256,
+        "half": 48,
+        "proposal": 21
+      },
+      "positions": 197200,
+      "padded": 253824,
+      "scored": 39237,
+      "plans": 2009,
+      "signature": "dd1d0d5de35ab96f1664c950308b91a01c925890c2912efd845a0572b91a95ab"
+    },
+    {
+      "step": 512,
+      "train": 0.33006599122019964,
+      "dev": {
+        "start": {
+          "nll": 0.13804315030574799,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.41832593083381653,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.09857708215713501,
+          "prefix": null
+        },
+        "router": {
+          "nll": 3.796222881646827e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.19174730777740479,
+          "prefix": 0.0034008403308689594
+        },
+        "change": {
+          "nll": 0.25852057337760925,
+          "prefix": 0.2280576527118683
+        },
+        "chat": {
+          "nll": 3.8234691619873047,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10661548376083374,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0013846136862412095,
+          "prefix": null
+        }
+      },
+      "sec": 1151.8385566700017,
+      "examples": {
+        "router": 882,
+        "encode": 464,
+        "detail": 48,
+        "change": 128,
+        "recall": 1056,
+        "start": 1274,
+        "social": 240,
+        "free": 220,
+        "emotion": 780,
+        "summary": 95,
+        "reject": 104,
+        "chat": 90,
+        "voice": 432,
+        "half": 96,
+        "proposal": 49
+      },
+      "positions": 391959,
+      "padded": 507513,
+      "scored": 76453,
+      "plans": 3640,
+      "signature": "cea4932b7522ba0d9b8c516eeceabe60f61d705b8c445ad8f5fcfef7cc136d6e"
+    },
+    {
+      "step": 768,
+      "train": 0.24149915019694393,
+      "dev": {
+        "start": {
+          "nll": 0.16215358674526215,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.1500357687473297,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.031979724764823914,
+          "prefix": null
+        },
+        "router": {
+          "nll": 6.333034980343655e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.21137157082557678,
+          "prefix": 1.2133370637893677
+        },
+        "change": {
+          "nll": 0.3112696707248688,
+          "prefix": 0.24791917204856873
+        },
+        "chat": {
+          "nll": 3.7988579273223877,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.14352431893348694,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0029116312507539988,
+          "prefix": null
+        }
+      },
+      "sec": 1667.3170327250045,
+      "examples": {
+        "router": 1260,
+        "encode": 592,
+        "detail": 78,
+        "change": 184,
+        "recall": 1632,
+        "start": 1960,
+        "social": 336,
+        "free": 320,
+        "emotion": 1140,
+        "summary": 150,
+        "reject": 168,
+        "chat": 150,
+        "voice": 640,
+        "half": 144,
+        "proposal": 84
+      },
+      "positions": 596594,
+      "padded": 771017,
+      "scored": 116382,
+      "plans": 5656,
+      "signature": "0c42bebbe565b093fac4d3028c1541c6213927909aa9e207c7a7fdbf11842110"
+    },
+    {
+      "step": 1024,
+      "train": 0.22818928014650064,
+      "dev": {
+        "start": {
+          "nll": 0.11516904830932617,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.1183190643787384,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.055423811078071594,
+          "prefix": null
+        },
+        "router": {
+          "nll": 8.344001253135502e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.1837257593870163,
+          "prefix": 0.0012337954249233007
+        },
+        "change": {
+          "nll": 0.2681294083595276,
+          "prefix": 0.44741734862327576
+        },
+        "chat": {
+          "nll": 3.4352307319641113,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.13123498857021332,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0017710535321384668,
+          "prefix": null
+        }
+      },
+      "sec": 2168.480686338,
+      "examples": {
+        "router": 1602,
+        "encode": 816,
+        "detail": 102,
+        "change": 240,
+        "recall": 2160,
+        "start": 2576,
+        "social": 416,
+        "free": 400,
+        "emotion": 1570,
+        "summary": 220,
+        "reject": 232,
+        "chat": 220,
+        "voice": 816,
+        "half": 192,
+        "proposal": 126
+      },
+      "positions": 799757,
+      "padded": 1033586,
+      "scored": 156323,
+      "plans": 7784,
+      "signature": "4e290f39357457263440dbd64886ea0b8d151bd51865b6d1d48d8bbf7b8f145f"
+    },
+    {
+      "step": 1280,
+      "train": 0.21353291627492074,
+      "dev": {
+        "start": {
+          "nll": 0.1375853419303894,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07248479872941971,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.023572128266096115,
+          "prefix": null
+        },
+        "router": {
+          "nll": 2.0988614778616466e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.20851673185825348,
+          "prefix": 0.0070186639204621315
+        },
+        "change": {
+          "nll": 0.2874968349933624,
+          "prefix": 0.23770904541015625
+        },
+        "chat": {
+          "nll": 3.5641868114471436,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09740100055932999,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.03677504509687424,
+          "prefix": null
+        }
+      },
+      "sec": 2659.4929049120037,
+      "examples": {
+        "router": 1872,
+        "encode": 1072,
+        "detail": 144,
+        "change": 296,
+        "recall": 2680,
+        "start": 3038,
+        "social": 464,
+        "free": 460,
+        "emotion": 2050,
+        "summary": 270,
+        "reject": 296,
+        "chat": 300,
+        "voice": 1120,
+        "half": 228,
+        "proposal": 203
+      },
+      "positions": 1004792,
+      "padded": 1296324,
+      "scored": 196908,
+      "plans": 10059,
+      "signature": "6208cc2ec6ee04f6cedde11c46c2cd9584b9bc8a6559b118d41241507161e4c9"
+    },
+    {
+      "step": 1536,
+      "train": 0.16902065488182036,
+      "dev": {
+        "start": {
+          "nll": 0.09348612278699875,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.09723661094903946,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.04350310564041138,
+          "prefix": null
+        },
+        "router": {
+          "nll": 2.5240806280635297e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.2033904492855072,
+          "prefix": 0.0012498954311013222
+        },
+        "change": {
+          "nll": 0.2537960708141327,
+          "prefix": 0.2741102874279022
+        },
+        "chat": {
+          "nll": 3.3890838623046875,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11014524102210999,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.02573622576892376,
+          "prefix": null
+        }
+      },
+      "sec": 3121.3821109920027,
+      "examples": {
+        "router": 2268,
+        "encode": 1360,
+        "detail": 174,
+        "change": 328,
+        "recall": 3104,
+        "start": 3654,
+        "social": 560,
+        "free": 660,
+        "emotion": 2590,
+        "summary": 295,
+        "reject": 400,
+        "chat": 350,
+        "voice": 1280,
+        "half": 288,
+        "proposal": 217
+      },
+      "positions": 1200469,
+      "padded": 1552015,
+      "scored": 235765,
+      "plans": 11914,
+      "signature": "98dbc151ff1077ccfa34e7926058d476c909f5e01a99e10e504572bb655b101d"
+    },
+    {
+      "step": 1792,
+      "train": 0.1608435471678703,
+      "dev": {
+        "start": {
+          "nll": 0.09486306458711624,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07637383043766022,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.020966442301869392,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.796378091967199e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18239480257034302,
+          "prefix": 0.0020327407401055098
+        },
+        "change": {
+          "nll": 0.2716773748397827,
+          "prefix": 0.31160587072372437
+        },
+        "chat": {
+          "nll": 3.333617925643921,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.11481446772813797,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.004763181786984205,
+          "prefix": null
+        }
+      },
+      "sec": 3691.7457459060024,
+      "examples": {
+        "router": 2646,
+        "encode": 1504,
+        "detail": 198,
+        "change": 392,
+        "recall": 3720,
+        "start": 4312,
+        "social": 592,
+        "free": 740,
+        "emotion": 3010,
+        "summary": 345,
+        "reject": 448,
+        "chat": 390,
+        "voice": 1472,
+        "half": 348,
+        "proposal": 252
+      },
+      "positions": 1411666,
+      "padded": 1825743,
+      "scored": 273692,
+      "plans": 13881,
+      "signature": "08d7d9a5cfad9e9e064cf5f6f8aee635f4b62b7895dd51b7710bf45058a11225"
+    },
+    {
+      "step": 2048,
+      "train": 0.14221058705769554,
+      "dev": {
+        "start": {
+          "nll": 0.07680656015872955,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.08360486477613449,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.02845664508640766,
+          "prefix": null
+        },
+        "router": {
+          "nll": 3.2346626539947465e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.1822744458913803,
+          "prefix": 0.0011642072349786758
+        },
+        "change": {
+          "nll": 0.30389484763145447,
+          "prefix": 0.19983425736427307
+        },
+        "chat": {
+          "nll": 3.3719167709350586,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09453745931386948,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.000500896479934454,
+          "prefix": null
+        }
+      },
+      "sec": 4228.008131030998,
+      "examples": {
+        "router": 2898,
+        "encode": 1840,
+        "detail": 234,
+        "change": 440,
+        "recall": 4256,
+        "start": 4942,
+        "social": 784,
+        "free": 840,
+        "emotion": 3470,
+        "summary": 400,
+        "reject": 480,
+        "chat": 410,
+        "voice": 1616,
+        "half": 384,
+        "proposal": 287
+      },
+      "positions": 1615699,
+      "padded": 2090052,
+      "scored": 313263,
+      "plans": 15575,
+      "signature": "2c4ffe3877fb8fce7eeb263bc65ca10abd0ff31c9971e378240ef96971620025"
+    },
+    {
+      "step": 2304,
+      "train": 0.12304305531855307,
+      "dev": {
+        "start": {
+          "nll": 0.12632201611995697,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.0669572502374649,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.02514462359249592,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.392777994624339e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.19742736220359802,
+          "prefix": 0.0007841578917577863
+        },
+        "change": {
+          "nll": 0.2780326008796692,
+          "prefix": 0.24472367763519287
+        },
+        "chat": {
+          "nll": 3.5334627628326416,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09121423959732056,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00034056080039590597,
+          "prefix": null
+        }
+      },
+      "sec": 4672.843518531001,
+      "examples": {
+        "router": 3222,
+        "encode": 2016,
+        "detail": 258,
+        "change": 480,
+        "recall": 4808,
+        "start": 5544,
+        "social": 896,
+        "free": 960,
+        "emotion": 4010,
+        "summary": 440,
+        "reject": 520,
+        "chat": 440,
+        "voice": 1824,
+        "half": 432,
+        "proposal": 329
+      },
+      "positions": 1825371,
+      "padded": 2363557,
+      "scored": 351932,
+      "plans": 17213,
+      "signature": "b1f16fea1019d59d368920abf540f2db3329dc4fbdf486c1a9ffce9f2e2f8b62"
+    },
+    {
+      "step": 2560,
+      "train": 0.13308976654196294,
+      "dev": {
+        "start": {
+          "nll": 0.09234379231929779,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07385150343179703,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.017487863078713417,
+          "prefix": null
+        },
+        "router": {
+          "nll": 2.678820055734832e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18301749229431152,
+          "prefix": 0.00164878205396235
+        },
+        "change": {
+          "nll": 0.26069456338882446,
+          "prefix": 0.334661066532135
+        },
+        "chat": {
+          "nll": 3.342261791229248,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10406124591827393,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0003562133351806551,
+          "prefix": null
+        }
+      },
+      "sec": 5141.025885770003,
+      "examples": {
+        "router": 3474,
+        "encode": 2256,
+        "detail": 306,
+        "change": 536,
+        "recall": 5424,
+        "start": 6160,
+        "social": 1008,
+        "free": 1060,
+        "emotion": 4430,
+        "summary": 455,
+        "reject": 568,
+        "chat": 460,
+        "voice": 2112,
+        "half": 456,
+        "proposal": 371
+      },
+      "positions": 2033715,
+      "padded": 2631496,
+      "scored": 391231,
+      "plans": 18844,
+      "signature": "e539d6558c24922d3fcffd1841027d8663d9d2b32661ea1bd205ee70b6ccfb6e"
+    },
+    {
+      "step": 2816,
+      "train": 0.15865230144619574,
+      "dev": {
+        "start": {
+          "nll": 0.08924500644207001,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.0661640390753746,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.010902614332735538,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.8589544197311625e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.1887335628271103,
+          "prefix": 0.0008944901055656374
+        },
+        "change": {
+          "nll": 0.2587275803089142,
+          "prefix": 0.18444016575813293
+        },
+        "chat": {
+          "nll": 3.467461109161377,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.08946418762207031,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0010750540532171726,
+          "prefix": null
+        }
+      },
+      "sec": 5550.395216391997,
+      "examples": {
+        "router": 3816,
+        "encode": 2432,
+        "detail": 348,
+        "change": 624,
+        "recall": 5944,
+        "start": 6832,
+        "social": 1072,
+        "free": 1100,
+        "emotion": 4970,
+        "summary": 495,
+        "reject": 600,
+        "chat": 530,
+        "voice": 2288,
+        "half": 492,
+        "proposal": 385
+      },
+      "positions": 2245563,
+      "padded": 2906658,
+      "scored": 431584,
+      "plans": 20608,
+      "signature": "5329683aaad198646b504b4343c4a729f808a96abe356963af24e0893a20e344"
+    },
+    {
+      "step": 3072,
+      "train": 0.11525243367553958,
+      "dev": {
+        "start": {
+          "nll": 0.12834623456001282,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07958164066076279,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.02676628902554512,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.2795279872079846e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.18758630752563477,
+          "prefix": 0.0005323034711182117
+        },
+        "change": {
+          "nll": 0.24105647206306458,
+          "prefix": 0.20486627519130707
+        },
+        "chat": {
+          "nll": 3.483757257461548,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10976633429527283,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0004283453745301813,
+          "prefix": null
+        }
+      },
+      "sec": 5963.029090226999,
+      "examples": {
+        "router": 4158,
+        "encode": 2608,
+        "detail": 360,
+        "change": 656,
+        "recall": 6496,
+        "start": 7462,
+        "social": 1216,
+        "free": 1180,
+        "emotion": 5390,
+        "summary": 560,
+        "reject": 696,
+        "chat": 550,
+        "voice": 2480,
+        "half": 576,
+        "proposal": 420
+      },
+      "positions": 2446725,
+      "padded": 3167156,
+      "scored": 470394,
+      "plans": 22876,
+      "signature": "09463d4ba8065ddf320e941b4bb6e5cb52fbe905d431db0e11e6d66a4a92a2f4"
+    },
+    {
+      "step": 3328,
+      "train": 0.11136643419304934,
+      "dev": {
+        "start": {
+          "nll": 0.11331510543823242,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.071722112596035,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.011305708438158035,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.2072559002263006e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.180745467543602,
+          "prefix": 0.00047697650734335184
+        },
+        "change": {
+          "nll": 0.2664836347103119,
+          "prefix": 0.1804221272468567
+        },
+        "chat": {
+          "nll": 3.3771731853485107,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09917625039815903,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0009916326962411404,
+          "prefix": null
+        }
+      },
+      "sec": 6307.91540247501,
+      "examples": {
+        "router": 4644,
+        "encode": 2848,
+        "detail": 384,
+        "change": 704,
+        "recall": 6976,
+        "start": 8134,
+        "social": 1328,
+        "free": 1340,
+        "emotion": 5820,
+        "summary": 635,
+        "reject": 744,
+        "chat": 560,
+        "voice": 2576,
+        "half": 624,
+        "proposal": 462
+      },
+      "positions": 2640921,
+      "padded": 3420687,
+      "scored": 508381,
+      "plans": 24871,
+      "signature": "c4aa05c1abd6754d3f8faf98ee33b1004e563bc5a12782fac8dcc0261660b1cf"
+    },
+    {
+      "step": 3584,
+      "train": 0.11025560586708814,
+      "dev": {
+        "start": {
+          "nll": 0.07389352470636368,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.0747724324464798,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.00935311708599329,
+          "prefix": null
+        },
+        "router": {
+          "nll": 9.55917130340822e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17324702441692352,
+          "prefix": 0.0005059292889200151
+        },
+        "change": {
+          "nll": 0.27122625708580017,
+          "prefix": 0.19131122529506683
+        },
+        "chat": {
+          "nll": 3.3902547359466553,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.08594465255737305,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00039931226638145745,
+          "prefix": null
+        }
+      },
+      "sec": 6645.110929053008,
+      "examples": {
+        "router": 5040,
+        "encode": 3136,
+        "detail": 402,
+        "change": 760,
+        "recall": 7448,
+        "start": 8736,
+        "social": 1408,
+        "free": 1420,
+        "emotion": 6220,
+        "summary": 705,
+        "reject": 816,
+        "chat": 580,
+        "voice": 2880,
+        "half": 696,
+        "proposal": 497
+      },
+      "positions": 2835118,
+      "padded": 3671035,
+      "scored": 548885,
+      "plans": 27132,
+      "signature": "7914c6b8aa9a771148e793d0213ee29aadf1d39c330d043ac2d167ba6fa15c60"
+    },
+    {
+      "step": 3840,
+      "train": 0.10315988948014322,
+      "dev": {
+        "start": {
+          "nll": 0.09764674305915833,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07438794523477554,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.005620121955871582,
+          "prefix": null
+        },
+        "router": {
+          "nll": 8.635277481516823e-06,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17466354370117188,
+          "prefix": 0.00048585000331513584
+        },
+        "change": {
+          "nll": 0.2509075701236725,
+          "prefix": 0.16402098536491394
+        },
+        "chat": {
+          "nll": 3.413297176361084,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09683617204427719,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00036068461486138403,
+          "prefix": null
+        }
+      },
+      "sec": 6975.586173226002,
+      "examples": {
+        "router": 5382,
+        "encode": 3392,
+        "detail": 426,
+        "change": 824,
+        "recall": 7992,
+        "start": 9268,
+        "social": 1408,
+        "free": 1660,
+        "emotion": 6730,
+        "summary": 760,
+        "reject": 872,
+        "chat": 600,
+        "voice": 3056,
+        "half": 780,
+        "proposal": 511
+      },
+      "positions": 3040552,
+      "padded": 3939981,
+      "scored": 586336,
+      "plans": 29211,
+      "signature": "6dc7179399f2bcc3d74a7b2e8adf395c16c558f90fdfd3172fe7f866b01e7a03"
+    },
+    {
+      "step": 4096,
+      "train": 0.13725082642466613,
+      "dev": {
+        "start": {
+          "nll": 0.09295859932899475,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.07839570939540863,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.008418849669396877,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.3652138477482367e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.16850896179676056,
+          "prefix": 0.000485212862258777
+        },
+        "change": {
+          "nll": 0.24748912453651428,
+          "prefix": 0.17768824100494385
+        },
+        "chat": {
+          "nll": 3.3840479850769043,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10064303874969482,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0002753275912255049,
+          "prefix": null
+        }
+      },
+      "sec": 7307.613367802005,
+      "examples": {
+        "router": 5706,
+        "encode": 3552,
+        "detail": 456,
+        "change": 864,
+        "recall": 8584,
+        "start": 9926,
+        "social": 1488,
+        "free": 1800,
+        "emotion": 7170,
+        "summary": 795,
+        "reject": 904,
+        "chat": 650,
+        "voice": 3264,
+        "half": 840,
+        "proposal": 560
+      },
+      "positions": 3250835,
+      "padded": 4212948,
+      "scored": 625679,
+      "plans": 30933,
+      "signature": "5d833fbb5039cdcff6903b9137c68d330c19cab6b85c7f721fb1cddcf8c945f8"
+    },
+    {
+      "step": 4352,
+      "train": 0.11781529147702008,
+      "dev": {
+        "start": {
+          "nll": 0.07388561964035034,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.06886477768421173,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.010584437288343906,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.5678722775192e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.1779070645570755,
+          "prefix": 0.0004622799751814455
+        },
+        "change": {
+          "nll": 0.24276642501354218,
+          "prefix": 0.16895286738872528
+        },
+        "chat": {
+          "nll": 3.252375602722168,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.10218962281942368,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00027856582892127335,
+          "prefix": null
+        }
+      },
+      "sec": 7664.528123864009,
+      "examples": {
+        "router": 6048,
+        "encode": 3728,
+        "detail": 498,
+        "change": 936,
+        "recall": 9184,
+        "start": 10500,
+        "social": 1520,
+        "free": 1900,
+        "emotion": 7560,
+        "summary": 855,
+        "reject": 968,
+        "chat": 690,
+        "voice": 3408,
+        "half": 912,
+        "proposal": 623
+      },
+      "positions": 3460221,
+      "padded": 4481704,
+      "scored": 665547,
+      "plans": 33544,
+      "signature": "b18cf2243910d6a2895741255e9cf57ff81319e633d9ecdc1595748cd482ddb2"
+    },
+    {
+      "step": 4608,
+      "train": 0.15258849721398848,
+      "dev": {
+        "start": {
+          "nll": 0.07753092795610428,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.06735248863697052,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.02004755660891533,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.389798489981331e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.17148104310035706,
+          "prefix": 0.00037542663631029427
+        },
+        "change": {
+          "nll": 0.25184229016304016,
+          "prefix": 0.18052181601524353
+        },
+        "chat": {
+          "nll": 3.2383484840393066,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09611717611551285,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.00032801611814647913,
+          "prefix": null
+        }
+      },
+      "sec": 8044.335086220999,
+      "examples": {
+        "router": 6354,
+        "encode": 3920,
+        "detail": 510,
+        "change": 1000,
+        "recall": 9696,
+        "start": 11186,
+        "social": 1568,
+        "free": 1980,
+        "emotion": 8090,
+        "summary": 915,
+        "reject": 1024,
+        "chat": 780,
+        "voice": 3568,
+        "half": 948,
+        "proposal": 644
+      },
+      "positions": 3667697,
+      "padded": 4752907,
+      "scored": 704611,
+      "plans": 35287,
+      "signature": "8b3ed06a63e7c83ce5b4939b5f65ddf122b41c6c7acb197b7f840ba97177563e"
+    },
+    {
+      "step": 4864,
+      "train": 0.12651441060556307,
+      "dev": {
+        "start": {
+          "nll": 0.07903487235307693,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.06534862518310547,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.007810609415173531,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.437734408682445e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.16724850237369537,
+          "prefix": 0.000411137065384537
+        },
+        "change": {
+          "nll": 0.2441481202840805,
+          "prefix": 0.1869654357433319
+        },
+        "chat": {
+          "nll": 3.2259860038757324,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09321938455104828,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.000449118873802945,
+          "prefix": null
+        }
+      },
+      "sec": 8368.625431383007,
+      "examples": {
+        "router": 6678,
+        "encode": 4176,
+        "detail": 552,
+        "change": 1072,
+        "recall": 10288,
+        "start": 11690,
+        "social": 1680,
+        "free": 2060,
+        "emotion": 8480,
+        "summary": 945,
+        "reject": 1152,
+        "chat": 820,
+        "voice": 3696,
+        "half": 1044,
+        "proposal": 672
+      },
+      "positions": 3869471,
+      "padded": 5011684,
+      "scored": 742171,
+      "plans": 38059,
+      "signature": "400115e2476689d1810b942254b76ddee31b3dad63e4b294a93ee0af2c39775a"
+    },
+    {
+      "step": 5120,
+      "train": 0.10264126347005252,
+      "dev": {
+        "start": {
+          "nll": 0.07681547105312347,
+          "prefix": null
+        },
+        "emotion": {
+          "nll": 0.057030465453863144,
+          "prefix": null
+        },
+        "recall": {
+          "nll": 0.0076903365552425385,
+          "prefix": null
+        },
+        "router": {
+          "nll": 1.2358152162050828e-05,
+          "prefix": null
+        },
+        "summary": {
+          "nll": 0.16856472194194794,
+          "prefix": 0.0004512831219471991
+        },
+        "change": {
+          "nll": 0.24678011238574982,
+          "prefix": 0.1892717331647873
+        },
+        "chat": {
+          "nll": 3.204031229019165,
+          "prefix": null
+        },
+        "voice": {
+          "nll": 0.09796886146068573,
+          "prefix": null
+        },
+        "encode": {
+          "nll": 0.0002616993151605129,
+          "prefix": null
+        }
+      },
+      "sec": 8700.301078019002,
+      "examples": {
+        "router": 7092,
+        "encode": 4352,
+        "detail": 588,
+        "change": 1104,
+        "recall": 10848,
+        "start": 12488,
+        "social": 1776,
+        "free": 2160,
+        "emotion": 8850,
+        "summary": 985,
+        "reject": 1192,
+        "chat": 840,
+        "voice": 3872,
+        "half": 1116,
+        "proposal": 707
+      },
+      "positions": 4071540,
+      "padded": 5274023,
+      "scored": 780008,
+      "plans": 39844,
+      "signature": "a6ebc14a6f878db5705e5815485639a6b370a02ccd4838fa368b55b5e89a578a"
+    }
+  ]
+}
