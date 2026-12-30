@@ -1,0 +1,1858 @@
+{
+  "n": 4096,
+  "seed": 59018,
+  "rows": 10000,
+  "base": {
+    "params": 693248,
+    "step": 244141,
+    "loss_in_checkpoint": 1.2209137678146362,
+    "sha256": "f645d924f9aa60daea509de80f45f612ef9bfdc91b095bd225f7ec45fb4624ca"
+  },
+  "models": {
+    "base": {
+      "stats": {
+        "num_samples": 4096,
+        "valid_rate": 0.99853515625,
+        "realizable_rate": 0.99853515625,
+        "clean_rate": 0.998046875,
+        "constraint_violations": {
+          "total": 2,
+          "by_constraint": {
+            "filler_allowed": 1,
+            "slot_allowed": 1
+          },
+          "per_valid_sample": 0.0004889975550122249
+        },
+        "distinct": [
+          {
+            "n": 1,
+            "unique": 192,
+            "total": 38445,
+            "ratio": 0.00499414748341787
+          },
+          {
+            "n": 2,
+            "unique": 1181,
+            "total": 34349,
+            "ratio": 0.034382369210166235
+          }
+        ],
+        "novel_count": 9,
+        "novel_rate": 0.002197265625,
+        "unique_clean": 3195,
+        "by_family": {
+          "verb_adverb": 4,
+          "pred": 1,
+          "location": 1,
+          "time": 1,
+          "noun_adj": 1,
+          "partner": 1
+        },
+        "novel_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@loc",
+              "n:office",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:hear",
+              "@end"
+            ],
+            "japanese": "先週会社でよく聞いた。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:sleep",
+              "@end"
+            ],
+            "japanese": "よく寝ない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@neg",
+              "@with",
+              "n:dog",
+              "@obj",
+              "n:fish",
+              "num:5",
+              "c:round",
+              "@adv",
+              "adv:maybe",
+              "@v",
+              "v:eat",
+              "@end"
+            ],
+            "japanese": "犬と魚を5回たぶん食べません。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@obj",
+              "a:cheap",
+              "n:homework",
+              "num:8",
+              "c:hour",
+              "@adv",
+              "adv:a_little",
+              "@v",
+              "v:do",
+              "@end"
+            ],
+            "japanese": "安い宿題を8時間ちょっとしました。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "n:garden",
+              "@pred",
+              "a:new",
+              "@end"
+            ],
+            "japanese": "庭は新しいです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:today",
+              "@loc",
+              "n:mountain",
+              "@with",
+              "n:older_sister",
+              "@v",
+              "v:shop",
+              "@end"
+            ],
+            "japanese": "今日山で姉と買い物します。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:lunch_break",
+              "@loc",
+              "n:shop",
+              "@with",
+              "n:colleague",
+              "@v",
+              "v:get_off",
+              "@end"
+            ],
+            "japanese": "昼休み店で同僚と降りる。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@loc",
+              "a:interesting",
+              "n:sea",
+              "@obj",
+              "n:music",
+              "@v",
+              "v:hear",
+              "@end"
+            ],
+            "japanese": "おもしろい海で音楽を聞いた。",
+            "violations": []
+          }
+        ],
+        "failed_examples": [
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:every_morning",
+              "@obj",
+              "a:healthy",
+              "n:child",
+              "@v",
+              "v:praise",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got '@plain'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:next_month",
+              "@with",
+              "n:father",
+              "@adv",
+              "a:big",
+              "n:train",
+              "@obj",
+              "n:coffee",
+              "@v",
+              "v:drink",
+              "@end"
+            ],
+            "error": "expected adv:<key> (adverb), got 'a:big'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "a:interesting",
+              "@pred",
+              "a:old",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got 'a:interesting'"
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:lunch_break",
+              "@obj",
+              "n:sports",
+              "@adv",
+              "adv:straight",
+              "@v",
+              "v:cook",
+              "@end"
+            ],
+            "japanese": "昼休みスポーツをまっすぐ料理します。",
+            "violations": [
+              "filler_allowed"
+            ]
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@v",
+              "v:scold",
+              "@end"
+            ],
+            "error": "expected one of ['@plain', '@polite'], got '@v'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "v:play_instrument",
+              "@end"
+            ],
+            "error": "expected '@v', got 'v:play_instrument'"
+          }
+        ]
+      },
+      "next_token": {
+        "new": {
+          "n": 8466,
+          "top1": 0.032246633593196315,
+          "target_nats": 6.743045301225351,
+          "p_target": 0.031607081304662055,
+          "p_valid": 0.9907236013742893,
+          "p_held": 0.03933375038416563,
+          "top_held": 0.03614457831325301,
+          "uniform_held": 0.29944160412444715,
+          "n_candidates": 17.36912355303567
+        },
+        "pred_new": {
+          "n": 931,
+          "top1": 0.0,
+          "target_nats": 6.221450942927605,
+          "p_target": 0.002382644010530924,
+          "p_valid": 0.9981933080997255,
+          "p_held": 0.004540355671623803,
+          "top_held": 0.0,
+          "uniform_held": 0.1873369648611324,
+          "n_candidates": 13.235230934479056
+        },
+        "new_mixed": {
+          "n": 8134,
+          "top1": 0.001844111138431276,
+          "target_nats": 6.97628892211549,
+          "p_target": 0.0036843229383816114,
+          "p_valid": 0.9981152547457895,
+          "p_held": 0.007893164939742521,
+          "top_held": 0.001967051880993361,
+          "uniform_held": 0.2708473838846287,
+          "n_candidates": 18.01696582247357
+        },
+        "verb_new": {
+          "n": 7535,
+          "top1": 0.03623092236230922,
+          "target_nats": 6.8074917972539115,
+          "p_target": 0.03521795736582146,
+          "p_valid": 0.989800668798127,
+          "p_held": 0.04363270864260975,
+          "top_held": 0.040610484406104846,
+          "uniform_held": 0.3132928873565833,
+          "n_candidates": 17.879893828798938
+        },
+        "given": {
+          "n": 1534,
+          "top1": 0.3663624511082138,
+          "target_nats": 2.715006556010789,
+          "p_target": 0.3306803056537705,
+          "p_valid": 0.997983666373751,
+          "p_held": 0.997983666373751,
+          "top_held": 1.0,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "verb_given": {
+          "n": 1534,
+          "top1": 0.3663624511082138,
+          "target_nats": 2.715006556010789,
+          "p_target": 0.3306803056537705,
+          "p_valid": 0.997983666373751,
+          "p_held": 0.997983666373751,
+          "top_held": 1.0,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "new_only": {
+          "n": 332,
+          "top1": 0.7771084337349398,
+          "target_nats": 1.028576589416953,
+          "p_target": 0.715714661278533,
+          "p_valid": 0.8096280937725318,
+          "p_held": 0.8096280937725318,
+          "top_held": 0.8734939759036144,
+          "uniform_held": 1.0,
+          "n_candidates": 1.4969879518072289
+        }
+      },
+      "params": 693264
+    },
+    "topic": {
+      "stats": {
+        "num_samples": 4096,
+        "valid_rate": 0.99853515625,
+        "realizable_rate": 0.99853515625,
+        "clean_rate": 0.998046875,
+        "constraint_violations": {
+          "total": 2,
+          "by_constraint": {
+            "filler_allowed": 1,
+            "slot_allowed": 1
+          },
+          "per_valid_sample": 0.0004889975550122249
+        },
+        "distinct": [
+          {
+            "n": 1,
+            "unique": 192,
+            "total": 38445,
+            "ratio": 0.00499414748341787
+          },
+          {
+            "n": 2,
+            "unique": 1181,
+            "total": 34349,
+            "ratio": 0.034382369210166235
+          }
+        ],
+        "novel_count": 52,
+        "novel_rate": 0.0126953125,
+        "unique_clean": 3195,
+        "by_family": {
+          "pred": 44,
+          "verb_adverb": 4,
+          "location": 1,
+          "time": 1,
+          "noun_adj": 1,
+          "partner": 1
+        },
+        "novel_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:dawn",
+              "@topic",
+              "n:gym",
+              "@pred",
+              "a:cool",
+              "@end"
+            ],
+            "japanese": "明け方ジムは涼しかったです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@topic",
+              "n:mountain",
+              "@pred",
+              "a:slow",
+              "@end"
+            ],
+            "japanese": "山は遅かったです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@loc",
+              "n:office",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:hear",
+              "@end"
+            ],
+            "japanese": "先週会社でよく聞いた。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "n:hotel",
+              "@pred",
+              "a:big",
+              "@end"
+            ],
+            "japanese": "ホテルは大きい。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "n:airplane",
+              "@pred",
+              "a:warm",
+              "@end"
+            ],
+            "japanese": "飛行機は暖かいです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "n:cafe",
+              "@pred",
+              "a:lively",
+              "@end"
+            ],
+            "japanese": "先週カフェはにぎやかでした。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "n:older_sister",
+              "@pred",
+              "a:busy",
+              "@end"
+            ],
+            "japanese": "姉は忙しいです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_month",
+              "@topic",
+              "n:mountain",
+              "@pred",
+              "a:slow",
+              "@end"
+            ],
+            "japanese": "先月山は遅かったです。",
+            "violations": []
+          }
+        ],
+        "failed_examples": [
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:every_morning",
+              "@obj",
+              "a:healthy",
+              "n:child",
+              "@v",
+              "v:praise",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got '@plain'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:next_month",
+              "@with",
+              "n:father",
+              "@adv",
+              "a:big",
+              "n:train",
+              "@obj",
+              "n:coffee",
+              "@v",
+              "v:drink",
+              "@end"
+            ],
+            "error": "expected adv:<key> (adverb), got 'a:big'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "a:interesting",
+              "@pred",
+              "a:old",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got 'a:interesting'"
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:lunch_break",
+              "@obj",
+              "n:sports",
+              "@adv",
+              "adv:straight",
+              "@v",
+              "v:cook",
+              "@end"
+            ],
+            "japanese": "昼休みスポーツをまっすぐ料理します。",
+            "violations": [
+              "filler_allowed"
+            ]
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@v",
+              "v:scold",
+              "@end"
+            ],
+            "error": "expected one of ['@plain', '@polite'], got '@v'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "v:play_instrument",
+              "@end"
+            ],
+            "error": "expected '@v', got 'v:play_instrument'"
+          }
+        ]
+      },
+      "next_token": {
+        "new": {
+          "n": 8466,
+          "top1": 0.0446491849751949,
+          "target_nats": 6.335419609915333,
+          "p_target": 0.04270736644539142,
+          "p_valid": 0.9907838645282369,
+          "p_held": 0.05968555135492367,
+          "top_held": 0.06260335459484999,
+          "uniform_held": 0.29944160412444715,
+          "n_candidates": 17.36912355303567
+        },
+        "pred_new": {
+          "n": 931,
+          "top1": 0.11278195488721804,
+          "target_nats": 2.5147279540655054,
+          "p_target": 0.10332250867370472,
+          "p_valid": 0.99874130795077,
+          "p_held": 0.18960839758186823,
+          "top_held": 0.24060150375939848,
+          "uniform_held": 0.1873369648611324,
+          "n_candidates": 13.235230934479056
+        },
+        "new_mixed": {
+          "n": 8134,
+          "top1": 0.014752889107450208,
+          "target_nats": 6.552025447486695,
+          "p_target": 0.01523768094199789,
+          "p_valid": 0.9981779776203067,
+          "p_held": 0.02907565166440905,
+          "top_held": 0.029505778214900417,
+          "uniform_held": 0.2708473838846287,
+          "n_candidates": 18.01696582247357
+        },
+        "verb_new": {
+          "n": 7535,
+          "top1": 0.03623092236230922,
+          "target_nats": 6.8074917972539115,
+          "p_target": 0.03521795736582146,
+          "p_valid": 0.989800668798127,
+          "p_held": 0.04363270864260975,
+          "top_held": 0.040610484406104846,
+          "uniform_held": 0.3132928873565833,
+          "n_candidates": 17.879893828798938
+        },
+        "given": {
+          "n": 1534,
+          "top1": 0.3663624511082138,
+          "target_nats": 2.715006556010789,
+          "p_target": 0.3306803056537705,
+          "p_valid": 0.997983666373751,
+          "p_held": 0.997983666373751,
+          "top_held": 1.0,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "verb_given": {
+          "n": 1534,
+          "top1": 0.3663624511082138,
+          "target_nats": 2.715006556010789,
+          "p_target": 0.3306803056537705,
+          "p_valid": 0.997983666373751,
+          "p_held": 0.997983666373751,
+          "top_held": 1.0,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "new_only": {
+          "n": 332,
+          "top1": 0.7771084337349398,
+          "target_nats": 1.028576589416953,
+          "p_target": 0.715714661278533,
+          "p_valid": 0.8096280937725318,
+          "p_held": 0.8096280937725318,
+          "top_held": 0.8734939759036144,
+          "uniform_held": 1.0,
+          "n_candidates": 1.4969879518072289
+        }
+      },
+      "params": 979239
+    },
+    "share": {
+      "stats": {
+        "num_samples": 4096,
+        "valid_rate": 0.99853515625,
+        "realizable_rate": 0.99853515625,
+        "clean_rate": 0.997802734375,
+        "constraint_violations": {
+          "total": 3,
+          "by_constraint": {
+            "filler_allowed": 3
+          },
+          "per_valid_sample": 0.0007334963325183374
+        },
+        "distinct": [
+          {
+            "n": 1,
+            "unique": 191,
+            "total": 38410,
+            "ratio": 0.004972663368914345
+          },
+          {
+            "n": 2,
+            "unique": 1168,
+            "total": 34314,
+            "ratio": 0.034038584834178466
+          }
+        ],
+        "novel_count": 299,
+        "novel_rate": 0.072998046875,
+        "unique_clean": 3192,
+        "by_family": {
+          "location": 55,
+          "pred": 45,
+          "time": 123,
+          "verb_adverb": 30,
+          "partner": 24,
+          "object": 12,
+          "goal": 14,
+          "noun_counter": 1,
+          "noun_adj": 1
+        },
+        "novel_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@loc",
+              "n:office",
+              "@obj",
+              "n:game",
+              "@v",
+              "v:do",
+              "@end"
+            ],
+            "japanese": "会社でゲームをする。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:dawn",
+              "@topic",
+              "n:gym",
+              "@pred",
+              "a:cool",
+              "@end"
+            ],
+            "japanese": "明け方ジムは涼しかったです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@loc",
+              "n:mountain",
+              "@v",
+              "v:cook",
+              "@end"
+            ],
+            "japanese": "山で料理しない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@time",
+              "time:midnight",
+              "@v",
+              "v:rest",
+              "@end"
+            ],
+            "japanese": "夜中休まない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:yesterday",
+              "@v",
+              "v:climb",
+              "@end"
+            ],
+            "japanese": "昨日登った。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@loc",
+              "n:train",
+              "@obj",
+              "n:guitar",
+              "@v",
+              "v:buy",
+              "@end"
+            ],
+            "japanese": "電車でギターを買いました。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:tomorrow",
+              "@v",
+              "v:play",
+              "@end"
+            ],
+            "japanese": "明日遊びます。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:sleep",
+              "@end"
+            ],
+            "japanese": "よく寝ない。",
+            "violations": []
+          }
+        ],
+        "failed_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@loc",
+              "a:slow",
+              "n:school",
+              "@obj",
+              "n:music",
+              "@v",
+              "v:play_instrument",
+              "@end"
+            ],
+            "japanese": "遅い学校で音楽を弾きます。",
+            "violations": [
+              "filler_allowed"
+            ]
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:every_morning",
+              "@obj",
+              "a:healthy",
+              "n:child",
+              "@v",
+              "v:praise",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got '@plain'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:next_month",
+              "@with",
+              "n:father",
+              "@adv",
+              "a:big",
+              "n:song",
+              "@v",
+              "v:sing",
+              "@end"
+            ],
+            "error": "expected adv:<key> (adverb), got 'a:big'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "a:interesting",
+              "@pred",
+              "a:old",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got 'a:interesting'"
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@obj",
+              "n:homework",
+              "@v",
+              "v:buy",
+              "@end"
+            ],
+            "japanese": "宿題を買いました。",
+            "violations": [
+              "filler_allowed"
+            ]
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@v",
+              "v:scold",
+              "@end"
+            ],
+            "error": "expected one of ['@plain', '@polite'], got '@v'"
+          }
+        ]
+      },
+      "next_token": {
+        "new": {
+          "n": 8466,
+          "top1": 0.1442239546420978,
+          "target_nats": 3.4433688505222064,
+          "p_target": 0.1280217455590113,
+          "p_valid": 0.9959311845000536,
+          "p_held": 0.24927779125100774,
+          "top_held": 0.2852586817859674,
+          "uniform_held": 0.29944160412444715,
+          "n_candidates": 17.36912355303567
+        },
+        "pred_new": {
+          "n": 931,
+          "top1": 0.11063372717508056,
+          "target_nats": 2.513799506022518,
+          "p_target": 0.10332752815054483,
+          "p_valid": 0.9987433260661404,
+          "p_held": 0.1898833843544531,
+          "top_held": 0.24382384532760473,
+          "uniform_held": 0.1873369648611324,
+          "n_candidates": 13.235230934479056
+        },
+        "new_mixed": {
+          "n": 8134,
+          "top1": 0.1210966314236538,
+          "target_nats": 3.5208448208738763,
+          "p_target": 0.10454058118184482,
+          "p_valid": 0.9987816326484751,
+          "p_held": 0.2216525906953865,
+          "top_held": 0.25842144086550284,
+          "uniform_held": 0.2708473838846287,
+          "n_candidates": 18.01696582247357
+        },
+        "verb_new": {
+          "n": 7535,
+          "top1": 0.14837425348374253,
+          "target_nats": 3.5582234039036544,
+          "p_target": 0.13107288244119875,
+          "p_valid": 0.9955837254691277,
+          "p_held": 0.2566163702583989,
+          "top_held": 0.29037823490378234,
+          "uniform_held": 0.3132928873565833,
+          "n_candidates": 17.879893828798938
+        },
+        "given": {
+          "n": 1534,
+          "top1": 0.3683181225554107,
+          "target_nats": 2.394598166667329,
+          "p_target": 0.32391401584933527,
+          "p_valid": 0.9975718338300742,
+          "p_held": 0.9975718338300742,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "verb_given": {
+          "n": 1534,
+          "top1": 0.3683181225554107,
+          "target_nats": 2.394598166667329,
+          "p_target": 0.32391401584933527,
+          "p_valid": 0.9975718338300742,
+          "p_held": 0.9975718338300742,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "new_only": {
+          "n": 332,
+          "top1": 0.7108433734939759,
+          "target_nats": 1.545207576906294,
+          "p_target": 0.7033102727995898,
+          "p_valid": 0.9260952048637281,
+          "p_held": 0.9260952048637281,
+          "top_held": 0.9427710843373494,
+          "uniform_held": 1.0,
+          "n_candidates": 1.4969879518072289
+        }
+      },
+      "params": 979239
+    },
+    "min4": {
+      "stats": {
+        "num_samples": 4096,
+        "valid_rate": 0.99853515625,
+        "realizable_rate": 0.99853515625,
+        "clean_rate": 0.998291015625,
+        "constraint_violations": {
+          "total": 1,
+          "by_constraint": {
+            "filler_allowed": 1
+          },
+          "per_valid_sample": 0.00024449877750611245
+        },
+        "distinct": [
+          {
+            "n": 1,
+            "unique": 191,
+            "total": 38412,
+            "ratio": 0.00497240445694054
+          },
+          {
+            "n": 2,
+            "unique": 1170,
+            "total": 34316,
+            "ratio": 0.034094882853479426
+          }
+        ],
+        "novel_count": 298,
+        "novel_rate": 0.07275390625,
+        "unique_clean": 3197,
+        "by_family": {
+          "location": 53,
+          "pred": 45,
+          "time": 125,
+          "verb_adverb": 29,
+          "partner": 24,
+          "object": 12,
+          "goal": 14,
+          "noun_counter": 1,
+          "noun_adj": 1
+        },
+        "novel_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@loc",
+              "n:office",
+              "@obj",
+              "n:game",
+              "@v",
+              "v:do",
+              "@end"
+            ],
+            "japanese": "会社でゲームをする。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:dawn",
+              "@topic",
+              "n:gym",
+              "@pred",
+              "a:cool",
+              "@end"
+            ],
+            "japanese": "明け方ジムは涼しかったです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@loc",
+              "n:mountain",
+              "@v",
+              "v:cook",
+              "@end"
+            ],
+            "japanese": "山で料理しない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@time",
+              "time:midnight",
+              "@v",
+              "v:rest",
+              "@end"
+            ],
+            "japanese": "夜中休まない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:yesterday",
+              "@v",
+              "v:climb",
+              "@end"
+            ],
+            "japanese": "昨日登った。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@loc",
+              "n:train",
+              "@obj",
+              "n:guitar",
+              "@v",
+              "v:play_instrument",
+              "@end"
+            ],
+            "japanese": "電車でギターを弾きました。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:tomorrow",
+              "@v",
+              "v:play",
+              "@end"
+            ],
+            "japanese": "明日遊びます。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:sleep",
+              "@end"
+            ],
+            "japanese": "よく寝ない。",
+            "violations": []
+          }
+        ],
+        "failed_examples": [
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:every_morning",
+              "@obj",
+              "a:healthy",
+              "n:child",
+              "@v",
+              "v:praise",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got '@plain'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:next_month",
+              "@with",
+              "n:father",
+              "@adv",
+              "a:big",
+              "n:song",
+              "@v",
+              "v:sing",
+              "@end"
+            ],
+            "error": "expected adv:<key> (adverb), got 'a:big'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "a:interesting",
+              "@pred",
+              "a:old",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got 'a:interesting'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@v",
+              "v:scold",
+              "@end"
+            ],
+            "error": "expected one of ['@plain', '@polite'], got '@v'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "v:play_instrument",
+              "@end"
+            ],
+            "error": "expected '@v', got 'v:play_instrument'"
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@neg",
+              "@loc",
+              "n:library",
+              "@obj",
+              "a:tasty",
+              "n:airport",
+              "@v",
+              "v:fish",
+              "@end"
+            ],
+            "japanese": "図書館でおいしい空港を釣りません。",
+            "violations": [
+              "filler_allowed"
+            ]
+          }
+        ]
+      },
+      "next_token": {
+        "new": {
+          "n": 8466,
+          "top1": 0.16194188518781005,
+          "target_nats": 3.365206157947813,
+          "p_target": 0.14443042561350525,
+          "p_valid": 0.9949866583088842,
+          "p_held": 0.26084612817215624,
+          "top_held": 0.29836995038979447,
+          "uniform_held": 0.29944160412444715,
+          "n_candidates": 17.36912355303567
+        },
+        "pred_new": {
+          "n": 931,
+          "top1": 0.11063372717508056,
+          "target_nats": 2.513799506022518,
+          "p_target": 0.10332752815054483,
+          "p_valid": 0.9987433260661404,
+          "p_held": 0.1898833843544531,
+          "top_held": 0.24382384532760473,
+          "uniform_held": 0.1873369648611324,
+          "n_candidates": 13.235230934479056
+        },
+        "new_mixed": {
+          "n": 8134,
+          "top1": 0.13634128350135236,
+          "target_nats": 3.464477384355325,
+          "p_target": 0.11864771243003054,
+          "p_valid": 0.9987726150097325,
+          "p_held": 0.23466716527558695,
+          "top_held": 0.2734202114580772,
+          "uniform_held": 0.2708473838846287,
+          "n_candidates": 18.01696582247357
+        },
+        "verb_new": {
+          "n": 7535,
+          "top1": 0.16828135368281355,
+          "target_nats": 3.470403184217548,
+          "p_target": 0.14950896543275088,
+          "p_valid": 0.994522496705433,
+          "p_held": 0.2696140531216296,
+          "top_held": 0.3051094890510949,
+          "uniform_held": 0.3132928873565833,
+          "n_candidates": 17.879893828798938
+        },
+        "given": {
+          "n": 1534,
+          "top1": 0.3774445893089961,
+          "target_nats": 2.320919877755036,
+          "p_target": 0.3325409973639758,
+          "p_valid": 0.9978846636016642,
+          "p_held": 0.9978846636016642,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "verb_given": {
+          "n": 1534,
+          "top1": 0.3774445893089961,
+          "target_nats": 2.320919877755036,
+          "p_target": 0.3325409973639758,
+          "p_valid": 0.9978846636016642,
+          "p_held": 0.9978846636016642,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "new_only": {
+          "n": 332,
+          "top1": 0.7891566265060241,
+          "target_nats": 0.9330611109637766,
+          "p_target": 0.776106898608635,
+          "p_valid": 0.9022307191381057,
+          "p_held": 0.9022307191381057,
+          "top_held": 0.9096385542168675,
+          "uniform_held": 1.0,
+          "n_candidates": 1.4969879518072289
+        }
+      },
+      "params": 979239
+    },
+    "no_object": {
+      "stats": {
+        "num_samples": 4096,
+        "valid_rate": 0.99853515625,
+        "realizable_rate": 0.99853515625,
+        "clean_rate": 0.998291015625,
+        "constraint_violations": {
+          "total": 1,
+          "by_constraint": {
+            "filler_allowed": 1
+          },
+          "per_valid_sample": 0.00024449877750611245
+        },
+        "distinct": [
+          {
+            "n": 1,
+            "unique": 192,
+            "total": 38412,
+            "ratio": 0.00499843798812871
+          },
+          {
+            "n": 2,
+            "unique": 1173,
+            "total": 34316,
+            "ratio": 0.03418230563002681
+          }
+        ],
+        "novel_count": 289,
+        "novel_rate": 0.070556640625,
+        "unique_clean": 3192,
+        "by_family": {
+          "location": 51,
+          "pred": 45,
+          "time": 127,
+          "verb_adverb": 32,
+          "partner": 24,
+          "goal": 14,
+          "noun_adj": 1
+        },
+        "novel_examples": [
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@loc",
+              "n:office",
+              "@obj",
+              "n:game",
+              "@v",
+              "v:do",
+              "@end"
+            ],
+            "japanese": "会社でゲームをする。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@time",
+              "time:dawn",
+              "@topic",
+              "n:gym",
+              "@pred",
+              "a:cool",
+              "@end"
+            ],
+            "japanese": "明け方ジムは涼しかったです。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@loc",
+              "n:mountain",
+              "@v",
+              "v:cook",
+              "@end"
+            ],
+            "japanese": "山で料理しない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@time",
+              "time:midnight",
+              "@v",
+              "v:rest",
+              "@end"
+            ],
+            "japanese": "夜中休まない。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:yesterday",
+              "@v",
+              "v:climb",
+              "@end"
+            ],
+            "japanese": "昨日登った。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "@loc",
+              "n:train",
+              "@obj",
+              "n:guitar",
+              "@v",
+              "v:play_instrument",
+              "@end"
+            ],
+            "japanese": "電車でギターを弾きました。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:tomorrow",
+              "@v",
+              "v:play",
+              "@end"
+            ],
+            "japanese": "明日遊びます。",
+            "violations": []
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@nonpast",
+              "@neg",
+              "@adv",
+              "adv:often",
+              "@v",
+              "v:sleep",
+              "@end"
+            ],
+            "japanese": "よく寝ない。",
+            "violations": []
+          }
+        ],
+        "failed_examples": [
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@plain",
+              "@past",
+              "@pos",
+              "@time",
+              "time:last_week",
+              "@topic",
+              "@plain",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:every_morning",
+              "@obj",
+              "a:healthy",
+              "n:child",
+              "@v",
+              "v:praise",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got '@plain'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@time",
+              "time:next_month",
+              "@with",
+              "n:father",
+              "@adv",
+              "a:big",
+              "n:song",
+              "@v",
+              "v:sing",
+              "@end"
+            ],
+            "error": "expected adv:<key> (adverb), got 'a:big'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@pos",
+              "@topic",
+              "a:interesting",
+              "@pred",
+              "a:old",
+              "@end"
+            ],
+            "error": "expected a topic filler (n:<key>), got 'a:interesting'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@v",
+              "v:scold",
+              "@end"
+            ],
+            "error": "expected one of ['@plain', '@polite'], got '@v'"
+          },
+          {
+            "status": "invalid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@past",
+              "@pos",
+              "v:play_instrument",
+              "@end"
+            ],
+            "error": "expected '@v', got 'v:play_instrument'"
+          },
+          {
+            "status": "valid",
+            "tokens": [
+              "@decl",
+              "@polite",
+              "@nonpast",
+              "@neg",
+              "@loc",
+              "n:library",
+              "@obj",
+              "a:tasty",
+              "n:airport",
+              "@v",
+              "v:fish",
+              "@end"
+            ],
+            "japanese": "図書館でおいしい空港を釣りません。",
+            "violations": [
+              "filler_allowed"
+            ]
+          }
+        ]
+      },
+      "next_token": {
+        "new": {
+          "n": 8466,
+          "top1": 0.14564138908575477,
+          "target_nats": 3.775425884836161,
+          "p_target": 0.1348280558376292,
+          "p_valid": 0.9925222385027272,
+          "p_held": 0.24798141055826992,
+          "top_held": 0.2767540751240255,
+          "uniform_held": 0.29944160412444715,
+          "n_candidates": 17.36912355303567
+        },
+        "pred_new": {
+          "n": 931,
+          "top1": 0.11063372717508056,
+          "target_nats": 2.513799506022518,
+          "p_target": 0.10332752815054483,
+          "p_valid": 0.9987433260661404,
+          "p_held": 0.1898833843544531,
+          "top_held": 0.24382384532760473,
+          "uniform_held": 0.1873369648611324,
+          "n_candidates": 13.235230934479056
+        },
+        "new_mixed": {
+          "n": 8134,
+          "top1": 0.12208015736415048,
+          "target_nats": 3.8835791751329256,
+          "p_target": 0.1111328583122259,
+          "p_valid": 0.998892676753682,
+          "p_held": 0.22396242726047114,
+          "top_held": 0.2536267519055815,
+          "uniform_held": 0.2708473838846287,
+          "n_candidates": 18.01696582247357
+        },
+        "verb_new": {
+          "n": 7535,
+          "top1": 0.14996682149966822,
+          "target_nats": 3.931308321289446,
+          "p_target": 0.13872015819684294,
+          "p_valid": 0.9917535812337774,
+          "p_held": 0.25515981299964396,
+          "top_held": 0.2808228268082283,
+          "uniform_held": 0.3132928873565833,
+          "n_candidates": 17.879893828798938
+        },
+        "given": {
+          "n": 1534,
+          "top1": 0.38657105606258146,
+          "target_nats": 2.4159106868633207,
+          "p_target": 0.34243168915231925,
+          "p_valid": 0.997976861569415,
+          "p_held": 0.997976861569415,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "verb_given": {
+          "n": 1534,
+          "top1": 0.38657105606258146,
+          "target_nats": 2.4159106868633207,
+          "p_target": 0.34243168915231925,
+          "p_valid": 0.997976861569415,
+          "p_held": 0.997976861569415,
+          "top_held": 0.999348109517601,
+          "uniform_held": 1.0,
+          "n_candidates": 11.325945241199479
+        },
+        "new_only": {
+          "n": 332,
+          "top1": 0.7228915662650602,
+          "target_nats": 1.1256702725654304,
+          "p_target": 0.7153603952100105,
+          "p_valid": 0.8364465013543405,
+          "p_held": 0.8364465013543405,
+          "top_held": 0.8433734939759037,
+          "uniform_held": 1.0,
+          "n_candidates": 1.4969879518072289
+        }
+      },
+      "params": 979239
+    }
+  }
+}

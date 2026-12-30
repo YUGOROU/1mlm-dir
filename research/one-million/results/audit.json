@@ -1,0 +1,616 @@
+{
+  "params": 693248,
+  "step": 244141,
+  "loss_in_checkpoint": 1.2209137678146362,
+  "sha256": "f645d924f9aa60daea509de80f45f612ef9bfdc91b095bd225f7ec45fb4624ca",
+  "torch": "2.16.0+cpu",
+  "archived": {
+    "no_given_pair": 57,
+    "total": 64,
+    "clean": 63,
+    "any_held_in_full": 8,
+    "new_held": 1,
+    "completed_gold_pair": 0,
+    "whole_target": 1,
+    "has_given_pair": 7
+  },
+  "echo": {
+    "alternatives": [
+      "coffee",
+      "milk",
+      "soup",
+      "tea",
+      "water",
+      "wine"
+    ],
+    "chance": 0.16666666666666666,
+    "full_p": 0.007970689795911312,
+    "restricted_p": 0.16668474354917784,
+    "restricted_acc": 0.1666666716337204,
+    "variation_from_mean": 0.00010680618359561189,
+    "matrix": [
+      [
+        0.17967753802657915,
+        0.19709595701541446,
+        0.13745665369039184,
+        0.1911246140687349,
+        0.15762226094198611,
+        0.1370229762568936
+      ],
+      [
+        0.17966547978091374,
+        0.1970989883937089,
+        0.13746873107253707,
+        0.19112345249811002,
+        0.15762055138865255,
+        0.13702279686607774
+      ],
+      [
+        0.17972026958138854,
+        0.19709855968470985,
+        0.13735095104219508,
+        0.19115648609880748,
+        0.15762562010230138,
+        0.13704811349059762
+      ],
+      [
+        0.179667108485432,
+        0.19709579399591515,
+        0.13746984615332744,
+        0.19112081061324362,
+        0.1576222057315746,
+        0.1370242350205072
+      ],
+      [
+        0.1797119237441346,
+        0.19709448179682273,
+        0.13727994834411203,
+        0.19114077333836232,
+        0.15777169774653152,
+        0.13700117503003678
+      ],
+      [
+        0.17972597200647977,
+        0.1971536927606062,
+        0.13721502262608257,
+        0.1911813299130211,
+        0.15763550722100172,
+        0.13708847547280864
+      ]
+    ],
+    "no_history": [
+      0.1795448622424174,
+      0.1969163317176666,
+      0.13776859679092263,
+      0.19077086918034314,
+      0.15749851092251044,
+      0.13750082914613973
+    ]
+  },
+  "noun": {
+    "rows": [
+      {
+        "noun": "airplane",
+        "held": [
+          "hot",
+          "lively",
+          "quiet",
+          "warm"
+        ],
+        "model": 0.005403085706216857,
+        "sampler": 0.3009708737864078
+      },
+      {
+        "noun": "airport",
+        "held": [
+          "famous",
+          "interesting",
+          "lively"
+        ],
+        "model": 0.0067557414257674985,
+        "sampler": 0.16747572815533981
+      },
+      {
+        "noun": "book",
+        "held": [
+          "big",
+          "old"
+        ],
+        "model": 0.005786293508016603,
+        "sampler": 0.2931034482758621
+      },
+      {
+        "noun": "cafe",
+        "held": [
+          "lively",
+          "new",
+          "small"
+        ],
+        "model": 0.004930739851478617,
+        "sampler": 0.16747572815533981
+      },
+      {
+        "noun": "cat",
+        "held": [
+          "busy"
+        ],
+        "model": 0.0027679311551781468,
+        "sampler": 0.36046511627906974
+      },
+      {
+        "noun": "department_store",
+        "held": [
+          "fast"
+        ],
+        "model": 0.003263759751501186,
+        "sampler": 0.07524271844660195
+      },
+      {
+        "noun": "fruit",
+        "held": [
+          "bad_taste"
+        ],
+        "model": 0.011355212773104072,
+        "sampler": 0.3035714285714286
+      },
+      {
+        "noun": "game",
+        "held": [
+          "old"
+        ],
+        "model": 0.004314379631838766,
+        "sampler": 0.14655172413793105
+      },
+      {
+        "noun": "garden",
+        "held": [
+          "interesting",
+          "new",
+          "warm"
+        ],
+        "model": 0.005556063033566122,
+        "sampler": 0.16747572815533981
+      },
+      {
+        "noun": "gym",
+        "held": [
+          "cool"
+        ],
+        "model": 0.0047815072480981565,
+        "sampler": 0.07524271844660195
+      },
+      {
+        "noun": "home",
+        "held": [
+          "interesting",
+          "lively"
+        ],
+        "model": 0.0035377976868255353,
+        "sampler": 0.12135922330097088
+      },
+      {
+        "noun": "homework",
+        "held": [
+          "expensive"
+        ],
+        "model": 0.0036823375829088396,
+        "sampler": 0.13362068965517243
+      },
+      {
+        "noun": "hospital",
+        "held": [
+          "famous"
+        ],
+        "model": 0.002280810774059336,
+        "sampler": 0.04611650485436893
+      },
+      {
+        "noun": "hotel",
+        "held": [
+          "big",
+          "convenient",
+          "slow"
+        ],
+        "model": 0.0048198154984928545,
+        "sampler": 0.1966019417475728
+      },
+      {
+        "noun": "library",
+        "held": [
+          "cold"
+        ],
+        "model": 0.003318591743031236,
+        "sampler": 0.07524271844660195
+      },
+      {
+        "noun": "luggage",
+        "held": [
+          "big",
+          "interesting"
+        ],
+        "model": 0.004195922547160752,
+        "sampler": 0.2931034482758621
+      },
+      {
+        "noun": "mountain",
+        "held": [
+          "fast",
+          "hot",
+          "slow"
+        ],
+        "model": 0.004093754676932633,
+        "sampler": 0.22572815533980584
+      },
+      {
+        "noun": "office",
+        "held": [
+          "small"
+        ],
+        "model": 0.002474278948974023,
+        "sampler": 0.04611650485436893
+      },
+      {
+        "noun": "older_brother",
+        "held": [
+          "beautiful"
+        ],
+        "model": 0.005139680551854277,
+        "sampler": 0.13953488372093023
+      },
+      {
+        "noun": "older_sister",
+        "held": [
+          "busy"
+        ],
+        "model": 0.0032436602646208246,
+        "sampler": 0.36046511627906974
+      },
+      {
+        "noun": "photo",
+        "held": [
+          "expensive"
+        ],
+        "model": 0.00402233386056422,
+        "sampler": 0.13362068965517243
+      },
+      {
+        "noun": "restaurant",
+        "held": [
+          "fast",
+          "interesting",
+          "old"
+        ],
+        "model": 0.005074232522812591,
+        "sampler": 0.16747572815533981
+      },
+      {
+        "noun": "school",
+        "held": [
+          "big"
+        ],
+        "model": 0.0026298804784735444,
+        "sampler": 0.04611650485436893
+      },
+      {
+        "noun": "sea",
+        "held": [
+          "hot",
+          "old"
+        ],
+        "model": 0.0033376470101349875,
+        "sampler": 0.12135922330097088
+      },
+      {
+        "noun": "shop",
+        "held": [
+          "warm"
+        ],
+        "model": 0.0025053413362601065,
+        "sampler": 0.07524271844660195
+      },
+      {
+        "noun": "song",
+        "held": [
+          "interesting"
+        ],
+        "model": 0.00239673926087565,
+        "sampler": 0.14655172413793105
+      },
+      {
+        "noun": "station",
+        "held": [
+          "big",
+          "convenient",
+          "cool",
+          "interesting"
+        ],
+        "model": 0.005076368087110132,
+        "sampler": 0.24271844660194175
+      },
+      {
+        "noun": "ticket",
+        "held": [
+          "big"
+        ],
+        "model": 0.0008311312006149227,
+        "sampler": 0.14655172413793105
+      },
+      {
+        "noun": "train",
+        "held": [
+          "interesting"
+        ],
+        "model": 0.0008798669116580746,
+        "sampler": 0.04611650485436893
+      },
+      {
+        "noun": "water",
+        "held": [
+          "tasty"
+        ],
+        "model": 0.005789912898161219,
+        "sampler": 0.3035714285714286
+      }
+    ],
+    "p_model": 0.004141493930876394,
+    "p_sampler": 0.17082630305335675
+  },
+  "replay": {
+    "valid": 10000,
+    "reconstructed_tokens": 1000006,
+    "train_rows_in_valid": 40271,
+    "valid_reappearing": 4587
+  },
+  "gen": {
+    "n": 512,
+    "clean": 0.998046875,
+    "any_holdout": 2,
+    "examples": [
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:older_brother",
+          "@v",
+          "v:come",
+          "@end"
+        ],
+        "japanese": "兄とくる。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@neg",
+          "@v",
+          "v:scold",
+          "@end"
+        ],
+        "japanese": "叱らない。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@v",
+          "v:work",
+          "@end"
+        ],
+        "japanese": "働く。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@loc",
+          "n:mountain",
+          "@adv",
+          "adv:maybe",
+          "@v",
+          "v:walk",
+          "@end"
+        ],
+        "japanese": "山でたぶん散歩した。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@with",
+          "n:friend",
+          "@v",
+          "v:ride",
+          "@end"
+        ],
+        "japanese": "友達と乗った。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@nonpast",
+          "@pos",
+          "@with",
+          "n:older_sister",
+          "@v",
+          "v:climb",
+          "@end"
+        ],
+        "japanese": "姉と登る。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:just_now",
+          "@loc",
+          "n:hospital",
+          "@v",
+          "v:rest",
+          "@end"
+        ],
+        "japanese": "さっき病院で休んだ。",
+        "violations": []
+      },
+      {
+        "status": "valid",
+        "tokens": [
+          "@decl",
+          "@plain",
+          "@past",
+          "@pos",
+          "@time",
+          "time:yesterday",
+          "@loc",
+          "a:big",
+          "n:mountain",
+          "@obj",
+          "n:child",
+          "@v",
+          "v:praise",
+          "@end"
+        ],
+        "japanese": "昨日大きい山で子供を褒めた。",
+        "violations": []
+      }
+    ]
+  },
+  "last": {
+    "seen": {
+      "n": 10000,
+      "top1": 0.2233,
+      "target_nats": 2.400436010581003,
+      "p_target": 0.2011910560486814,
+      "p_valid": 0.9988771517673124,
+      "p_held": 0.0028020624594876785,
+      "top_held": 0.0,
+      "uniform_held": 0.10645834526443185,
+      "n_candidates": 20.2676
+    },
+    "verb_seen": {
+      "n": 8073,
+      "top1": 0.23634336677814938,
+      "target_nats": 2.4589948643096875,
+      "p_target": 0.21418605135183855,
+      "p_valid": 0.9989744555216031,
+      "p_held": 0.0028615696384536996,
+      "top_held": 0.0,
+      "uniform_held": 0.11029417579781334,
+      "n_candidates": 22.394401090053265
+    },
+    "pred_seen": {
+      "n": 1927,
+      "top1": 0.16865594187856772,
+      "target_nats": 2.155108752588441,
+      "p_target": 0.1467496460422529,
+      "p_valid": 0.9984695060961191,
+      "p_held": 0.002552762274852136,
+      "top_held": 0.0,
+      "uniform_held": 0.09038846467492032,
+      "n_candidates": 11.357550596782563
+    },
+    "new": {
+      "n": 8466,
+      "top1": 0.032246633593196315,
+      "target_nats": 6.743045301225351,
+      "p_target": 0.031607081304662055,
+      "p_valid": 0.9907236013742893,
+      "p_held": 0.03933375038416563,
+      "top_held": 0.03614457831325301,
+      "uniform_held": 0.29944160412444715,
+      "n_candidates": 17.36912355303567
+    },
+    "pred_new": {
+      "n": 931,
+      "top1": 0.0,
+      "target_nats": 6.221450942927605,
+      "p_target": 0.002382644010530924,
+      "p_valid": 0.9981933080997255,
+      "p_held": 0.004540355671623803,
+      "top_held": 0.0,
+      "uniform_held": 0.1873369648611324,
+      "n_candidates": 13.235230934479056
+    },
+    "new_mixed": {
+      "n": 8134,
+      "top1": 0.001844111138431276,
+      "target_nats": 6.97628892211549,
+      "p_target": 0.0036843229383816114,
+      "p_valid": 0.9981152547457895,
+      "p_held": 0.007893164939742521,
+      "top_held": 0.001967051880993361,
+      "uniform_held": 0.2708473838846287,
+      "n_candidates": 18.01696582247357
+    },
+    "verb_new": {
+      "n": 7535,
+      "top1": 0.03623092236230922,
+      "target_nats": 6.8074917972539115,
+      "p_target": 0.03521795736582146,
+      "p_valid": 0.989800668798127,
+      "p_held": 0.04363270864260975,
+      "top_held": 0.040610484406104846,
+      "uniform_held": 0.3132928873565833,
+      "n_candidates": 17.879893828798938
+    },
+    "given": {
+      "n": 1534,
+      "top1": 0.3663624511082138,
+      "target_nats": 2.715006556010789,
+      "p_target": 0.3306803056537705,
+      "p_valid": 0.997983666373751,
+      "p_held": 0.997983666373751,
+      "top_held": 1.0,
+      "uniform_held": 1.0,
+      "n_candidates": 11.325945241199479
+    },
+    "verb_given": {
+      "n": 1534,
+      "top1": 0.3663624511082138,
+      "target_nats": 2.715006556010789,
+      "p_target": 0.3306803056537705,
+      "p_valid": 0.997983666373751,
+      "p_held": 0.997983666373751,
+      "top_held": 1.0,
+      "uniform_held": 1.0,
+      "n_candidates": 11.325945241199479
+    },
+    "new_only": {
+      "n": 332,
+      "top1": 0.7771084337349398,
+      "target_nats": 1.028576589416953,
+      "p_target": 0.715714661278533,
+      "p_valid": 0.8096280937725318,
+      "p_held": 0.8096280937725318,
+      "top_held": 0.8734939759036144,
+      "uniform_held": 1.0,
+      "n_candidates": 1.4969879518072289
+    }
+  }
+}
