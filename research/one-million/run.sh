@@ -234,10 +234,22 @@ function run_experiment {
     run_module comparison_rl
     run_module comparison_proxy --seed 122 --resume
     run_module comparison_rl --test results/compare-proxy/shift-s122.json
+    run_module search_distinct --original
     ;;
   mixed)
     run_module eval_stories work/habits/habit-note-s109.pt work/binding/varspan-s95.pt --modes written --out results/stories-base
     run_module train_combined
+    local mid=work/combined/combined-s127-6144
+    local mixed=work/combined/combined-s127
+    run_module eval_stories "$mid.pt" --modes written new reword --seed 847291 --n 12 --out results/mid-stories
+    run_module eval_habits "$mid.pt" --modes written novel newwords --seed 847291 --n 12 --out results/mid-habits
+    run_module authored "$mid.pt" --input-hashes "$mid.input.sha256" --out results/mid-authored
+    run_module eval_stories "$mixed.pt"
+    run_module eval_habits "$mixed.pt" --out results/mixed-habits
+    run_module authored "$mixed.pt" --input-hashes "$mixed.input.sha256" --out results/mixed-authored
+    run_module eval_days "$mixed.pt" --n 64 --tasks regular revise twice reword unseen pair --out results/mixed-days
+    run_module eval_paragraphs "$mixed.pt" --out results/mixed-long
+    run_module interleave "$mixed.pt" --topics 1 2 4 --methods switch --n 32 --out results/mixed-switch
     ;;
   compare)
     run_module train_compare --languages GRB.GRB.011 GRB.GRB.101 RGB.GBR.101 RBG.BRG.000
@@ -245,6 +257,7 @@ function run_experiment {
     ;;
   compare-views)
     run_module eval_binding_swap work/compare/compare-GRB.GRB.011-s131.pt --views serial recent intent
+    run_module eval_binding_swap work/compare/compare-GRB.GRB.011-s131.pt --views serial cap bridge point --seed 858681 --out results/compare-cap
     run_module train_compare --views intent factor
     run_module eval_binding_swap work/compare/compare-GRB.GRB.011-s131-{intent,factor}.pt
     ;;
@@ -258,6 +271,7 @@ function run_experiment {
         run_module comparison_proxy --seed "$trial_seed" --mode "$kind" --resume
       done
     done
+    run_module search_distinct
     ;;
   # additional commands
   *)

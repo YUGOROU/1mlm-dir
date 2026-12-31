@@ -38,6 +38,8 @@ def test_supervision_hides_all_other_fields_when_recording():
                 assert [c for c,_ in pieces[:-1]]==[c for c,_ in V.pieces((full,other),view)[:-1]]
                 for k in range(3):
                     assert pieces[2+k][0]==prompt(0)+y[:3]+[P.SEP]*k
+            elif view in ("bridge","point"):
+                assert len(pieces)==4 and pieces[-2][0]==full+y[:3]
             elif view!="serial":
                 assert len(pieces)==3 and pieces[-1][0]==full+y[:3]
 
@@ -47,7 +49,7 @@ def test_supervision_hides_all_other_fields_when_recording():
 def test_causal_teacher_and_generation_prompts_identical(act,layout):
     full=prompt()
     gold=P.comparison(C.HAND,291,2,4,act)+[800,845,J.END]
-    for view in ("intent","recent","factor"):
+    for view in V.MODES[1:]:
         for limit in range(1,13):
             seen=[]
             offset=0
@@ -76,7 +78,9 @@ def test_no_followup_after_early_eos_or_non_comparison():
             row=target[offset:offset+limit]
             offset+=len(row)
             return [row]
-        assert G.respond(None,[full],25,0.,19,None,"split",decode,"factor")==[target]
+        for view in ("factor","bridge","point","cap"):
+            offset=0
+            assert G.respond(None,[full],25,0.,19,None,"split",decode,view)==[target]
 
 
 def test_replay_hashes_match_across_views():
@@ -111,3 +115,21 @@ def test_same_question_different_attributes():
                 assert x.terms==y.terms and q!=r and len(x.terms)==(4 if k.endswith("four") else 6)
                 assert x.descriptions==y.descriptions and a.name!=b.name and a.good!=b.good
 
+
+
+def test_trim_preserves_revisions_and_never_inserts_an_answer():
+    declared=[P.comparison(C.HAND,P.L.OPEN+i,i,(i+1)%6,0) for i in range(5)]
+    prior=P.comparison(C.HAND,P.L.OPEN,0,1,1)
+    unrelated=P.story(294,2,3,3)
+    def make(rows):
+        return J.talk_prompt([[708],[998]]+sum(([[],r] for r in rows),[])+[[693]],320)
+    for n in (0,1,2):
+        full=make(declared[:n]+[prior,unrelated])
+        assert V.trim(full)==V.trim(full,prior)==full
+    full=make(declared[:4]+[unrelated,declared[-1],prior])
+    assert V.trim(full)==make([declared[3],unrelated,declared[-1],prior])
+    assert V.trim(full,prior)==make([declared[0],unrelated,declared[-1],prior])
+    assert V.trim(full,P.comparison(C.HAND,340,0,1,1))==V.trim(full)
+    partial=J.talk_prompt([[],declared[0],[],declared[1],[],declared[2],[733]],30)
+    assert V.trim(partial)==partial
+    assert full==make(declared[:4]+[unrelated,declared[-1],prior])
