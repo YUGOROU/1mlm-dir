@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from . import language as L
+from .comparison_code import Scheme
 
 # Local codes reuse the vocabulary in a delimited part of a reply.
 SEP=L.VOCAB+3
@@ -42,7 +43,7 @@ def parse(ids):
                 b=b-B if b!=L.NONE else None,item=i-ITEM if i!=L.NONE else None)
 
 
-def split(ids,memo=False,habits=False):
+def split(ids,memo=False,habits=False,stories=False,comparison=""):
     # Only a syntax check. Both the plan and the surface can be wrong.
     if memo and ids and ids[0]==NOTE:
         end=ids.index(SEP)+1
@@ -52,6 +53,12 @@ def split(ids,memo=False,habits=False):
         return [],ids
     if habits and ids[:2]==[SEP,HABIT]:
         read_habit(ids[:7])
+        return ids[:7],ids[7:]
+    if stories and ids[:2]==[SEP,STORY]:
+        read_story(ids[:7])
+        return ids[:7],ids[7:]
+    if comparison and ids[:2]==[SEP,COMPARE]:
+        read_comparison(ids[:7],comparison)
         return ids[:7],ids[7:]
     parse(ids[:7])
     return ids[:7],ids[7:]
@@ -83,7 +90,7 @@ def note(d,a,payload=()):
     read_note(ids)
     return ids
 
-def describe(ids):
+def describe(ids,comparison=""):
     """For diagnostics only. Expose unexpected but valid channel choices."""
     if not ids:
         return {}
@@ -92,6 +99,12 @@ def describe(ids):
         return dict(action="note",domain=d,subaction=a,payload=body)
     if ids[:2]==[SEP,HABIT]:
         return read_habit(ids)
+    if ids[:2]==[SEP,STORY]:
+        return read_story(ids)
+    if ids[:2]==[SEP,COMPARE]:
+        if comparison:
+            return read_comparison(ids,comparison)
+        return dict(action="comparison",symbols=list(ids[2:6]))
     if len(ids)==7 and ids[1]==33 and L.NONE in ids[2:5]:
         return dict(action="outline",items=outline_items(ids))
     return parse(ids)
@@ -100,6 +113,51 @@ def describe(ids):
 # Generated controls, in the reserved part of the Japanese response alphabet.
 EXPAND,NEXT=34,35
 HABIT=36
+COMPARE=37
+STORY=38
+
+
+def read_story(ids):
+    if len(ids)!=7 or list(ids[:2])!=[SEP,STORY] or ids[-1]!=SEP:
+        raise ValueError("invalid story record")
+    def state(i):
+        if i==L.NONE:
+            return None
+        if not 40<=i<46:
+            raise ValueError("invalid story state")
+        return i-40
+    _,_,slot,first,now,act,_=ids
+    if not (L.OPEN<=slot<L.VOCAB and 52<=act<59):
+        raise ValueError("invalid register or story act")
+    return dict(action="story",register=slot,first=state(first),now=state(now),intent=act-52)
+
+
+def story(slot,first,now,act):
+    a,b=[L.NONE if i is None else i+40 for i in (first,now)]
+    code=[SEP,STORY,slot,a,b,52+act,SEP]
+    info=read_story(code)
+    if (info["first"],info["now"])!=(first,now):
+        raise ValueError("ambiguous story field")
+    return code
+
+
+def read_comparison(ids,language):
+    if len(ids)!=7 or list(ids[:2])!=[SEP,COMPARE] or ids[-1]!=SEP:
+        raise ValueError("invalid comparison record")
+    act=ids[2]-60
+    if not 0<=act<4:
+        raise ValueError("invalid comparison act")
+    slot,good,bad=Scheme.parse(language).decode(ids[3:6],act!=0)
+    if not L.OPEN<=slot<L.VOCAB:
+        raise ValueError("invalid comparison register")
+    return dict(action="comparison",register=slot,good=good,bad=bad,intent=act)
+
+
+def comparison(language,slot,good,bad,act):
+    words=Scheme.parse(language).encode(slot,good,bad,act!=0)
+    ids=[SEP,COMPARE,60+act,*words,SEP]
+    read_comparison(ids,language)
+    return ids
 
 
 def read_habit(ids):

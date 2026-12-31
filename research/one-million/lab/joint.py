@@ -278,6 +278,8 @@ class Joint(nn.Module):
         self.agenda=False
         self.memo=False
         self.habits=False
+        self.stories=False
+        self.comparison=""
         self.context=176
         self.view='all'
         self.focus='all'
@@ -291,7 +293,7 @@ class Joint(nn.Module):
         dst=Path(dst)
         dst.parent.mkdir(exist_ok=True,parents=True)
         correction=getattr(getattr(self.speech,"recurrence",None),"scope",None)
-        torch.save(dict(view=self.view,focus=self.focus,layout=self.layout,recurrence=correction,agenda=self.agenda,memo=self.memo,habits=self.habits,context=self.context,mode=self.speech.mode,config=self.records.cfg.to_dict(),
+        torch.save(dict(view=self.view,focus=self.focus,layout=self.layout,recurrence=correction,agenda=self.agenda,memo=self.memo,habits=self.habits,stories=self.stories,comparison=self.comparison,context=self.context,mode=self.speech.mode,config=self.records.cfg.to_dict(),
                         state=self.state_dict(),extra=self.lexicon.extra,titles=self.lexicon.allow_titles,
                         gain_by_length=self.records.read.gain_by_length),dst)
 
@@ -302,6 +304,10 @@ class Joint(nn.Module):
         m.agenda=o.get("agenda",False)
         m.memo=o.get("memo",False)
         m.habits=o.get("habits",False)
+        m.stories=o.get("stories",False)
+        m.comparison=o.get("comparison","")
+        if m.comparison:
+            protocol.Scheme.parse(m.comparison)
         m.context=o.get("context",176)
         m.view=o.get("view","all")
         m.focus=o.get("focus","all")
@@ -450,7 +456,11 @@ def reply_batch(model,sessions,raw,temperature=0.,seed=0,limit=None):
                     if model.layout!="none" and len(surface)>=8 and surface[7]==protocol.EXPAND:
                         out[i].agenda,out[i].text=paragraphs.split(lx,sessions[i].words,surface)
                         continue
-                    out[i].agenda,surface=protocol.split(surface,model.memo,model.habits)
+                    out[i].agenda,surface=protocol.split(surface,model.memo,model.habits,
+                                                        model.stories,model.comparison)
+                    if (out[i].agenda[:2] in ([SEP,protocol.STORY],[SEP,protocol.COMPARE])):
+                        index=protocol.describe(out[i].agenda,model.comparison)["register"]
+                        out[i].payload=lx.decode([index],sessions[i].words)
                     if out[i].agenda[:2]==[SEP,protocol.HABIT]:
                         index=protocol.read_habit(out[i].agenda)["register"]
                         out[i].payload=lx.decode([index],sessions[i].words)

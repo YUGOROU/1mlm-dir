@@ -17,3 +17,18 @@ def test_calibration_prefix_has_no_gold_body():
     assert data['plan'].sum()==96
     assert (data['kind']==-1).all()
     assert torch.isfinite(data["x"]).all()
+
+
+def test_intersected_intervals_and_zero_probabilities():
+    from lab.repeat_interval import margins,region
+    p=torch.tensor([[.3,.1,.6],[.1,.5,.4],[1.,0.,0.]])
+    mask=torch.tensor([[True,True,False],[False,True,False],[True,False,False]])
+    bounds=margins(p,mask)
+    assert bounds[2].isneginf()
+    vals=list(zip(bounds.tolist(),[False,True,True]))
+    interval=region(vals,0.)
+    assert interval["zero_strictly_inside"]
+    for theta in (interval["lower"]+.001,interval["upper"]-.001):
+        assert (p.log()+theta*mask).argmax(-1).tolist()==[2,1,0]
+    assert (p.log()+(interval["lower"]-.001)*mask).argmax(-1).tolist()!=[2,1,0]
+    assert (p.log()+(interval["upper"]+.001)*mask).argmax(-1).tolist()!=[2,1,0]

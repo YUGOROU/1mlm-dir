@@ -225,6 +225,23 @@ function run_experiment {
   gain)
     run_module cross_gain
     run_module eval_habits work/habits/habit-note-s109.pt work/cross-gain/{direct-1,direct-112,local-1,local-112}.pt --n 48 --seed 845381 --modes held novel shift newwords written --out results/cross-gain-test
+    run_module repeat_interval
+    ;;
+  compare-proxy)
+    run_module comparison_proxy --names GRB.GRB.011 RGB.RGB.111 RGB.BGR.000 BGR.BGR.011 --steps 192 --seed 119 --log 1 --out work/probe
+    run_module comparison_proxy --steps 448 --names GRB.GRB.001 GRB.GRB.011 RGB.GRB.101 BGR.GBR.111 RGB.RGB.111 --seed 120 --log 1 --out work/probe
+    run_module comparison_proxy --seed 121 --resume
+    run_module comparison_rl
+    run_module comparison_proxy --seed 122 --resume
+    run_module comparison_rl --test results/compare-proxy/shift-s122.json
+    ;;
+  mixed)
+    run_module eval_stories work/habits/habit-note-s109.pt work/binding/varspan-s95.pt --modes written --out results/stories-base
+    run_module train_combined
+    ;;
+  compare)
+    run_module train_compare --languages GRB.GRB.011 GRB.GRB.101 RGB.GBR.101 RBG.BRG.000
+    run_module eval_compare work/compare/compare-{GRB.GRB.011,GRB.GRB.101,RGB.GBR.101,RBG.BRG.000}-s131.pt
     ;;
   # additional commands
   *)
