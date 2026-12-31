@@ -1,0 +1,168 @@
+{
+  "params": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "seed": 872257,
+  "tasks": {
+    "alt": {
+      "metrics": {
+        "chars": 88.78125,
+        "complete": 0,
+        "complete_held": 0,
+        "exact": 0,
+        "first": 0,
+        "forms": 0,
+        "held": 0.359375,
+        "joint": 0,
+        "last": 0,
+        "names": 0,
+        "pages": 0.984375,
+        "plan": 1,
+        "proposals": 1,
+        "reasons": 0,
+        "steps": 0,
+        "stopped": 1,
+        "structure": 0,
+        "symbols": 65.5625,
+        "valid": 0.984375
+      },
+      "n": 64
+    },
+    "given": {
+      "metrics": {
+        "chars": 253.296875,
+        "exact": 1,
+        "first": 1,
+        "forms": 1,
+        "joint": 1,
+        "last": 1,
+        "names": 1,
+        "pages": 3,
+        "plan": 1,
+        "reasons": 1,
+        "steps": 1,
+        "stopped": 1,
+        "structure": 1,
+        "symbols": 212.296875,
+        "valid": 1
+      },
+      "n": 64
+    },
+    "live": {
+      "metrics": {
+        "chars": 252.546875,
+        "complete": 1,
+        "complete_held": 0.359375,
+        "exact": 1,
+        "first": 1,
+        "forms": 1,
+        "held": 0.359375,
+        "joint": 1,
+        "last": 1,
+        "names": 1,
+        "pages": 3,
+        "plan": 1,
+        "proposals": 1,
+        "reasons": 1,
+        "steps": 1,
+        "stopped": 1,
+        "structure": 1,
+        "symbols": 211.859375,
+        "valid": 1
+      },
+      "n": 64
+    },
+    "one": {
+      "metrics": {
+        "chars": 83.9375,
+        "exact": 1,
+        "first": 1,
+        "forms": 1,
+        "joint": 1,
+        "last": 1,
+        "names": 1,
+        "pages": 1,
+        "plan": 1,
+        "reasons": 1,
+        "steps": 1,
+        "stopped": 1,
+        "structure": 1,
+        "symbols": 76.203125,
+        "valid": 1
+      },
+      "n": 64
+    },
+    "pair": {
+      "metrics": {
+        "chars": 252.6875,
+        "exact": 1,
+        "first": 1,
+        "forms": 1,
+        "joint": 1,
+        "last": 1,
+        "names": 1,
+        "pages": 3,
+        "plan": 1,
+        "reasons": 1,
+        "steps": 1,
+        "stopped": 1,
+        "structure": 1,
+        "symbols": 211.921875,
+        "valid": 1
+      },
+      "n": 128,
+      "paired": {
+        "exact": 1.0,
+        "forms": 1.0,
+        "joint": 1.0,
+        "names": 1.0,
+        "plan": 1.0,
+        "steps": 1.0,
+        "structure": 1.0
+      }
+    },
+    "reversed": {
+      "metrics": {
+        "chars": 157.21875,
+        "exact": 0.015625,
+        "first": 0.640625,
+        "forms": 0.015625,
+        "joint": 0.015625,
+        "last": 0.4375,
+        "names": 0.015625,
+        "pages": 1.875,
+        "plan": 1,
+        "reasons": 0.015625,
+        "steps": 0.015625,
+        "stopped": 1,
+        "structure": 0.4375,
+        "symbols": 135.03125,
+        "valid": 1
+      },
+      "n": 64
+    },
+    "two": {
+      "metrics": {
+        "chars": 168.21875,
+        "exact": 1,
+        "first": 1,
+        "forms": 1,
+        "joint": 1,
+        "last": 1,
+        "names": 1,
+        "pages": 2,
+        "plan": 1,
+        "reasons": 1,
+        "steps": 1,
+        "stopped": 1,
+        "structure": 1,
+        "symbols": 143.578125,
+        "valid": 1
+      },
+      "n": 64
+    }
+  }
+}

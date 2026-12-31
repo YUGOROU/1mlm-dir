@@ -1,0 +1,102 @@
+{
+  "agenda": true,
+  "coefficients": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "context": 320,
+  "seed": 872257,
+  "tasks": {
+    "pair": {
+      "extra": {
+        "prefix_mean": 53.5625,
+        "truncated": 0
+      },
+      "metrics": {
+        "both": 1,
+        "both_names": 1,
+        "seen_group_chars": 87.34375,
+        "seen_group_exact": 1,
+        "seen_group_names": 1,
+        "seen_group_ordered_reasons": 1,
+        "seen_group_plan_correct": 1,
+        "seen_group_plan_present": 1,
+        "seen_group_six": 1,
+        "seen_group_stale": 0,
+        "seen_group_valid": 1,
+        "withheld_chars": 86.890625,
+        "withheld_exact": 1,
+        "withheld_names": 1,
+        "withheld_ordered_reasons": 1,
+        "withheld_plan_correct": 1,
+        "withheld_plan_present": 1,
+        "withheld_six": 1,
+        "withheld_stale": 0,
+        "withheld_valid": 1
+      },
+      "n": 64
+    },
+    "regular": {
+      "extra": {
+        "distinct_paths": 49,
+        "distinct_strings": 62,
+        "held": 19,
+        "held_complete": 19
+      },
+      "metrics": {
+        "agendas": 1,
+        "all_turns": 1,
+        "chars": 88.609375,
+        "complete": 1,
+        "criteria": 1,
+        "exact": 1,
+        "last_prefix": 52.953125,
+        "names": 1,
+        "ordered_reasons": 1,
+        "plan_correct": 1,
+        "plan_present": 1,
+        "proposal_only": 1,
+        "proposal_reasons": 1,
+        "revisions": 1,
+        "six": 1,
+        "stale": 0,
+        "truncated": 0,
+        "valid": 1,
+        "was_held": 0.296875
+      },
+      "n": 64
+    },
+    "reword": {
+      "extra": {
+        "distinct_paths": 45,
+        "distinct_strings": 57,
+        "held": 33,
+        "held_complete": 33
+      },
+      "metrics": {
+        "agendas": 1,
+        "all_turns": 1,
+        "chars": 88.34375,
+        "complete": 1,
+        "criteria": 1,
+        "exact": 1,
+        "last_prefix": 56.75,
+        "names": 1,
+        "ordered_reasons": 1,
+        "plan_correct": 1,
+        "plan_present": 1,
+        "proposal_only": 1,
+        "proposal_reasons": 1,
+        "revisions": 1,
+        "six": 1,
+        "stale": 0,
+        "truncated": 0,
+        "valid": 1,
+        "was_held": 0.515625
+      },
+      "n": 64
+    }
+  }
+}

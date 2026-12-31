@@ -1,0 +1,43 @@
+{
+  "params": {
+    "buffers": 41,
+    "frozen": 39,
+    "learned": 935556,
+    "total": 935636
+  },
+  "tests": {
+    "delayed": {
+      "bare_repeat": 0.010165184243964422,
+      "both_swap": 0.8386277001270648,
+      "forced_prefix_both": 1.0,
+      "forced_prefix_margin": 37.7597322406302,
+      "n": 787,
+      "recall_original": 0.9339263024142312,
+      "recall_swap": 0.8964421855146124,
+      "valid_original": 0.9987293519695044,
+      "valid_swap": 0.9803049555273189
+    },
+    "generation": {
+      "bigram": 0.10617383711636008,
+      "contrast": 0.010493978112430026,
+      "identical": 0.0,
+      "length": 9.599489795918368,
+      "long": 0.02806122448979592,
+      "loop": 0.012755102040816327,
+      "most_common_count": 74,
+      "n": 784,
+      "other": 0.09567985900393006,
+      "repeated4": 0.03188775510204082,
+      "unique": 325,
+      "valid": 0.9961734693877551
+    },
+    "real": {
+      "advantage_nats": 6.611518893518694,
+      "bits_per_char": 4.29917172064656,
+      "chars": 16144,
+      "dialogs": 196,
+      "n": 784,
+      "retrieval4": 0.6568877551020408
+    }
+  }
+}

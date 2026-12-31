@@ -1,0 +1,112 @@
+{
+  "days": {
+    "all": {
+      "copied": 2523,
+      "lower": -1.3622777627792133,
+      "n": 5040,
+      "upper": -1.0712537358385052,
+      "zero_strictly_inside": false
+    },
+    "by_index": {
+      "2": {
+        "copied": 359,
+        "lower": -1.3622777627792133,
+        "n": 840,
+        "upper": -0.7029649433309918,
+        "zero_strictly_inside": false
+      },
+      "3": {
+        "copied": 427,
+        "lower": -1.3654433076875914,
+        "n": 840,
+        "upper": 2.7848523503231934,
+        "zero_strictly_inside": true
+      },
+      "4": {
+        "copied": 415,
+        "lower": -1.415967471696979,
+        "n": 840,
+        "upper": -0.9134831179764911,
+        "zero_strictly_inside": false
+      },
+      "5": {
+        "copied": 122,
+        "lower": -3.9629745517733515,
+        "n": 840,
+        "upper": -1.0712537358385052,
+        "zero_strictly_inside": false
+      },
+      "6": {
+        "copied": 360,
+        "lower": -3.723258939618572,
+        "n": 840,
+        "upper": 6.946398534794137,
+        "zero_strictly_inside": true
+      },
+      "7": {
+        "copied": 840,
+        "lower": -10.336334857271114,
+        "n": 840,
+        "zero_strictly_inside": true
+      }
+    },
+    "gain": -1.253321886062622,
+    "n": 120,
+    "seed": 861326,
+    "successful": 113
+  },
+  "habits": {
+    "all": {
+      "copied": 2400,
+      "lower": -5.781180729859811,
+      "n": 3456,
+      "upper": -0.6137164848916834,
+      "zero_strictly_inside": false
+    },
+    "by_index": {
+      "2": {
+        "copied": 480,
+        "lower": -9.509243328655371,
+        "n": 576,
+        "upper": 8.064168786577069,
+        "zero_strictly_inside": true
+      },
+      "3": {
+        "copied": 384,
+        "lower": -5.781180729859811,
+        "n": 576,
+        "upper": 6.539056436711375,
+        "zero_strictly_inside": true
+      },
+      "4": {
+        "copied": 0,
+        "n": 576,
+        "upper": 3.062794695392233,
+        "zero_strictly_inside": true
+      },
+      "5": {
+        "copied": 384,
+        "lower": -8.013137197873153,
+        "n": 576,
+        "upper": -0.6137164848916834,
+        "zero_strictly_inside": false
+      },
+      "6": {
+        "copied": 576,
+        "lower": -8.035878992693105,
+        "n": 576,
+        "zero_strictly_inside": true
+      },
+      "7": {
+        "copied": 576,
+        "lower": -7.2442928052509075,
+        "n": 576,
+        "zero_strictly_inside": true
+      }
+    },
+    "gain": -1.253321886062622,
+    "n": 96,
+    "seed": 845381,
+    "successful": 96
+  }
+}

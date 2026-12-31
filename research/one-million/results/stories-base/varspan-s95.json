@@ -1,0 +1,31 @@
+{
+  "parameters": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "seed": 849337,
+  "tests": {
+    "written": {
+      "counts": {
+        "asked": 0,
+        "last": 0,
+        "listen": 0,
+        "mood": 0,
+        "no_false": 19,
+        "plan": 0,
+        "recall_event": 0,
+        "route": 17,
+        "span": 0,
+        "strict": 0,
+        "transition": 0,
+        "turns": 0,
+        "valid": 10
+      },
+      "n": 20,
+      "pairs": 0,
+      "turns": 100
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "n": 48,
+  "params": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "seed": 838391,
+  "tests": {
+    "held-2-address": {
+      "paired": {
+        "address_all": 0.3333333333333333,
+        "all_recall": 0.041666666666666664,
+        "before": 0.125,
+        "changed_latest": 0.8541666666666666,
+        "changed_names": 0.8125,
+        "changed_topic": 0.7916666666666666,
+        "introductions": 0.22916666666666666,
+        "names": 0.041666666666666664,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.875
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.3333333333333333,
+        "all_recall": 0.041666666666666664,
+        "before": 0.125,
+        "changed_latest": 0.8541666666666666,
+        "changed_names": 0.8125,
+        "changed_topic": 0.7916666666666666,
+        "introductions": 0.22916666666666666,
+        "names": 0.041666666666666664,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.875
+      },
+      "recall": {
+        "address": 0.75,
+        "code": 0.625,
+        "contains": 0.6302083333333334,
+        "read_one": 96.44791666666667,
+        "read_two": 65.05208333333333,
+        "strict": 0.6197916666666666,
+        "truncated": 0
+      },
+      "turns": 12
+    },
+    "held-2-all": {
+      "paired": {
+        "address_all": 0.3333333333333333,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.8333333333333334,
+        "changed_names": 1.0,
+        "changed_topic": 0.8125,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.875
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.3333333333333333,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.8333333333333334,
+        "changed_names": 1.0,
+        "changed_topic": 0.8125,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.875
+      },
+      "recall": {
+        "address": 0.7604166666666666,
+        "code": 0.4375,
+        "contains": 0.5,
+        "read_one": 96.11979166666667,
+        "read_two": 96.11979166666667,
+        "strict": 0.421875,
+        "truncated": 0
+      },
+      "turns": 12
+    },
+    "held-2-recent": {
+      "paired": {
+        "address_all": 0.375,
+        "all_recall": 0.0,
+        "before": 0.16666666666666666,
+        "changed_latest": 0.6666666666666666,
+        "changed_names": 0.10416666666666667,
+        "changed_topic": 0.08333333333333333,
+        "introductions": 0.22916666666666666,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.7291666666666666
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.375,
+        "all_recall": 0.0,
+        "before": 0.16666666666666666,
+        "changed_latest": 0.6666666666666666,
+        "changed_names": 0.10416666666666667,
+        "changed_topic": 0.08333333333333333,
+        "introductions": 0.22916666666666666,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.7291666666666666
+      },
+      "recall": {
+        "address": 0.7708333333333334,
+        "code": 0.3177083333333333,
+        "contains": 0.4010416666666667,
+        "read_one": 96.97395833333333,
+        "read_two": 66.46875,
+        "strict": 0.3125,
+        "truncated": 0
+      },
+      "turns": 12
+    },
+    "held-2-switch": {
+      "paired": {
+        "address_all": 1.0,
+        "all_recall": 1.0,
+        "before": 1.0,
+        "changed_latest": 1.0,
+        "changed_names": 1.0,
+        "changed_topic": 1.0,
+        "introductions": 1.0,
+        "names": 1.0,
+        "strict_all": 1.0,
+        "truncated": 0.0,
+        "valid_all": 1.0
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 1.0,
+        "all_recall": 1.0,
+        "before": 1.0,
+        "changed_latest": 1.0,
+        "changed_names": 1.0,
+        "changed_topic": 1.0,
+        "introductions": 1.0,
+        "names": 1.0,
+        "strict_all": 1.0,
+        "truncated": 0.0,
+        "valid_all": 1.0
+      },
+      "recall": {
+        "address": 1,
+        "code": 1,
+        "contains": 1,
+        "read_one": 23.328125,
+        "read_two": 53.078125,
+        "strict": 1,
+        "truncated": 0
+      },
+      "turns": 12
+    },
+    "held-4-address": {
+      "paired": {
+        "address_all": 0.041666666666666664,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.7291666666666666,
+        "changed_names": 0.6041666666666666,
+        "changed_topic": 0.5,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.6458333333333334
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.041666666666666664,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.7291666666666666,
+        "changed_names": 0.6041666666666666,
+        "changed_topic": 0.5,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.6458333333333334
+      },
+      "recall": {
+        "address": 0.59375,
+        "code": 0.40625,
+        "contains": 0.3828125,
+        "read_one": 183.22395833333334,
+        "read_two": 101.66145833333333,
+        "strict": 0.3619791666666667,
+        "truncated": 0
+      },
+      "turns": 24
+    },
+    "held-4-all": {
+      "paired": {
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.3541666666666667,
+        "changed_names": 0.2708333333333333,
+        "changed_topic": 0.0625,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.041666666666666664
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.0,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.3541666666666667,
+        "changed_names": 0.2708333333333333,
+        "changed_topic": 0.0625,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.041666666666666664
+      },
+      "recall": {
+        "address": 0.6848958333333334,
+        "code": 0.17447916666666666,
+        "contains": 0.1171875,
+        "read_one": 184.69791666666666,
+        "read_two": 184.69791666666666,
+        "strict": 0.06510416666666667,
+        "truncated": 0
+      },
+      "turns": 24
+    },
+    "held-4-recent": {
+      "paired": {
+        "address_all": 0.041666666666666664,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.2708333333333333,
+        "changed_names": 0.0,
+        "changed_topic": 0.0,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.5
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 0.041666666666666664,
+        "all_recall": 0.0,
+        "before": 0.0,
+        "changed_latest": 0.2708333333333333,
+        "changed_names": 0.0,
+        "changed_topic": 0.0,
+        "introductions": 0.0,
+        "names": 0.0,
+        "strict_all": 0.0,
+        "truncated": 0.0,
+        "valid_all": 0.5
+      },
+      "recall": {
+        "address": 0.5989583333333334,
+        "code": 0.1015625,
+        "contains": 0.140625,
+        "read_one": 182.98697916666666,
+        "read_two": 105.58333333333333,
+        "strict": 0.08854166666666667,
+        "truncated": 0
+      },
+      "turns": 24
+    },
+    "held-4-switch": {
+      "paired": {
+        "address_all": 1.0,
+        "all_recall": 1.0,
+        "before": 1.0,
+        "changed_latest": 1.0,
+        "changed_names": 1.0,
+        "changed_topic": 1.0,
+        "introductions": 1.0,
+        "names": 1.0,
+        "strict_all": 1.0,
+        "truncated": 0.0,
+        "valid_all": 1.0
+      },
+      "pairs": 48,
+      "rates": {
+        "address_all": 1.0,
+        "all_recall": 1.0,
+        "before": 1.0,
+        "changed_latest": 1.0,
+        "changed_names": 1.0,
+        "changed_topic": 1.0,
+        "introductions": 1.0,
+        "names": 1.0,
+        "strict_all": 1.0,
+        "truncated": 0.0,
+        "valid_all": 1.0
+      },
+      "recall": {
+        "address": 1,
+        "code": 1,
+        "contains": 1,
+        "read_one": 23.520833333333332,
+        "read_two": 53.145833333333336,
+        "strict": 1,
+        "truncated": 0
+      },
+      "turns": 24
+    }
+  }
+}
