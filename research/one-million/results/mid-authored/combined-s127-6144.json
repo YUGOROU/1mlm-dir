@@ -1,0 +1,67 @@
+{
+  "choices": {
+    "counts": {
+      "conditions": 13,
+      "free": 33,
+      "meets": 13,
+      "spurious": 3,
+      "valid": 31,
+      "with_reason": 13
+    },
+    "n": 36
+  },
+  "isolated": {
+    "counts": {
+      "address": 148,
+      "affect": 23,
+      "all": 1,
+      "current": 20,
+      "first": 27,
+      "free": 170,
+      "intent": 123,
+      "note": 112,
+      "recall_addr": 50,
+      "recall_both": 16,
+      "recall_contains": 47,
+      "request": 18,
+      "span": 29,
+      "spurious": 14,
+      "start": 11,
+      "strict": 112,
+      "update": 13,
+      "valid": 163
+    },
+    "n": 32,
+    "turns": 6
+  },
+  "live": {
+    "counts": {
+      "address": 78,
+      "affect": 10,
+      "all": 1,
+      "current": 3,
+      "first": 9,
+      "free": 170,
+      "intent": 60,
+      "note": 46,
+      "recall_addr": 24,
+      "recall_both": 3,
+      "recall_contains": 24,
+      "request": 7,
+      "span": 29,
+      "spurious": 14,
+      "start": 11,
+      "strict": 47,
+      "update": 7,
+      "valid": 151
+    },
+    "n": 32,
+    "turns": 6
+  },
+  "params": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  }
+}

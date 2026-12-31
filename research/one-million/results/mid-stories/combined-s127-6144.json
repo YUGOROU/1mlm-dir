@@ -1,0 +1,102 @@
+{
+  "parameters": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "seed": 847291,
+  "tests": {
+    "new": {
+      "both": {
+        "asked": 9,
+        "last": 8,
+        "listen": 9,
+        "mood": 8,
+        "no_false": 12,
+        "plan": 8,
+        "recall_event": 9,
+        "route": 11,
+        "span": 9,
+        "strict": 8,
+        "transition": 8,
+        "valid": 11
+      },
+      "counts": {
+        "asked": 18,
+        "last": 16,
+        "listen": 18,
+        "mood": 16,
+        "no_false": 24,
+        "plan": 16,
+        "recall_event": 18,
+        "route": 22,
+        "span": 18,
+        "strict": 16,
+        "transition": 16,
+        "turns": 102,
+        "valid": 22
+      },
+      "n": 24,
+      "pairs": 12,
+      "seen": 81,
+      "turns": 144
+    },
+    "reword": {
+      "both": {
+        "asked": 6,
+        "last": 1,
+        "listen": 0,
+        "mood": 4,
+        "no_false": 5,
+        "plan": 0,
+        "recall_event": 4,
+        "route": 4,
+        "span": 6,
+        "strict": 0,
+        "transition": 1,
+        "valid": 4
+      },
+      "counts": {
+        "asked": 12,
+        "last": 5,
+        "listen": 0,
+        "mood": 8,
+        "no_false": 15,
+        "plan": 0,
+        "recall_event": 8,
+        "route": 8,
+        "span": 12,
+        "strict": 0,
+        "transition": 5,
+        "turns": 30,
+        "valid": 8
+      },
+      "n": 24,
+      "pairs": 12,
+      "seen": 0,
+      "turns": 144
+    },
+    "written": {
+      "counts": {
+        "asked": 16,
+        "last": 12,
+        "listen": 17,
+        "mood": 18,
+        "no_false": 14,
+        "plan": 11,
+        "recall_event": 19,
+        "route": 16,
+        "span": 16,
+        "strict": 11,
+        "transition": 13,
+        "turns": 76,
+        "valid": 16
+      },
+      "n": 20,
+      "pairs": 0,
+      "seen": 0,
+      "turns": 100
+    }
+  }
+}

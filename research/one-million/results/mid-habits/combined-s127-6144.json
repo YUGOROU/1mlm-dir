@@ -1,0 +1,170 @@
+{
+  "n": 12,
+  "notes": true,
+  "params": {
+    "buffers": 28,
+    "frozen": 3238,
+    "learned": 993401,
+    "total": 996667
+  },
+  "seed": 847291,
+  "tests": {
+    "newwords": {
+      "both": {
+        "all": 1,
+        "all_plan": 5,
+        "concern": 5,
+        "different": 1,
+        "first": 11,
+        "last_three": 1,
+        "listen": 6,
+        "no_spurious": 5,
+        "plan_visible": 1,
+        "recap": 5,
+        "routed": 11,
+        "span": 11,
+        "suggest": 5,
+        "truncated": 0,
+        "valid": 11
+      },
+      "counts": {
+        "all": 4,
+        "all_plan": 11,
+        "concern": 14,
+        "different": 4,
+        "first": 22,
+        "last_three": 4,
+        "listen": 12,
+        "no_spurious": 10,
+        "plan_visible": 4,
+        "recap": 16,
+        "routed": 22,
+        "span": 22,
+        "suggest": 11,
+        "truncated": 0,
+        "valid": 22
+      },
+      "distinct_pairs": 7,
+      "n": 24,
+      "pairs": 12,
+      "turns": {
+        "action": 85,
+        "free": 142,
+        "has_span": 128,
+        "plan": 90,
+        "seen": 0,
+        "strict": 79,
+        "turns": 144,
+        "valid": 141
+      },
+      "uses": {
+        "1": 7,
+        "10": 2,
+        "11": 2,
+        "12": 4,
+        "14": 2,
+        "4": 21,
+        "7": 6
+      }
+    },
+    "novel": {
+      "both": {
+        "all": 0,
+        "all_plan": 6,
+        "concern": 12,
+        "different": 0,
+        "first": 10,
+        "last_three": 0,
+        "listen": 8,
+        "no_spurious": 12,
+        "plan_visible": 0,
+        "recap": 10,
+        "routed": 12,
+        "span": 10,
+        "suggest": 10,
+        "truncated": 0,
+        "valid": 12
+      },
+      "counts": {
+        "all": 2,
+        "all_plan": 14,
+        "concern": 24,
+        "different": 4,
+        "first": 20,
+        "last_three": 3,
+        "listen": 18,
+        "no_spurious": 24,
+        "plan_visible": 3,
+        "recap": 20,
+        "routed": 24,
+        "span": 20,
+        "suggest": 21,
+        "truncated": 0,
+        "valid": 24
+      },
+      "distinct_pairs": 6,
+      "n": 24,
+      "pairs": 12,
+      "turns": {
+        "action": 110,
+        "free": 144,
+        "has_span": 140,
+        "plan": 110,
+        "seen": 55,
+        "strict": 107,
+        "turns": 144,
+        "valid": 144
+      },
+      "uses": {
+        "1": 10,
+        "10": 3,
+        "11": 3,
+        "12": 9,
+        "14": 1,
+        "4": 14,
+        "7": 8
+      }
+    },
+    "written": {
+      "counts": {
+        "all": 1,
+        "all_plan": 1,
+        "concern": 7,
+        "different": 2,
+        "first": 8,
+        "last_three": 1,
+        "listen": 7,
+        "no_spurious": 12,
+        "plan_visible": 2,
+        "recap": 4,
+        "routed": 12,
+        "span": 10,
+        "suggest": 4,
+        "truncated": 0,
+        "valid": 12
+      },
+      "distinct_pairs": 6,
+      "n": 20,
+      "pairs": 0,
+      "turns": {
+        "action": 34,
+        "free": 111,
+        "has_span": 101,
+        "plan": 28,
+        "seen": 0,
+        "strict": 32,
+        "turns": 120,
+        "valid": 107
+      },
+      "uses": {
+        "1": 2,
+        "10": 1,
+        "11": 1,
+        "12": 4,
+        "14": 4,
+        "4": 8
+      }
+    }
+  },
+  "training_hashes": true
+}
