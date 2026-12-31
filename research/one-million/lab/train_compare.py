@@ -14,6 +14,7 @@ import time
 
 import torch
 from . import comparison_code as C,comparing as Q,language as L,train_combined as T
+from . import compare_views as V
 from .joint import Joint,END,FREE,parser_prompt
 from .net import counts,schedule,update
 from .train_days import content_hash
@@ -30,9 +31,10 @@ def training_weights(combined):
 
 
 class Source:
-    def __init__(self,ds,seed,language):
+    def __init__(self,ds,seed,language,view="serial"):
         self.shared=T.Source(ds,seed+10900)
         self.language=language
+        self.view=view
         self.pick,self.teacher,self.registers,self.noise=[random.Random(j+seed)
                                                         for j in (1630000,1631000,1632000,1633000)]
         self.examples=hashlib.sha256()
@@ -62,7 +64,7 @@ class Source:
             self.shared.mark(ptr[0])
             content_hash(self.examples,[[z.user,z.response,z.intent,z.offer.__dict__] for z in doc])
             content_hash(self.targets,[y[7:],ptr,order])
-            egs.append(example)
+            egs.extend([example] if key=="routing" else V.pieces(example,self.view))
             ptrs.append(ptr)
         return egs,ptrs
 
@@ -70,7 +72,7 @@ class Source:
 @torch.inference_mode()
 def dev(m,va,device):
     m.eval()
-    data=Source(va,849832,m.comparison)
+    data=Source(va,849832,m.comparison,m.compare_view)
     results={}
     for key in (*SPECIAL,"voice","day.initial","name.start"):
         egs,p=data.batch(key,8)
@@ -80,21 +82,24 @@ def dev(m,va,device):
     return results
 
 
-def fit(a,language,tr,va):
+def fit(a,language,tr,va,view):
     C.Scheme.parse(language)
     m=Joint.load(a.initial,a.device)
     assert m.agenda and m.memo and not m.comparison
     assert m.stories==a.combined and hasattr(m.speech,"boundary")
     assert not hasattr(m.speech,"recurrence") and not hasattr(m.speech,"lexical")
     m.comparison=language
+    m.compare_view=view
     torch.manual_seed(1629000+a.seed)
-    stream=Source(tr,a.seed,language)
+    stream=Source(tr,a.seed,language,view)
     net=m.speech.train()
     weights=training_weights(a.combined)
     opt=torch.optim.AdamW(net.parameters(),lr=a.lr,betas=(.9,.98),weight_decay=.035)
     warm=min(130,a.steps//9)
     name=("union" if a.combined else "compare")+"-"+language+f"-s{a.seed}"
-    stats=dict(initial=a.initial.name,language=language,combined=a.combined,seed=a.seed,
+    if view!="serial":
+        name+="-"+view
+    stats=dict(initial=a.initial.name,language=language,view=view,combined=a.combined,seed=a.seed,
                steps=a.steps,lr=a.lr,warm=warm,torch=torch.__version__,device=a.device,
                params=counts(m),weights=weights,curve=[])
     count=Counter()
@@ -139,6 +144,7 @@ def main():
     p.add_argument("--work",type=Path,default=Path("work/compare"))
     p.add_argument("--out",type=Path,default=Path("results/compare"))
     p.add_argument("--languages",nargs="+",default=[C.HAND])
+    p.add_argument("--views",nargs="+",choices=V.MODES,default=["serial"])
     p.add_argument("--seed",type=int,default=131)
     p.add_argument("--lr",type=float)
     p.add_argument("--steps",type=int,default=3072)
@@ -155,8 +161,12 @@ def main():
     tr,va=[Corpus(lx,k) for k in ("train","dev")]
     for path in (a.work,a.out):
         path.mkdir(exist_ok=True,parents=True)
-    stats=[fit(a,s,tr,va) for s in dict.fromkeys(a.languages)]
-    assert len(set(stats))==1,"underlying data, order or positions differed across schemes"
+    same_examples=set()
+    for view in dict.fromkeys(a.views):
+        stats=[fit(a,s,tr,va,view) for s in dict.fromkeys(a.languages)]
+        assert len(set(stats))==1,"underlying data, order or positions differed across schemes"
+        same_examples.update((x,y,labels,spans) for x,y,_,_,labels,spans in stats)
+    assert len(same_examples)==1,"underlying data, order or labels differed across views"
 
 
 if __name__=="__main__":

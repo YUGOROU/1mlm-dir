@@ -6,6 +6,7 @@ the list is still decoded and counted. END is always predicted by the LM.
 """
 from __future__ import annotations
 from . import protocol as P
+from . import compare_views as V
 from .decode_spoken import generate
 
 LAYOUTS=("none","stream","local","split")
@@ -26,7 +27,7 @@ def contexts(prompt,header):
     return past+[3,2,4]+list(header),prompt[:2]+now+list(header)
 
 
-def split_response(net,prompts,limit,temperature,seed,read_again,decode):
+def split_response(net,prompts,limit,temperature,seed,read_again,decode,compare="serial",summaries=True):
     """The speech model emits all tokens including the outline and its mode.
 
     No case elicits two answers for the same token, and no token is forced.
@@ -37,7 +38,13 @@ def split_response(net,prompts,limit,temperature,seed,read_again,decode):
     out=decode(net,prompts,limit=2,temperature=temperature,seed=seed)
     active=[i for i,s in enumerate(out) if len(s)==2 and s[-1]!=2]
     full={i:(read_again(i,out[i]) if read_again else prompts[i]) for i in active}
-    plans=[i for i in active if out[i]==[P.SEP,33] and full[i][1]==P.SEP-1]
+    answering=set()
+    if compare!="serial":
+        ids=[i for i in active if tuple(out[i])==V.HEADER and full[i][1]==P.SEP-1]
+        if ids:
+            V.finish(net,compare,out,full,ids,limit,temperature,seed,decode)
+            answering=set(ids)
+    plans=[i for i in active if summaries and out[i]==[P.SEP,33] and full[i][1]==P.SEP-1]
     views={i:contexts(full[i],out[i]) for i in plans}
     if plans:
         parts=decode(net,[views[i][0] for i in plans],limit=min(5,limit-2),
@@ -53,14 +60,14 @@ def split_response(net,prompts,limit,temperature,seed,read_again,decode):
     # Ordinary turns keep their full causal prefix, including all emitted
     # tokens. Short summaries keep their first, independently generated word.
     for n in (2,8):
-        group=[i for i in active if len(out[i])==n and n<limit and out[i][-1]!=2
+        group=[i for i in active if i not in answering and len(out[i])==n and n<limit and out[i][-1]!=2
                and not (n==8 and out[i][-1]==P.EXPAND)]
         if group:
             parts=decode(net,[full[i]+out[i] for i in group],limit=limit-n,
                          temperature=temperature,seed=seed+n+3)
             for i,v in zip(group,parts):
                 out[i]+=v
-    return continuation(net,out,limit,temperature,seed)
+    return continuation(net,out,limit,temperature,seed) if summaries else out
 
 
 def continuation(net,sequences,limit,temperature=0.,seed=0,start=0):
@@ -82,11 +89,14 @@ def continuation(net,sequences,limit,temperature=0.,seed=0,start=0):
     return sequences
 
 
-def respond(net,prompts,limit,temperature,seed,read_again,layout,decode=generate):
+def respond(net,prompts,limit,temperature,seed,read_again,layout,decode=generate,compare="serial"):
     if layout not in LAYOUTS:
         raise ValueError("unknown paragraph layout")
-    if layout=="split":
-        return split_response(net,prompts,limit,temperature,seed,read_again,decode)
+    if compare!="serial" and layout not in ("none","split"):
+        raise ValueError("choose 'none' or 'split' to separate comparison fields")
+    if layout=="split" or compare!="serial":
+        return split_response(net,prompts,limit,temperature,seed,read_again,decode,
+                              compare=compare,summaries=layout=="split")
     if layout!="local":
         return decode(net,prompts,limit=limit,temperature=temperature,seed=seed,read_again=read_again)
     outputs=decode(net,prompts,limit=limit,temperature=temperature,seed=seed,

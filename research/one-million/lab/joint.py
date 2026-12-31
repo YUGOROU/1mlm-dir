@@ -280,6 +280,7 @@ class Joint(nn.Module):
         self.habits=False
         self.stories=False
         self.comparison=""
+        self.compare_view="serial"
         self.context=176
         self.view='all'
         self.focus='all'
@@ -293,7 +294,7 @@ class Joint(nn.Module):
         dst=Path(dst)
         dst.parent.mkdir(exist_ok=True,parents=True)
         correction=getattr(getattr(self.speech,"recurrence",None),"scope",None)
-        torch.save(dict(view=self.view,focus=self.focus,layout=self.layout,recurrence=correction,agenda=self.agenda,memo=self.memo,habits=self.habits,stories=self.stories,comparison=self.comparison,context=self.context,mode=self.speech.mode,config=self.records.cfg.to_dict(),
+        torch.save(dict(view=self.view,focus=self.focus,layout=self.layout,recurrence=correction,agenda=self.agenda,memo=self.memo,habits=self.habits,stories=self.stories,comparison=self.comparison,compare_view=self.compare_view,context=self.context,mode=self.speech.mode,config=self.records.cfg.to_dict(),
                         state=self.state_dict(),extra=self.lexicon.extra,titles=self.lexicon.allow_titles,
                         gain_by_length=self.records.read.gain_by_length),dst)
 
@@ -306,6 +307,9 @@ class Joint(nn.Module):
         m.habits=o.get("habits",False)
         m.stories=o.get("stories",False)
         m.comparison=o.get("comparison","")
+        m.compare_view=o.get("compare_view","serial")
+        if m.compare_view not in paragraphs.V.MODES:
+            raise ValueError("unknown comparison view")
         if m.comparison:
             protocol.Scheme.parse(m.comparison)
         m.context=o.get("context",176)
@@ -445,7 +449,7 @@ def reply_batch(model,sessions,raw,temperature=0.,seed=0,limit=None):
             return new
         outputs=paragraphs.respond(model.speech,list(prompts.values()),limit,temperature,seed,
                  read_again if model.focus!="all" or model.view in ("summary","reopen") else None,
-                 model.layout,generate)
+                 model.layout,generate,compare=model.compare_view)
         for i,seq in zip(prompts,outputs):
             out[i].ids=seq
             try:

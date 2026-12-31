@@ -14,7 +14,7 @@ class Cache:
         self.x=None
 
     @torch.inference_mode()
-    def advance(self,next_ids):
+    def advance(self,next_ids,hidden_only=False):
         m=self.m
         c=m.core
         start=0 if self.x is None else self.x.shape[1]
@@ -60,6 +60,8 @@ class Cache:
         z=c.norm(block(c.blocks[-1],z))
         self.kv=new
         self.hidden=z if not start else torch.cat((self.hidden,z),1)
+        if hidden_only:
+            return z
         last=z[:,-1:]
         p=F.linear(last,c.emb.weight).float().softmax(-1)
         if m.head is None:

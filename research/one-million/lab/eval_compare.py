@@ -16,12 +16,13 @@ import numpy as np
 import torch
 
 from . import comparing as Q, language as L, protocol as P
+from . import compare_views as V
 from .joint import Joint, Session, reply_batch
 from .evaluate import seed_for
 from .net import counts
 from .train_habits import fingerprint
 
-FRESH="""草木染め体験 地下鉄で帰宅 マイルを使う 闇市で調達 屋内のフリーマーケット 海浜公園まで散歩
+FRESH="""草木染め体験 地下鉄で帰宅 マイルを使う 朝の直売所 屋内のフリーマーケット 海浜公園まで散歩
 ライブ配信を見る アコースティックギターの練習 往復はがきを送る 自炊の作り置き 青い屋根の食堂
 夜のライトアップ 防災館の見学 文化会館の朗読会 沿線のスタンプラリー 朝食ビュッフェ
 温室の展示会 レトロな路面電車 日陰でスケッチ 手ぶらキャンプ 木工房のワークショップ
@@ -174,6 +175,7 @@ def main():
     p.add_argument("models",type=Path,nargs="+")
     p.add_argument("--n",type=int,default=48)
     p.add_argument("--modes",choices=MODES,nargs="+",default=MODES)
+    p.add_argument("--view",choices=V.MODES,help="intervene on read scope without changing weights")
     p.add_argument("--out",type=Path,default=Path("results/compare-test"))
     p.add_argument("--seed",type=int,default=858217)
     p.add_argument("--device",default="cpu")
@@ -181,9 +183,11 @@ def main():
     a.out.mkdir(exist_ok=True,parents=True)
     for path in a.models:
         m=Joint.load(path,a.device)
+        if a.view:
+            m.compare_view=a.view
         file=path.with_suffix(".input.sha256")
         known=set(file.read_text().splitlines()) if file.is_file() else None
-        report=dict(model=path.name,parameters=counts(m),language=m.comparison,seed=a.seed,tests={})
+        report=dict(model=path.name,parameters=counts(m),language=m.comparison,view=m.compare_view,seed=a.seed,tests={})
         arrays={}
         for k in a.modes:
             z,b=evaluate(m,cases(k,a.n,a.seed),k,known)

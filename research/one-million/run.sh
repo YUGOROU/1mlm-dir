@@ -243,6 +243,22 @@ function run_experiment {
     run_module train_compare --languages GRB.GRB.011 GRB.GRB.101 RGB.GBR.101 RBG.BRG.000
     run_module eval_compare work/compare/compare-{GRB.GRB.011,GRB.GRB.101,RGB.GBR.101,RBG.BRG.000}-s131.pt
     ;;
+  compare-views)
+    run_module eval_binding_swap work/compare/compare-GRB.GRB.011-s131.pt --views serial recent intent
+    run_module train_compare --views intent factor
+    run_module eval_binding_swap work/compare/compare-GRB.GRB.011-s131-{intent,factor}.pt
+    ;;
+  bits)
+    run_module train_bits --modes human constant shuffle latent
+    run_module eval_bits work/open-bits/{human,constant,shuffle,latent}-s139.pt
+    ;;
+  grid)
+    for kind in shift pointer; do
+      for trial_seed in 141 142; do
+        run_module comparison_proxy --seed "$trial_seed" --mode "$kind" --resume
+      done
+    done
+    ;;
   # additional commands
   *)
     printf '%s\n' "Unknown experiment: $group. See README.md for available commands." >&2
